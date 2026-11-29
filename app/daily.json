@@ -1,68 +1,78 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "picks": [
   {
-   "artist": "Daughter",
-   "title": "The Wild Youth",
-   "year": 2011,
+   "artist": "The Mothers of Invention",
+   "title": "Over-nite Sensation",
+   "year": 1973,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ec17aa06-b53d-47d8-810f-eb0e571cfef8.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d4b98ec7-a4af-37e2-ac83-2f7122d23b36.jpg",
    "genres": [
-    "indie rock",
+    "jazz",
     "rock",
-    "lo-fi"
+    "hard rock"
    ]
   },
   {
-   "artist": "Invisible",
-   "title": "El Jardín de los Presentes",
-   "year": 1976,
+   "artist": "Tom Zé",
+   "title": "Brazil Classics 4: The Best of Tom Zé",
+   "year": 1990,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d73500e1-5105-3904-bbaf-ec9ae575c93b.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e8ff93d0-491a-397a-b50f-901d6e07e749.jpg",
    "genres": [
     "rock",
-    "progressive rock",
-    "jazz rock"
+    "mpb",
+    "latin"
    ]
   },
   {
-   "artist": "The Orb",
-   "title": "The Orb's Adventures Beyond the Ultraworld",
-   "year": 1991,
+   "artist": "Misfits",
+   "title": "Beware",
+   "year": 1980,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/27b682b2-dd29-3e15-8ef2-f6475f4d262f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/manual/2623.jpg?v=1789927276422",
    "genres": [
-    "ambient house",
-    "ambient",
-    "downtempo"
+    "punk",
+    "rock",
+    "punk rock"
    ]
   },
   {
-   "artist": "James Blake",
-   "title": "Assume Form",
-   "year": 2019,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8fceea87-5273-408b-a2f3-723d9b64800a.jpg",
+   "artist": "Miley Cyrus",
+   "title": "Something Beautiful",
+   "year": 2025,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a2ba3c58-0d5d-43b3-81aa-d0a72e9e262b.jpg",
    "genres": [
-    "art pop",
-    "alternative r&b",
-    "electronic"
+    "pop",
+    "dance-pop",
+    "art rock"
    ]
   },
   {
-   "artist": "Lupe Fiasco",
-   "title": "Samurai",
-   "year": 2024,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/461fb938-6f99-4554-89e7-5f84ef699b78.jpg",
+   "artist": "Billie Eilish",
+   "title": "Happier than Ever",
+   "year": 2021,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3ac5236a-3bd8-44c6-ab60-69b013594ae6.jpg",
    "genres": [
-    "hip hop",
-    "neo soul",
-    "abstract hip hop"
+    "pop",
+    "alternative pop",
+    "ambient pop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-11-29",
+   "keys": [
+    "The Mothers of Invention::Over-nite Sensation",
+    "Tom Zé::Brazil Classics 4: The Best of Tom Zé",
+    "Misfits::Beware",
+    "Miley Cyrus::Something Beautiful",
+    "Billie Eilish::Happier than Ever"
+   ]
+  },
   {
    "date": "2026-11-28",
    "keys": [
@@ -651,16 +661,6 @@
     "Injury Reserve::Floss",
     "Linkin Park::Reanimation",
     "King Gizzard & The Lizard Wizard::Infest the Rats' Nest"
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "keys": [
-    "Jane's Addiction::Ritual De Lo Habitual",
-    "Wormrot::Hiss",
-    "Kate Bush::50 Words for Snow",
-    "The Waterboys::This Is The Sea",
-    "Utada Hikaru::Fantôme"
    ]
   }
  ]
