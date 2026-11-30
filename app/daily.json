@@ -1,68 +1,78 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "picks": [
   {
-   "artist": "The Mothers of Invention",
-   "title": "Over-nite Sensation",
-   "year": 1973,
+   "artist": "矢野顕子 [Akiko Yano]",
+   "title": "Tadaima",
+   "year": 1983,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d4b98ec7-a4af-37e2-ac83-2f7122d23b36.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06a67eeaced6b5dd.jpg",
    "genres": [
-    "jazz",
-    "rock",
-    "hard rock"
+    "j-pop",
+    "art pop",
+    "jazz"
    ]
   },
   {
-   "artist": "Tom Zé",
-   "title": "Brazil Classics 4: The Best of Tom Zé",
-   "year": 1990,
+   "artist": "Oasis",
+   "title": "Time Flies... 1994-2009",
+   "year": 2010,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e8ff93d0-491a-397a-b50f-901d6e07e749.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fccca8e6-8869-47b4-9665-9c2cd9f19911.jpg",
    "genres": [
     "rock",
-    "mpb",
-    "latin"
+    "alternative rock",
+    "britpop"
    ]
   },
   {
-   "artist": "Misfits",
-   "title": "Beware",
-   "year": 1980,
+   "artist": "Warren G",
+   "title": "Regulate... G Funk Era",
+   "year": 1994,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/manual/2623.jpg?v=1789927276422",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7d2ec03f-4abb-3fef-b7e5-465334a47b54.jpg",
    "genres": [
-    "punk",
-    "rock",
-    "punk rock"
+    "g-funk",
+    "gangsta rap",
+    "hip hop"
    ]
   },
   {
-   "artist": "Miley Cyrus",
-   "title": "Something Beautiful",
-   "year": 2025,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a2ba3c58-0d5d-43b3-81aa-d0a72e9e262b.jpg",
+   "artist": "Sun Kil Moon",
+   "title": "Benji",
+   "year": 2014,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9e14617c-3842-4d5f-bef4-16b38f2c9f4e.jpg",
    "genres": [
-    "pop",
-    "dance-pop",
-    "art rock"
+    "singer-songwriter",
+    "folk rock",
+    "contemporary folk"
    ]
   },
   {
-   "artist": "Billie Eilish",
-   "title": "Happier than Ever",
-   "year": 2021,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3ac5236a-3bd8-44c6-ab60-69b013594ae6.jpg",
+   "artist": "Franz Ferdinand",
+   "title": "Right Thoughts, Right Words, Right Action",
+   "year": 2013,
+   "score": 85,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d6294f6e-6ec3-4e17-9381-9377598f2eb7.jpg",
    "genres": [
-    "pop",
-    "alternative pop",
-    "ambient pop"
+    "indie rock",
+    "dance-punk",
+    "post-punk revival"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-11-30",
+   "keys": [
+    "矢野顕子 [Akiko Yano]::Tadaima",
+    "Oasis::Time Flies... 1994-2009",
+    "Warren G::Regulate... G Funk Era",
+    "Sun Kil Moon::Benji",
+    "Franz Ferdinand::Right Thoughts, Right Words, Right Action"
+   ]
+  },
   {
    "date": "2026-11-29",
    "keys": [
@@ -651,16 +661,6 @@
     "Daphni::Cherry",
     "Melt-Banana::Cell Scape",
     "Daughters::Daughters"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "keys": [
-    "Company Flow::Funcrusher Plus",
-    "Mississippi John Hurt::Rediscovered (Mississippi John Hurt)",
-    "Injury Reserve::Floss",
-    "Linkin Park::Reanimation",
-    "King Gizzard & The Lizard Wizard::Infest the Rats' Nest"
    ]
   }
  ]
