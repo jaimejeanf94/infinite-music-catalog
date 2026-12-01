@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:13:10.345Z",
+ "generated": "2026-12-01T20:34:04.065Z",
  "totals": {
   "albums": 4481,
   "rated": 504,
@@ -502,7 +502,7 @@
    "title": "Name corrections held back",
    "why": "The nightly scan found these but would not apply them: a changed sequence number, a gained or lost word, or a dropped collaborator.",
    "action": "rename",
-   "count": 9,
+   "count": 10,
    "items": [
     {
      "artist": "Asian Glow & Parannoul",
@@ -606,6 +606,21 @@
      "was": {
       "artist": "Drudkh",
       "title": "Кров у наших криницях (Blood in Our Wells)"
+     },
+     "apply": "Rename"
+    },
+    {
+     "artist": "Kyle Dixon & Michael Stein",
+     "title": "Stranger Things, Vol 1",
+     "note": "Kyle Dixon & Michael Stein — Stranger Things 2   (sequence number changed (Pt. 2 / Vol. 3 / Part One); looser than the confident band)",
+     "suggest": {
+      "artist": "Kyle Dixon & Michael Stein",
+      "title": "Stranger Things 2"
+     },
+     "subject": "rename:Kyle Dixon & Michael Stein::Stranger Things, Vol 1",
+     "was": {
+      "artist": "Kyle Dixon & Michael Stein",
+      "title": "Stranger Things, Vol 1"
      },
      "apply": "Rename"
     },
@@ -4686,7 +4701,7 @@
     {
      "artist": "2 Many DJ's",
      "title": "Blue",
-     "note": "looked for on 2026-11-17",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -4698,7 +4713,7 @@
     {
      "artist": "2 Many DJ's",
      "title": "Despacio",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -4794,7 +4809,7 @@
     {
      "artist": "Arcade Fire and Owen Pallett",
      "title": "Her Original Motion Picture Score",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5214,7 +5229,7 @@
     {
      "artist": "Delaeny & Bonney",
      "title": "The Originial Delaney & Bonnie",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5268,7 +5283,7 @@
     {
      "artist": "DJ Premier Worldwide Mix by soulchasers on #SoundCloud",
      "title": "DJ Premier Worldwide Mix by soulchasers on #SoundCloud",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5304,7 +5319,7 @@
     {
      "artist": "Djeli Moussa Diawara",
      "title": "Djeli Moussa Diawara",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5418,7 +5433,7 @@
     {
      "artist": "Faye Wong",
      "title": "浮躁 (Fúzào)",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5694,7 +5709,7 @@
     {
      "artist": "Jai Paul",
      "title": "Leak 04-13 (Bait Ones)",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5754,7 +5769,7 @@
     {
      "artist": "Joe Satriani",
      "title": "Essential Joe Satrini 1",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5784,7 +5799,7 @@
     {
      "artist": "John Tabalot",
      "title": "Fin",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -5970,7 +5985,7 @@
     {
      "artist": "Litourgiya",
      "title": "Batushka",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {
@@ -6114,7 +6129,7 @@
     {
      "artist": "Ministry",
      "title": "Psalm 69: The Way To Succeed and The Way To Suck Eggs",
-     "note": "looked for on 2026-11-30",
+     "note": "looked for on 2026-12-01",
      "dismiss": "Not there"
     },
     {

@@ -1,68 +1,78 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "picks": [
   {
-   "artist": "矢野顕子 [Akiko Yano]",
-   "title": "Tadaima",
-   "year": 1983,
+   "artist": "Miles Davis",
+   "title": "Birth of the Cool",
+   "year": 1957,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06a67eeaced6b5dd.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/903d5fe8-ab43-33b2-9411-6738af50de19.jpg",
    "genres": [
-    "j-pop",
-    "art pop",
-    "jazz"
+    "jazz",
+    "cool jazz",
+    "bebop"
    ]
   },
   {
-   "artist": "Oasis",
-   "title": "Time Flies... 1994-2009",
-   "year": 2010,
+   "artist": "Violent Femmes",
+   "title": "Violent Femmes",
+   "year": 1983,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fccca8e6-8869-47b4-9665-9c2cd9f19911.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/616a1d80-83d0-3234-bf71-fe3de8109f99.jpg",
    "genres": [
     "rock",
     "alternative rock",
-    "britpop"
+    "indie rock"
    ]
   },
   {
-   "artist": "Warren G",
-   "title": "Regulate... G Funk Era",
-   "year": 1994,
+   "artist": "Depeche Mode",
+   "title": "The Singles 86>98",
+   "year": 1998,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7d2ec03f-4abb-3fef-b7e5-465334a47b54.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5d8c9a9a-c60b-33a7-a7cf-286ddb51c86c.jpg",
    "genres": [
-    "g-funk",
-    "gangsta rap",
-    "hip hop"
+    "synth-pop",
+    "alternative dance",
+    "electronic"
    ]
   },
   {
-   "artist": "Sun Kil Moon",
-   "title": "Benji",
-   "year": 2014,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9e14617c-3842-4d5f-bef4-16b38f2c9f4e.jpg",
-   "genres": [
-    "singer-songwriter",
-    "folk rock",
-    "contemporary folk"
-   ]
-  },
-  {
-   "artist": "Franz Ferdinand",
-   "title": "Right Thoughts, Right Words, Right Action",
+   "artist": "Chief Keef",
+   "title": "Almighty So",
    "year": 2013,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d6294f6e-6ec3-4e17-9381-9377598f2eb7.jpg",
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6232bcb9-4179-4216-b316-f1a922a10a22.jpg",
    "genres": [
-    "indie rock",
-    "dance-punk",
-    "post-punk revival"
+    "hardcore hip hop",
+    "chicago drill",
+    "gangsta rap"
+   ]
+  },
+  {
+   "artist": "Haru Nemuri",
+   "title": "Lovetheism",
+   "year": 2020,
+   "score": 75,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fde4e606795395f1.jpg",
+   "genres": [
+    "j-pop",
+    "post-hardcore",
+    "noise"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-01",
+   "keys": [
+    "Miles Davis::Birth of the Cool",
+    "Violent Femmes::Violent Femmes",
+    "Depeche Mode::The Singles 86>98",
+    "Chief Keef::Almighty So",
+    "Haru Nemuri::Lovetheism"
+   ]
+  },
   {
    "date": "2026-11-30",
    "keys": [
@@ -651,16 +661,6 @@
     "Tom Waits::Bone Machine",
     "At the Drive-In::Relationship Of Command",
     "David Bowie::The Rise and Fall of Ziggy Stardust and the Spiders From Mars"
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "keys": [
-    "The Damned::Machine Gun Etiquette",
-    "Injury Reserve::By The Time I Get to Phoenix",
-    "Daphni::Cherry",
-    "Melt-Banana::Cell Scape",
-    "Daughters::Daughters"
    ]
   }
  ]
