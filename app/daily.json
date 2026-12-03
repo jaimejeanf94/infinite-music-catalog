@@ -1,68 +1,77 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "picks": [
   {
-   "artist": "Miles Davis",
-   "title": "Birth of the Cool",
-   "year": 1957,
+   "artist": "The Doors",
+   "title": "The Best of The Doors",
+   "year": 1985,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/903d5fe8-ab43-33b2-9411-6738af50de19.jpg",
-   "genres": [
-    "jazz",
-    "cool jazz",
-    "bebop"
-   ]
-  },
-  {
-   "artist": "Violent Femmes",
-   "title": "Violent Femmes",
-   "year": 1983,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/616a1d80-83d0-3234-bf71-fe3de8109f99.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d92df91a-42e3-31c9-8ec6-982d08924448.jpg",
    "genres": [
     "rock",
-    "alternative rock",
-    "indie rock"
+    "blues rock",
+    "classic rock"
    ]
   },
   {
-   "artist": "Depeche Mode",
-   "title": "The Singles 86>98",
-   "year": 1998,
+   "artist": "Kreator",
+   "title": "Coma of Souls",
+   "year": 1990,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5d8c9a9a-c60b-33a7-a7cf-286ddb51c86c.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/60ded5ee-2661-302b-808a-fcc176e1d5b1.jpg",
    "genres": [
-    "synth-pop",
-    "alternative dance",
-    "electronic"
+    "thrash metal",
+    "rock"
    ]
   },
   {
-   "artist": "Chief Keef",
-   "title": "Almighty So",
-   "year": 2013,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6232bcb9-4179-4216-b316-f1a922a10a22.jpg",
+   "artist": "Faith No More",
+   "title": "King for a Day... Fool for a Lifetime",
+   "year": 1995,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1428e1d2-119e-3739-bee7-42bb6835a7f9.jpg",
    "genres": [
-    "hardcore hip hop",
-    "chicago drill",
-    "gangsta rap"
+    "alternative rock",
+    "rock",
+    "alternative metal"
    ]
   },
   {
-   "artist": "Haru Nemuri",
-   "title": "Lovetheism",
-   "year": 2020,
+   "artist": "Denzel Curry",
+   "title": "13",
+   "year": 2017,
    "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fde4e606795395f1.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2ec6bcf8-53a5-4ab0-926d-5524ddc76672.jpg",
    "genres": [
-    "j-pop",
-    "post-hardcore",
-    "noise"
+    "hip hop",
+    "southern hip hop",
+    "trap metal"
+   ]
+  },
+  {
+   "artist": "The Beatles",
+   "title": "Revolver",
+   "year": 1966,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/72d15666-99a7-321e-b1f3-a3f8c09dff9f.jpg",
+   "genres": [
+    "rock",
+    "psychedelic rock",
+    "pop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-03",
+   "keys": [
+    "The Doors::The Best of The Doors",
+    "Kreator::Coma of Souls",
+    "Faith No More::King for a Day... Fool for a Lifetime",
+    "Denzel Curry::13",
+    "The Beatles::Revolver"
+   ]
+  },
   {
    "date": "2026-12-01",
    "keys": [
@@ -651,16 +660,6 @@
     "Feist::Metals",
     "Godspeed You Black Emperor::Slow Riot for New Zero Kanada",
     "JPEGMAFIA::Veteran"
-   ]
-  },
-  {
-   "date": "2026-10-03",
-   "keys": [
-    "William Basinski::The Disintegration Loops III",
-    "Sly & The Family Stone::Greatest Hits (Sly & The Family Stone)",
-    "Tom Waits::Bone Machine",
-    "At the Drive-In::Relationship Of Command",
-    "David Bowie::The Rise and Fall of Ziggy Stardust and the Spiders From Mars"
    ]
   }
  ]
