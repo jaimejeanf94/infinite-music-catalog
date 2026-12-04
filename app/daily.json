@@ -1,67 +1,78 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "picks": [
   {
-   "artist": "The Doors",
-   "title": "The Best of The Doors",
-   "year": 1985,
+   "artist": "Bad Bunny",
+   "title": "DeBÍ TiRAR MáS FOToS",
+   "year": 2025,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d92df91a-42e3-31c9-8ec6-982d08924448.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b3073a10-2d7c-484c-b387-e49ae629da3d.jpg",
    "genres": [
-    "rock",
-    "blues rock",
-    "classic rock"
+    "reggaeton",
+    "salsa",
+    "plena"
    ]
   },
   {
-   "artist": "Kreator",
-   "title": "Coma of Souls",
-   "year": 1990,
+   "artist": "Beach House",
+   "title": "Teen Dream",
+   "year": 2010,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/60ded5ee-2661-302b-808a-fcc176e1d5b1.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4114f899-a9d2-48a8-b597-8a5ca8bb6847.jpg",
    "genres": [
-    "thrash metal",
-    "rock"
+    "indie pop",
+    "dream pop",
+    "electronic"
    ]
   },
   {
-   "artist": "Faith No More",
-   "title": "King for a Day... Fool for a Lifetime",
-   "year": 1995,
+   "artist": "Vitalic",
+   "title": "OK Cowboy",
+   "year": 2005,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1428e1d2-119e-3739-bee7-42bb6835a7f9.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0585c0e8-91fa-3f7c-a3f8-5740a959393f.jpg",
    "genres": [
-    "alternative rock",
-    "rock",
-    "alternative metal"
+    "electronic",
+    "electro",
+    "techno"
    ]
   },
   {
-   "artist": "Denzel Curry",
-   "title": "13",
-   "year": 2017,
+   "artist": "Natalia Lafourcade",
+   "title": "Cancionera",
+   "year": 2025,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8b4859fb-c847-4926-8766-426883273e0c.jpg",
+   "genres": [
+    "singer-songwriter",
+    "bolero",
+    "latin"
+   ]
+  },
+  {
+   "artist": "Morbid Angel",
+   "title": "Altars of Madness",
+   "year": 1989,
    "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2ec6bcf8-53a5-4ab0-926d-5524ddc76672.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e5be441e-53ec-376a-b261-426e8f06e144.jpg",
    "genres": [
-    "hip hop",
-    "southern hip hop",
-    "trap metal"
-   ]
-  },
-  {
-   "artist": "The Beatles",
-   "title": "Revolver",
-   "year": 1966,
-   "score": 95,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/72d15666-99a7-321e-b1f3-a3f8c09dff9f.jpg",
-   "genres": [
-    "rock",
-    "psychedelic rock",
-    "pop"
+    "death metal",
+    "metal",
+    "rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-04",
+   "keys": [
+    "Bad Bunny::DeBÍ TiRAR MáS FOToS",
+    "Beach House::Teen Dream",
+    "Vitalic::OK Cowboy",
+    "Natalia Lafourcade::Cancionera",
+    "Morbid Angel::Altars of Madness"
+   ]
+  },
   {
    "date": "2026-12-03",
    "keys": [
@@ -650,16 +661,6 @@
     "Amy Winehouse::Frank",
     "Mount Eerie::Wind's Poem",
     "The Cure::Disintegration"
-   ]
-  },
-  {
-   "date": "2026-10-04",
-   "keys": [
-    "Iron Maiden::Piece Of Mind",
-    "Beach House::Bloom",
-    "Feist::Metals",
-    "Godspeed You Black Emperor::Slow Riot for New Zero Kanada",
-    "JPEGMAFIA::Veteran"
    ]
   }
  ]

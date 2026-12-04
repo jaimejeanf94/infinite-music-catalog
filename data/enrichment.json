@@ -2560,10 +2560,13 @@
   "apple_checked": "2026-09-21"
  },
  "Utada Hikaru::Fantôme": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-04",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-04"
  },
  "Triángulo de Amor Bizarro::Triángulo de Amor Bizarro": {
   "status": "ok",
@@ -8577,7 +8580,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-03",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/b9a48cc0b2e2e7520c8a32cefb0e2f79/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-03"
+  "cover_cached": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "A Tribe Called Quest::We Got it From Here… Thank You 4 your Services": {
   "status": "ok",
@@ -27477,7 +27481,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Deltron 3030::Deltron 3030": {
   "status": "ok",
@@ -36758,7 +36763,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-03",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/37d2d702e8b11eb599ba364974353094/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-03"
+  "cover_cached": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Girls::Album": {
   "status": "ok",
@@ -39304,7 +39310,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/3fd145854c044463be2052938afb80ef/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-03"
+  "cover_cached": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Hiroshi Yoshimura::Green": {
   "status": "partial",
@@ -56408,7 +56415,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/cac30c43c6a5c79bfad41ee765a3f3e4/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-03"
+  "cover_cached": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Mon Laferte::Autopoiética": {
   "status": "ok",
@@ -59189,7 +59197,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Nicolas Jaar::Cenizas": {
   "status": "ok",
@@ -83334,7 +83343,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-03",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/391d0be9c15cba62bcb5c6be7a7c680c/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-03"
+  "cover_cached": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "The Police::Every Breath You Take: The Singles": {
   "status": "ok",
@@ -97501,7 +97511,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Litourgiya::Batushka": {
   "status": "nomatch",
@@ -97510,7 +97521,8 @@
   "genres": [],
   "tried": "2026-12-03",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-03",
+  "rename_checked": "2026-12-04"
  },
  "Louis Jordan::Five Guys Named Moe: Original Decca Recordings Vol. 2": {
   "status": "ok",
@@ -97770,7 +97782,7 @@
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-03"
+  "apple_checked": "2026-12-04"
  },
  "ミドリ [Midori]::Hello Everyone. Nice to Meet you. We are Midori": {
   "status": "nomatch",
@@ -101213,5 +101225,25 @@
   "apple_checked": "2026-11-24",
   "cover_source_url": "https://coverartarchive.org/release-group/b2b8e3de-a779-4a7c-b3a5-d62468a9cbe3/front-500",
   "cover_cached": "2026-11-24"
+ },
+ "Picture::Uuuuuuuu": {
+  "status": "ok",
+  "mbid": "7c3e1fc5-1758-4612-b949-4cff50651f83",
+  "genres": [
+   "electronic",
+   "techno"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7c3e1fc5-1758-4612-b949-4cff50651f83.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-04",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/uuuuuuuu/6821957116",
+  "apple_title": "Uuuuuuuu",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-04",
+  "cover_source_url": "https://coverartarchive.org/release-group/7c3e1fc5-1758-4612-b949-4cff50651f83/front-500",
+  "cover_cached": "2026-12-04"
  }
 }
