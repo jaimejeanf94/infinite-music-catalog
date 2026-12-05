@@ -2566,7 +2566,8 @@
   "genres": [],
   "tried": "2026-12-04",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-04"
+  "apple_checked": "2026-12-04",
+  "rename_checked": "2026-12-05"
  },
  "Triángulo de Amor Bizarro::Triángulo de Amor Bizarro": {
   "status": "ok",
@@ -97782,7 +97783,7 @@
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-04"
+  "apple_checked": "2026-12-05"
  },
  "ミドリ [Midori]::Hello Everyone. Nice to Meet you. We are Midori": {
   "status": "nomatch",
@@ -100095,7 +100096,7 @@
   "cover_from": "coverartarchive",
   "mb_year": "2002",
   "checked": "2026-10-06",
-  "apple_checked": "2026-11-05",
+  "apple_checked": "2026-12-05",
   "cover_source_url": "https://coverartarchive.org/release-group/096a9c11-426b-3c6d-b092-537a3c6a7e91/front-500",
   "cover_cached": "2026-10-06",
   "apple_status": "nomatch"

@@ -1,68 +1,78 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "picks": [
   {
-   "artist": "Bad Bunny",
-   "title": "DeBÍ TiRAR MáS FOToS",
-   "year": 2025,
+   "artist": "Atoms For Peace",
+   "title": "Amok",
+   "year": 2013,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b3073a10-2d7c-484c-b387-e49ae629da3d.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8fce1d86-c5fb-44b7-939c-53554d5a40eb.jpg",
    "genres": [
-    "reggaeton",
-    "salsa",
-    "plena"
-   ]
-  },
-  {
-   "artist": "Beach House",
-   "title": "Teen Dream",
-   "year": 2010,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4114f899-a9d2-48a8-b597-8a5ca8bb6847.jpg",
-   "genres": [
-    "indie pop",
-    "dream pop",
+    "idm",
+    "rock",
     "electronic"
    ]
   },
   {
-   "artist": "Vitalic",
-   "title": "OK Cowboy",
-   "year": 2005,
+   "artist": "Exuma",
+   "title": "Exuma",
+   "year": 1970,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0585c0e8-91fa-3f7c-a3f8-5740a959393f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fcc0d3b8-d932-36f4-ad5c-9be0b62c592a.jpg",
    "genres": [
-    "electronic",
-    "electro",
-    "techno"
+    "folk",
+    "blues",
+    "avant-folk"
    ]
   },
   {
-   "artist": "Natalia Lafourcade",
-   "title": "Cancionera",
-   "year": 2025,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8b4859fb-c847-4926-8766-426883273e0c.jpg",
+   "artist": "The Black Keys",
+   "title": "Rubber Factory",
+   "year": 2004,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dc7f0c9d-fd57-33a2-bfd9-b345315c2258.jpg",
    "genres": [
-    "singer-songwriter",
-    "bolero",
-    "latin"
+    "blues rock",
+    "rock",
+    "alternative rock"
    ]
   },
   {
-   "artist": "Morbid Angel",
-   "title": "Altars of Madness",
-   "year": 1989,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e5be441e-53ec-376a-b261-426e8f06e144.jpg",
+   "artist": "Linkin Park",
+   "title": "Reanimation",
+   "year": 2001,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bd0fa028-36ce-3e0e-81f2-e7d2b3e058c1.jpg",
    "genres": [
-    "death metal",
-    "metal",
-    "rock"
+    "breakbeat",
+    "rock",
+    "alternative metal"
+   ]
+  },
+  {
+   "artist": "Godspeed You Black Emperor",
+   "title": "Yanqui U.X.O",
+   "year": 2002,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fc3cf08c-3273-3af3-84ed-ab9782a72505.jpg",
+   "genres": [
+    "post-rock",
+    "rock",
+    "instrumental"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-05",
+   "keys": [
+    "Atoms For Peace::Amok",
+    "Exuma::Exuma",
+    "The Black Keys::Rubber Factory",
+    "Linkin Park::Reanimation",
+    "Godspeed You Black Emperor::Yanqui U.X.O"
+   ]
+  },
   {
    "date": "2026-12-04",
    "keys": [
@@ -651,16 +661,6 @@
     "The Backseat Lovers::When We Were Friends",
     "G Jones::Illusory Tracks",
     "Charli XCX::Charli"
-   ]
-  },
-  {
-   "date": "2026-10-05",
-   "keys": [
-    "Iron Maiden::Best of the Beast",
-    "Steely Dan::The Royal Scam",
-    "Amy Winehouse::Frank",
-    "Mount Eerie::Wind's Poem",
-    "The Cure::Disintegration"
    ]
   }
  ]
