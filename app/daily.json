@@ -1,68 +1,76 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "picks": [
   {
-   "artist": "Atoms For Peace",
-   "title": "Amok",
-   "year": 2013,
+   "artist": "Julie Byrn",
+   "title": "The Greater Wings",
+   "year": 2023,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8fce1d86-c5fb-44b7-939c-53554d5a40eb.jpg",
-   "genres": [
-    "idm",
-    "rock",
-    "electronic"
-   ]
-  },
-  {
-   "artist": "Exuma",
-   "title": "Exuma",
-   "year": 1970,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fcc0d3b8-d932-36f4-ad5c-9be0b62c592a.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f18cca3d-fb8c-4c7a-9fc2-abf2f7ba2c9e.jpg",
    "genres": [
     "folk",
-    "blues",
-    "avant-folk"
-   ]
-  },
-  {
-   "artist": "The Black Keys",
-   "title": "Rubber Factory",
-   "year": 2004,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dc7f0c9d-fd57-33a2-bfd9-b345315c2258.jpg",
-   "genres": [
-    "blues rock",
     "rock",
     "alternative rock"
    ]
   },
   {
-   "artist": "Linkin Park",
-   "title": "Reanimation",
-   "year": 2001,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bd0fa028-36ce-3e0e-81f2-e7d2b3e058c1.jpg",
+   "artist": "Thinking Fellers Union Local 282",
+   "title": "Strangers From The Universe",
+   "year": 1994,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34d3be0f-3bc6-3132-bb0b-a2b9fb9b9ef2.jpg",
    "genres": [
-    "breakbeat",
     "rock",
-    "alternative metal"
+    "experimental",
+    "indie rock"
    ]
   },
   {
-   "artist": "Godspeed You Black Emperor",
-   "title": "Yanqui U.X.O",
-   "year": 2002,
-   "score": 95,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fc3cf08c-3273-3af3-84ed-ab9782a72505.jpg",
+   "artist": "Jean Michel Jarre",
+   "title": "Oxygène",
+   "year": 1976,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a84ecb83-9622-3f9a-9759-154505443ca8.jpg",
    "genres": [
-    "post-rock",
+    "electronic",
+    "ambient",
+    "electro"
+   ]
+  },
+  {
+   "artist": "Phosphorescent",
+   "title": "C'est La Vie",
+   "year": 2018,
+   "score": 75,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d763b8bf-7760-4c19-9dc0-c279c40db155.jpg",
+   "genres": [
     "rock",
-    "instrumental"
+    "alternative rock",
+    "indie rock"
+   ]
+  },
+  {
+   "artist": "Mach-Hommy",
+   "title": "RICHAXXHAITIAN",
+   "year": 2024,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4123546e-2fbe-436e-b103-be9c84364949.jpg",
+   "genres": [
+    "hip hop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "keys": [
+    "Julie Byrn::The Greater Wings",
+    "Thinking Fellers Union Local 282::Strangers From The Universe",
+    "Jean Michel Jarre::Oxygène",
+    "Phosphorescent::C'est La Vie",
+    "Mach-Hommy::RICHAXXHAITIAN"
+   ]
+  },
   {
    "date": "2026-12-05",
    "keys": [
@@ -651,16 +659,6 @@
     "Premiata Forneria Marconi::Storia di un minuto",
     "Kendrick Lamar::untitled. unmastered.",
     "My Chemical Romance::The Black Parade"
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "keys": [
-    "Immolation::Close to a World Below",
-    "Mogwai::Hardcore Will Never Die, But You Will",
-    "The Backseat Lovers::When We Were Friends",
-    "G Jones::Illusory Tracks",
-    "Charli XCX::Charli"
    ]
   }
  ]

@@ -97780,10 +97780,13 @@
   "apple_status": "nomatch"
  },
  "Various Artists::The Music on My Head (African CD)": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-06",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-05"
+  "apple_checked": "2026-12-06"
  },
  "ミドリ [Midori]::Hello Everyone. Nice to Meet you. We are Midori": {
   "status": "nomatch",
