@@ -1,66 +1,78 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "picks": [
   {
-   "artist": "Julie Byrn",
-   "title": "The Greater Wings",
-   "year": 2023,
+   "artist": "New Order",
+   "title": "Technique",
+   "year": 1989,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f18cca3d-fb8c-4c7a-9fc2-abf2f7ba2c9e.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a0902fc4-e3d9-3b2b-bc94-cd4d0e59db29.jpg",
    "genres": [
-    "folk",
-    "rock",
-    "alternative rock"
-   ]
-  },
-  {
-   "artist": "Thinking Fellers Union Local 282",
-   "title": "Strangers From The Universe",
-   "year": 1994,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34d3be0f-3bc6-3132-bb0b-a2b9fb9b9ef2.jpg",
-   "genres": [
-    "rock",
-    "experimental",
-    "indie rock"
-   ]
-  },
-  {
-   "artist": "Jean Michel Jarre",
-   "title": "Oxygène",
-   "year": 1976,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a84ecb83-9622-3f9a-9759-154505443ca8.jpg",
-   "genres": [
+    "synth-pop",
     "electronic",
-    "ambient",
-    "electro"
+    "pop"
    ]
   },
   {
-   "artist": "Phosphorescent",
-   "title": "C'est La Vie",
-   "year": 2018,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d763b8bf-7760-4c19-9dc0-c279c40db155.jpg",
+   "artist": "Pink Floyd",
+   "title": "The Piper at the Gates of Dawn",
+   "year": 1967,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60.jpg",
+   "genres": [
+    "psychedelic rock",
+    "rock",
+    "space rock"
+   ]
+  },
+  {
+   "artist": "Chelsea Wolfe",
+   "title": "Pain is Beauty",
+   "year": 2013,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/50ef8504-86ca-4f2f-b46f-006458e416f3.jpg",
    "genres": [
     "rock",
-    "alternative rock",
-    "indie rock"
+    "folk",
+    "dark wave"
    ]
   },
   {
-   "artist": "Mach-Hommy",
-   "title": "RICHAXXHAITIAN",
-   "year": 2024,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4123546e-2fbe-436e-b103-be9c84364949.jpg",
+   "artist": "Kaytranada",
+   "title": "99.9%",
+   "year": 2016,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2f915251-f0f3-4a08-9f31-4f3cbcfcbf3b.jpg",
    "genres": [
-    "hip hop"
+    "house",
+    "electronic",
+    "contemporary r&b"
+   ]
+  },
+  {
+   "artist": "Nick Cave & The Bad Seeds",
+   "title": "Let Love In",
+   "year": 1994,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f369d4bf-71f1-31f5-9e01-ffdbf15acdbe.jpg",
+   "genres": [
+    "alternative rock",
+    "post-punk",
+    "rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-07",
+   "keys": [
+    "New Order::Technique",
+    "Pink Floyd::The Piper at the Gates of Dawn",
+    "Chelsea Wolfe::Pain is Beauty",
+    "Kaytranada::99.9%",
+    "Nick Cave & The Bad Seeds::Let Love In"
+   ]
+  },
   {
    "date": "2026-12-06",
    "keys": [
@@ -649,16 +661,6 @@
     "John Prine::John Prine",
     "The Pogues::If I Should Fall From Grace With God",
     "Laurie Anderson::Big Science"
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "keys": [
-    "Dollar Brand (Abdullah Ibrahim)::African Marketplace",
-    "Joy Division::Heart and Soul",
-    "Premiata Forneria Marconi::Storia di un minuto",
-    "Kendrick Lamar::untitled. unmastered.",
-    "My Chemical Romance::The Black Parade"
    ]
   }
  ]
