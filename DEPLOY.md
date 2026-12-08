@@ -3,7 +3,7 @@
 > **Already done.** The app is live at
 > <https://infinite-music-catalog.vercel.app>, Supabase holds the collection,
 > their covers are cached in Storage as they are found, and the nightly job
-> runs at 00:37 Mexico City time.
+> runs at 21:37 Mexico City time.
 > This is kept as the record of how, and for standing it up again.
 
 Everything here is a one-off. Once it is done, the app is public, the nightly
@@ -90,7 +90,7 @@ gh secret list
 ```
 
 Until these exist, the workflow runs but skips every database step. The run is
-at **00:37 daily, Mexico City time**.
+at **21:37 daily, Mexico City time**.
 
 To watch one immediately instead of waiting:
 
