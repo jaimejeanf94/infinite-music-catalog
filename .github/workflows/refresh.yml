@@ -21,15 +21,20 @@ name: Refresh catalogue
 
 on:
   schedule:
-    # 00:37 every night in Mexico City. The time zone is named rather than
+    # 21:37 every night in Mexico City. The time zone is named rather than
     # converted to UTC, so the schedule reads in the time it is meant in.
+    #
+    # Evening, not after midnight. GitHub starts these runs hours late, and
+    # here an earlier start has still meant an earlier finish: 00:37 landed
+    # around 6 AM, 21:00 around 2-4 AM at first (5-6:30 AM by December 2026).
+    # 21:37 also falls after the Mac's 21:00 playlist backup.
     #
     # The minute is deliberately not :00. GitHub queues scheduled runs, and
     # the top of the hour is its busiest slot: "0 7" (UTC) landed five and
     # six and a half hours late on its first two nights. GitHub's docs also
     # say a run queued at a busy enough moment can be dropped altogether,
     # and advise any other minute of the hour.
-    - cron: "0 21 * * *"
+    - cron: "37 21 * * *"
       timezone: "America/Mexico_City"
   workflow_dispatch:
     inputs:

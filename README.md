@@ -268,7 +268,7 @@ node scripts/export.mjs
 ### Runs itself, nightly, on GitHub's machines
 
 You never type these. `.github/workflows/refresh.yml` runs them in this order
-at 00:37 Mexico City time, whether or not your computer is on. Section 4 has
+at 21:37 Mexico City time, whether or not your computer is on. Section 4 has
 the detail.
 
 | Script | What it does |
@@ -388,7 +388,7 @@ enrichment store in memory and would overwrite the changes on its next save.
 
 ## 4. The nightly flow
 
-`.github/workflows/refresh.yml`, 00:37 Mexico City time. Your computer can be
+`.github/workflows/refresh.yml`, 21:37 Mexico City time. Your computer can be
 closed.
 
 1. **Export** — database → `data/albums.csv`
@@ -419,8 +419,10 @@ is capped at six hours.
 **Scheduled runs are neither punctual nor guaranteed.** GitHub queues them on
 shared runners. The schedule used to be 07:00 UTC — on the hour, the busiest
 slot there is — and its first two runs landed five and six and a half hours
-late. It now sits at 00:37, off the hour, as GitHub's docs advise. The same
-docs say that under enough load a queued run may be dropped altogether.
+late. 00:37 Mexico City landed around 6 AM; 21:00 landed around 2–4 AM at
+first, drifting to 5–6:30 AM by December 2026. An earlier start still finishes
+earlier, so the run starts in the evening: 21:37, off the hour as GitHub's docs
+advise, and after the Mac's 21:00 playlist backup. The same docs say that under enough load a queued run may be dropped altogether.
 Nothing is lost when one is, because every step picks up where the last one
 stopped; that day just has no backup commit, and the front page keeps the
 previous five until the next run — or until you press **Run workflow**.
