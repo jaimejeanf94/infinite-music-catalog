@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T12:23:59.828Z",
+ "generated": "2026-12-08T13:36:09.893Z",
  "totals": {
-  "albums": 4482,
-  "rated": 505,
-  "withCover": 4481,
-  "withGenres": 4477,
-  "matched": 4364,
+  "albums": 4483,
+  "rated": 508,
+  "withCover": 4482,
+  "withGenres": 4478,
+  "matched": 4365,
   "apple": 3733
  },
  "sections": [
@@ -4678,7 +4678,7 @@
    "title": "No Apple Music link",
    "why": "Apple Music has nothing under this name. Paste the link on the album's page if it is there, or say it is not.",
    "action": "link",
-   "count": 449,
+   "count": 450,
    "items": [
     {
      "artist": "$ilkmoney",

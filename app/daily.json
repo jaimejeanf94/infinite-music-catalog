@@ -1,68 +1,78 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "picks": [
   {
-   "artist": "New Order",
-   "title": "Technique",
-   "year": 1989,
+   "artist": "The Antlers",
+   "title": "Burst Apart",
+   "year": 2011,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a0902fc4-e3d9-3b2b-bc94-cd4d0e59db29.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4dea1228-ac06-49d0-adb5-c216cf84a68a.jpg",
    "genres": [
-    "synth-pop",
-    "electronic",
-    "pop"
-   ]
-  },
-  {
-   "artist": "Pink Floyd",
-   "title": "The Piper at the Gates of Dawn",
-   "year": 1967,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6792b6d1-4e65-3c3c-9d20-d08aa1dcfc60.jpg",
-   "genres": [
-    "psychedelic rock",
+    "indie rock",
     "rock",
-    "space rock"
+    "dream pop"
    ]
   },
   {
-   "artist": "Chelsea Wolfe",
-   "title": "Pain is Beauty",
-   "year": 2013,
+   "artist": "Russian Circles",
+   "title": "Gwneva",
+   "year": 2009,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/50ef8504-86ca-4f2f-b46f-006458e416f3.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c71987f9-ca51-4699-bb17-51bc81453b50.jpg",
    "genres": [
-    "rock",
-    "folk",
-    "dark wave"
-   ]
-  },
-  {
-   "artist": "Kaytranada",
-   "title": "99.9%",
-   "year": 2016,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2f915251-f0f3-4a08-9f31-4f3cbcfcbf3b.jpg",
-   "genres": [
-    "house",
-    "electronic",
-    "contemporary r&b"
-   ]
-  },
-  {
-   "artist": "Nick Cave & The Bad Seeds",
-   "title": "Let Love In",
-   "year": 1994,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f369d4bf-71f1-31f5-9e01-ffdbf15acdbe.jpg",
-   "genres": [
-    "alternative rock",
-    "post-punk",
+    "post-rock",
+    "post-metal",
     "rock"
+   ]
+  },
+  {
+   "artist": "Wednesday",
+   "title": "Rat Saw God",
+   "year": 2023,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a0ad316d-89a2-4f49-b439-8296ca98be01.jpg",
+   "genres": [
+    "indie rock",
+    "alternative country",
+    "shoegaze"
+   ]
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Hunky Dory",
+   "year": 1971,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/743b0b2e-a23a-3182-950e-232f8cb0dfb7.jpg",
+   "genres": [
+    "rock",
+    "art rock",
+    "glam rock"
+   ]
+  },
+  {
+   "artist": "Maruja",
+   "title": "Tír na nÓg",
+   "year": 2025,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c5e310f7-4986-4464-8087-45b504127278.jpg",
+   "genres": [
+    "post-rock",
+    "jazz rock",
+    "jam band"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-08",
+   "keys": [
+    "The Antlers::Burst Apart",
+    "Russian Circles::Gwneva",
+    "Wednesday::Rat Saw God",
+    "David Bowie::Hunky Dory",
+    "Maruja::Tír na nÓg"
+   ]
+  },
   {
    "date": "2026-12-07",
    "keys": [
@@ -651,16 +661,6 @@
     "Joe Satriani::Surfing With the Alien",
     "Nick Cave & The Bad Seeds::No More Shall We Part",
     "Outkast::Atliens"
-   ]
-  },
-  {
-   "date": "2026-10-08",
-   "keys": [
-    "Denzel Curry::TA1300",
-    "The Magnetic Fields::50 Song Memoir 5",
-    "John Prine::John Prine",
-    "The Pogues::If I Should Fall From Grace With God",
-    "Laurie Anderson::Big Science"
    ]
   }
  ]
