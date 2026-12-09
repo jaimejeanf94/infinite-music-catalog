@@ -1,68 +1,77 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "picks": [
   {
-   "artist": "The Antlers",
-   "title": "Burst Apart",
-   "year": 2011,
+   "artist": "Various Artists",
+   "title": "Hotline Miami Soundtrack",
+   "year": 2022,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4dea1228-ac06-49d0-adb5-c216cf84a68a.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6fc8cc23-c86d-453d-a24a-c1e4353b194f.jpg",
    "genres": [
-    "indie rock",
+    "electronic",
+    "experimental",
+    "hip hop"
+   ]
+  },
+  {
+   "artist": "Various Artists",
+   "title": "Brainfeeder X",
+   "year": 2018,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/72ced35a-ea90-4692-8e91-b595fed5c1ce.jpg",
+   "genres": [
+    "electronic",
+    "jazz",
+    "hip hop"
+   ]
+  },
+  {
+   "artist": "Lorde",
+   "title": "Tennis Court",
+   "year": 2013,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4bd1726c-5240-4f6d-8e7c-5aa659c16bc3.jpg",
+   "genres": [
+    "pop",
+    "indie pop"
+   ]
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "My Favorite Things",
+   "year": 1961,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b60cdf20-74b7-3bed-b233-0f4818235895.jpg",
+   "genres": [
+    "jazz",
+    "modal jazz",
+    "post-bop"
+   ]
+  },
+  {
+   "artist": "The White Stripes",
+   "title": "The White Stripes",
+   "year": 1999,
+   "score": 85,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5c5589a7-1561-3b45-9ea9-650888413b4e.jpg",
+   "genres": [
     "rock",
-    "dream pop"
-   ]
-  },
-  {
-   "artist": "Russian Circles",
-   "title": "Gwneva",
-   "year": 2009,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c71987f9-ca51-4699-bb17-51bc81453b50.jpg",
-   "genres": [
-    "post-rock",
-    "post-metal",
-    "rock"
-   ]
-  },
-  {
-   "artist": "Wednesday",
-   "title": "Rat Saw God",
-   "year": 2023,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a0ad316d-89a2-4f49-b439-8296ca98be01.jpg",
-   "genres": [
-    "indie rock",
-    "alternative country",
-    "shoegaze"
-   ]
-  },
-  {
-   "artist": "David Bowie",
-   "title": "Hunky Dory",
-   "year": 1971,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/743b0b2e-a23a-3182-950e-232f8cb0dfb7.jpg",
-   "genres": [
-    "rock",
-    "art rock",
-    "glam rock"
-   ]
-  },
-  {
-   "artist": "Maruja",
-   "title": "Tír na nÓg",
-   "year": 2025,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c5e310f7-4986-4464-8087-45b504127278.jpg",
-   "genres": [
-    "post-rock",
-    "jazz rock",
-    "jam band"
+    "blues rock",
+    "garage rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-09",
+   "keys": [
+    "Various Artists::Hotline Miami Soundtrack",
+    "Various Artists::Brainfeeder X",
+    "Lorde::Tennis Court",
+    "John Coltrane::My Favorite Things",
+    "The White Stripes::The White Stripes"
+   ]
+  },
   {
    "date": "2026-12-08",
    "keys": [
@@ -651,16 +660,6 @@
     "Big Star::Third/Sister Lovers",
     "Ramones::Road to Ruin",
     "Chat Pile::Cool World"
-   ]
-  },
-  {
-   "date": "2026-10-09",
-   "keys": [
-    "Alvvays::Alvvays",
-    "Paul McCartney::Chaos and Creation in the Backyard",
-    "Joe Satriani::Surfing With the Alien",
-    "Nick Cave & The Bad Seeds::No More Shall We Part",
-    "Outkast::Atliens"
    ]
   }
  ]

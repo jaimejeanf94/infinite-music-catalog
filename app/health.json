@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T13:36:09.893Z",
+ "generated": "2026-12-09T17:17:52.954Z",
  "totals": {
   "albums": 4483,
-  "rated": 508,
+  "rated": 511,
   "withCover": 4482,
   "withGenres": 4478,
   "matched": 4365,
@@ -5049,7 +5049,7 @@
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes",
-     "note": "looked for on 2026-11-25",
+     "note": "looked for on 2026-12-09",
      "dismiss": "Not there"
     },
     {
