@@ -1,67 +1,76 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "picks": [
   {
-   "artist": "Various Artists",
-   "title": "Hotline Miami Soundtrack",
-   "year": 2022,
+   "artist": "Big K.R.I.T.",
+   "title": "Return of 4eva",
+   "year": 2011,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6fc8cc23-c86d-453d-a24a-c1e4353b194f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/93a8474d-b579-4548-9f2c-317dc4584b92.jpg",
    "genres": [
+    "hip hop",
     "electronic",
-    "experimental",
-    "hip hop"
+    "dirty south"
    ]
   },
   {
-   "artist": "Various Artists",
-   "title": "Brainfeeder X",
-   "year": 2018,
+   "artist": "Brian Eno",
+   "title": "Discreet Music",
+   "year": 1971,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/72ced35a-ea90-4692-8e91-b595fed5c1ce.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8aa4a5d9-808e-3aa9-9088-890efa7214b4.jpg",
    "genres": [
-    "electronic",
-    "jazz",
-    "hip hop"
+    "ambient",
+    "classical",
+    "rock"
    ]
   },
   {
-   "artist": "Lorde",
-   "title": "Tennis Court",
-   "year": 2013,
+   "artist": "Mastodon",
+   "title": "Remission",
+   "year": 2002,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4bd1726c-5240-4f6d-8e7c-5aa659c16bc3.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a87adcfd-8c65-3455-869b-25066046ebec.jpg",
    "genres": [
+    "sludge metal",
+    "progressive metal",
+    "rock"
+   ]
+  },
+  {
+   "artist": "Japanese Breakfast",
+   "title": "For Melancholy Brunettes (& sad women)",
+   "year": 2025,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3cc55d86-0df6-4721-9502-ac0822935202.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "artist": "Kelly Lee Owens",
+   "title": "Inner Song",
+   "year": 2017,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4f883542-76d0-4fb1-bd7f-f53ccd5e8bc3.jpg",
+   "genres": [
+    "electronic",
     "pop",
-    "indie pop"
-   ]
-  },
-  {
-   "artist": "John Coltrane",
-   "title": "My Favorite Things",
-   "year": 1961,
-   "score": 95,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b60cdf20-74b7-3bed-b233-0f4818235895.jpg",
-   "genres": [
-    "jazz",
-    "modal jazz",
-    "post-bop"
-   ]
-  },
-  {
-   "artist": "The White Stripes",
-   "title": "The White Stripes",
-   "year": 1999,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5c5589a7-1561-3b45-9ea9-650888413b4e.jpg",
-   "genres": [
-    "rock",
-    "blues rock",
-    "garage rock"
+    "techno"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-10",
+   "keys": [
+    "Big K.R.I.T.::Return of 4eva",
+    "Brian Eno::Discreet Music",
+    "Mastodon::Remission",
+    "Japanese Breakfast::For Melancholy Brunettes (& sad women)",
+    "Kelly Lee Owens::Inner Song"
+   ]
+  },
   {
    "date": "2026-12-09",
    "keys": [
@@ -650,16 +659,6 @@
     "Michael Kiwanuka::KIWANUKA",
     "John Coltrane & Duke Ellington::Duke Ellington & John Coltrane",
     "Daphni::Sizzling EP"
-   ]
-  },
-  {
-   "date": "2026-10-10",
-   "keys": [
-    "The Hives::Veni Vidi Vicious",
-    "Modest Mouse::The Moon And Antarctica",
-    "Big Star::Third/Sister Lovers",
-    "Ramones::Road to Ruin",
-    "Chat Pile::Cool World"
    ]
   }
  ]
