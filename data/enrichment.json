@@ -100470,7 +100470,8 @@
   "genres": [],
   "tried": "2026-12-10",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-10"
+  "apple_checked": "2026-12-10",
+  "rename_checked": "2026-12-11"
  },
  "Ciśnienie::[angry noises]": {
   "status": "ok",
@@ -100509,10 +100510,10 @@
   "cover_from": "coverartarchive",
   "mb_year": "2025",
   "checked": "2026-11-11",
-  "apple_status": "nomatch",
-  "apple_checked": "2026-11-11",
+  "apple_checked": "2026-12-11",
   "cover_source_url": "https://coverartarchive.org/release-group/8cc8316c-218c-4bc8-8b2f-920e7a32cfff/front-500",
-  "cover_cached": "2026-11-11"
+  "cover_cached": "2026-11-11",
+  "apple_status": "nomatch"
  },
  "Deafheaven::At Work in the Fields of the Bomb": {
   "status": "ok",
@@ -100619,14 +100620,14 @@
   "cover_from": "coverartarchive",
   "mb_year": "2022",
   "checked": "2026-11-11",
+  "apple_checked": "2026-12-11",
+  "cover_source_url": "https://coverartarchive.org/release-group/fd4149c9-9f35-4cce-b7bf-8ec1d5a25f8a/front-500",
+  "cover_cached": "2026-11-11",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/skinty-fia-edit-single/1783179443",
   "apple_title": "Skinty Fia (Edit) - Single",
   "apple_via": "search",
-  "apple_why": "the title is longer or shorter than yours",
-  "apple_checked": "2026-11-11",
-  "cover_source_url": "https://coverartarchive.org/release-group/fd4149c9-9f35-4cce-b7bf-8ec1d5a25f8a/front-500",
-  "cover_cached": "2026-11-11"
+  "apple_why": "the title is longer or shorter than yours"
  },
  "Gilla Band::Pugnello": {
   "status": "ok",
@@ -101069,7 +101070,8 @@
   "apple_why": "the title is longer or shorter than yours",
   "apple_checked": "2026-12-10",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/ee987bc5ae84a3e3d6143db84e91c0de/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-10"
+  "cover_cached": "2026-12-10",
+  "rename_checked": "2026-12-11"
  },
  "Westside Cowboy::It Goes On": {
   "status": "ok",

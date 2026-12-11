@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T18:51:35.746Z",
+ "generated": "2026-12-11T20:03:30.125Z",
  "totals": {
   "albums": 4483,
-  "rated": 511,
+  "rated": 512,
   "withCover": 4482,
   "withGenres": 4478,
   "matched": 4365,
@@ -5115,7 +5115,7 @@
     {
      "artist": "CMAT",
      "title": "EURO-COUNTRY",
-     "note": "looked for on 2026-11-11",
+     "note": "looked for on 2026-12-11",
      "dismiss": "Not there"
     },
     {

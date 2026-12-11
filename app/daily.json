@@ -1,66 +1,77 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "picks": [
   {
-   "artist": "Big K.R.I.T.",
-   "title": "Return of 4eva",
-   "year": 2011,
+   "artist": "King Crimson",
+   "title": "Larks' Tongues in Aspic",
+   "year": 1973,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/93a8474d-b579-4548-9f2c-317dc4584b92.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6d655093-4a0b-32ca-8d0e-b497d6ac781d.jpg",
    "genres": [
-    "hip hop",
-    "electronic",
-    "dirty south"
-   ]
-  },
-  {
-   "artist": "Brian Eno",
-   "title": "Discreet Music",
-   "year": 1971,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8aa4a5d9-808e-3aa9-9088-890efa7214b4.jpg",
-   "genres": [
-    "ambient",
-    "classical",
+    "progressive rock",
+    "art rock",
     "rock"
    ]
   },
   {
-   "artist": "Mastodon",
-   "title": "Remission",
-   "year": 2002,
+   "artist": "Fela Kuti & Africa 70",
+   "title": "Confusion",
+   "year": 1975,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a87adcfd-8c65-3455-869b-25066046ebec.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/14f70c1d-d326-4ebb-b0b6-02adb1724411.jpg",
    "genres": [
-    "sludge metal",
+    "jazz",
+    "afrobeat"
+   ]
+  },
+  {
+   "artist": "Elvis Costello",
+   "title": "My Aim is True",
+   "year": 1977,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c7a4740f-2729-3895-8498-08c521886a95.jpg",
+   "genres": [
+    "rock",
+    "new wave",
+    "pub rock"
+   ]
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "A Love Supreme",
+   "year": 1965,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/77cf47ba-58cd-3f3d-a5f9-79bf89860421.jpg",
+   "genres": [
+    "jazz",
+    "free jazz",
+    "post-bop"
+   ]
+  },
+  {
+   "artist": "Opeth",
+   "title": "Blackwater Park",
+   "year": 2001,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1f4a9f6f-9621-3e46-977d-8503e8386768.jpg",
+   "genres": [
     "progressive metal",
-    "rock"
-   ]
-  },
-  {
-   "artist": "Japanese Breakfast",
-   "title": "For Melancholy Brunettes (& sad women)",
-   "year": 2025,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3cc55d86-0df6-4721-9502-ac0822935202.jpg",
-   "genres": [
-    "pop"
-   ]
-  },
-  {
-   "artist": "Kelly Lee Owens",
-   "title": "Inner Song",
-   "year": 2017,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4f883542-76d0-4fb1-bd7f-f53ccd5e8bc3.jpg",
-   "genres": [
-    "electronic",
-    "pop",
-    "techno"
+    "death metal",
+    "metal"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-11",
+   "keys": [
+    "King Crimson::Larks' Tongues in Aspic",
+    "Fela Kuti & Africa 70::Confusion",
+    "Elvis Costello::My Aim is True",
+    "John Coltrane::A Love Supreme",
+    "Opeth::Blackwater Park"
+   ]
+  },
   {
    "date": "2026-12-10",
    "keys": [
@@ -649,16 +660,6 @@
     "Tool::Lateralus",
     "The Microphones::The Glow Pt. 2",
     "Lucy Dacus::Forever is Feeling"
-   ]
-  },
-  {
-   "date": "2026-10-11",
-   "keys": [
-    "DJ Screw::3 ’n the Mornin’, Part One",
-    "The Ruins of Beverast::Rain Upon the Impure",
-    "Michael Kiwanuka::KIWANUKA",
-    "John Coltrane & Duke Ellington::Duke Ellington & John Coltrane",
-    "Daphni::Sizzling EP"
    ]
   }
  ]
