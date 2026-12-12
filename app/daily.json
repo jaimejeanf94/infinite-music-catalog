@@ -1,67 +1,77 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "picks": [
   {
-   "artist": "King Crimson",
-   "title": "Larks' Tongues in Aspic",
-   "year": 1973,
+   "artist": "Fuck Buttons",
+   "title": "Slow Focus",
+   "year": 2013,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6d655093-4a0b-32ca-8d0e-b497d6ac781d.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/77a52eec-07c6-477a-9c9e-f0de4c473d61.jpg",
    "genres": [
-    "progressive rock",
-    "art rock",
-    "rock"
+    "electronic",
+    "pop rock"
    ]
   },
   {
-   "artist": "Fela Kuti & Africa 70",
-   "title": "Confusion",
-   "year": 1975,
+   "artist": "Scott Walker",
+   "title": "Bish Bosch",
+   "year": 2012,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/14f70c1d-d326-4ebb-b0b6-02adb1724411.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a4c2a53c-c14b-453b-a7d5-f60790d3f0a4.jpg",
    "genres": [
-    "jazz",
-    "afrobeat"
+    "experimental",
+    "post-industrial",
+    "avant-garde"
    ]
   },
   {
-   "artist": "Elvis Costello",
-   "title": "My Aim is True",
-   "year": 1977,
+   "artist": "The Smashing Pumpkins",
+   "title": "Mellon Collie And The Infinite Sadness",
+   "year": 1995,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c7a4740f-2729-3895-8498-08c521886a95.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1af599c9-0b44-3a5a-a06b-39e8db6b2b4e.jpg",
    "genres": [
+    "alternative rock",
     "rock",
-    "new wave",
-    "pub rock"
+    "grunge"
    ]
   },
   {
-   "artist": "John Coltrane",
-   "title": "A Love Supreme",
-   "year": 1965,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/77cf47ba-58cd-3f3d-a5f9-79bf89860421.jpg",
+   "artist": "Coldplay",
+   "title": "A Rush of Blood to the Head",
+   "year": 2002,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf.jpg",
+   "genres": [
+    "alternative rock",
+    "rock",
+    "pop rock"
+   ]
+  },
+  {
+   "artist": "John Coltrane & Duke Ellington",
+   "title": "Duke Ellington & John Coltrane",
+   "year": 1963,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/caf2a0e9-2cb9-4b1d-9549-5e3b7201edaf.jpg",
    "genres": [
     "jazz",
-    "free jazz",
-    "post-bop"
-   ]
-  },
-  {
-   "artist": "Opeth",
-   "title": "Blackwater Park",
-   "year": 2001,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1f4a9f6f-9621-3e46-977d-8503e8386768.jpg",
-   "genres": [
-    "progressive metal",
-    "death metal",
-    "metal"
+    "swing",
+    "big band"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-12",
+   "keys": [
+    "Fuck Buttons::Slow Focus",
+    "Scott Walker::Bish Bosch",
+    "The Smashing Pumpkins::Mellon Collie And The Infinite Sadness",
+    "Coldplay::A Rush of Blood to the Head",
+    "John Coltrane & Duke Ellington::Duke Ellington & John Coltrane"
+   ]
+  },
   {
    "date": "2026-12-11",
    "keys": [
@@ -650,16 +660,6 @@
     "In Flames::The Jester Race",
     "The Comet is Coming::The Afterlife",
     "King Gizzard & The Lizard Wizard::PetroDragonic Apocalypse; or, Dawn of the Eternal Night: An Anihilation of Planet Earth and the Beginning of Merciless Damnation"
-   ]
-  },
-  {
-   "date": "2026-10-12",
-   "keys": [
-    "Caroline Polachek::Desire, I Want To Turn Into You",
-    "Isis::Oceanic",
-    "Tool::Lateralus",
-    "The Microphones::The Glow Pt. 2",
-    "Lucy Dacus::Forever is Feeling"
    ]
   }
  ]
