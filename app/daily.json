@@ -1,67 +1,78 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "picks": [
   {
-   "artist": "Fuck Buttons",
-   "title": "Slow Focus",
-   "year": 2013,
+   "artist": "Jai Paul",
+   "title": "Leak 04-13 (Bait Ones)",
+   "year": 2019,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/77a52eec-07c6-477a-9c9e-f0de4c473d61.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7787bf5a0e962aae.jpg",
    "genres": [
-    "electronic",
-    "pop rock"
+    "leftfield",
+    "contemporary r&b",
+    "electronic"
    ]
   },
   {
-   "artist": "Scott Walker",
-   "title": "Bish Bosch",
-   "year": 2012,
+   "artist": "Roc Marciano/ The Alchemist",
+   "title": "The Elephant Man's Bones",
+   "year": 2022,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a4c2a53c-c14b-453b-a7d5-f60790d3f0a4.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a89c1a1f-8787-42d2-ba69-dd3fcf810cf7.jpg",
    "genres": [
-    "experimental",
-    "post-industrial",
-    "avant-garde"
+    "hip hop",
+    "gangsta rap",
+    "mafioso rap"
    ]
   },
   {
-   "artist": "The Smashing Pumpkins",
-   "title": "Mellon Collie And The Infinite Sadness",
-   "year": 1995,
+   "artist": "Belle and Sebastian",
+   "title": "Dear Catastrophe Waitress",
+   "year": 2003,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1af599c9-0b44-3a5a-a06b-39e8db6b2b4e.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8ad0c295-a1f4-3bd2-8abb-3659320c062e.jpg",
    "genres": [
-    "alternative rock",
-    "rock",
-    "grunge"
+    "indie pop",
+    "indie rock",
+    "chamber pop"
    ]
   },
   {
-   "artist": "Coldplay",
-   "title": "A Rush of Blood to the Head",
-   "year": 2002,
-   "score": 95,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf.jpg",
-   "genres": [
-    "alternative rock",
-    "rock",
-    "pop rock"
-   ]
-  },
-  {
-   "artist": "John Coltrane & Duke Ellington",
-   "title": "Duke Ellington & John Coltrane",
-   "year": 1963,
+   "artist": "Bright Eyes",
+   "title": "Letting Off The Happiness",
+   "year": 1998,
    "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/caf2a0e9-2cb9-4b1d-9549-5e3b7201edaf.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06633180-7578-37ed-9b23-ae68d75fcacd.jpg",
    "genres": [
-    "jazz",
-    "swing",
-    "big band"
+    "indie rock",
+    "rock",
+    "alternative country"
+   ]
+  },
+  {
+   "artist": "Parquet Courts",
+   "title": "Sunbathing Animal",
+   "year": 2013,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f0007c04-71dd-4e8a-824e-246c34da99b7.jpg",
+   "genres": [
+    "rock",
+    "indie rock",
+    "punk"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-13",
+   "keys": [
+    "Jai Paul::Leak 04-13 (Bait Ones)",
+    "Roc Marciano/ The Alchemist::The Elephant Man's Bones",
+    "Belle and Sebastian::Dear Catastrophe Waitress",
+    "Bright Eyes::Letting Off The Happiness",
+    "Parquet Courts::Sunbathing Animal"
+   ]
+  },
   {
    "date": "2026-12-12",
    "keys": [
@@ -650,16 +661,6 @@
     "Civerous::Maze Envy",
     "David Bowie::\"Heroes\"",
     "U2::Achtung Baby"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "keys": [
-    "The Pretty Things::S.F. Sorrow",
-    "Vylet Pony::Love & Ponystep",
-    "In Flames::The Jester Race",
-    "The Comet is Coming::The Afterlife",
-    "King Gizzard & The Lizard Wizard::PetroDragonic Apocalypse; or, Dawn of the Eternal Night: An Anihilation of Planet Earth and the Beginning of Merciless Damnation"
    ]
   }
  ]

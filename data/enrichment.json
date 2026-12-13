@@ -2610,14 +2610,8 @@
   "apple_checked": "2026-09-21"
  },
  "Nelson y Los Filisteos::Nunca Antes, Nunca Otra Vez": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/54f748e5f33fd2a2.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/ae5cabf2f03530fbcc3ca4589150035a/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Neon Indian::Vegan INTL. Night School": {
   "status": "ok",
@@ -3159,14 +3153,8 @@
   "apple_checked": "2026-09-21"
  },
  "Les Rallizes Dénudés::'77 Live": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5d3e3a46fc7c9829.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/9748f090fcc6d1414d997ed340aa4695/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Linkin Park::Meteora": {
   "status": "ok",
@@ -3572,14 +3560,10 @@
   "cover_cached": "2026-10-04"
  },
  "2 Many DJ's::Dave": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Bill Evans::You Must Believe in Spring": {
   "status": "ok",
@@ -3983,10 +3967,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Floating Points::Cascade": {
   "status": "ok",
@@ -6040,16 +6023,8 @@
   "apple_why": "the title is spelled differently"
  },
  "김뜻돌 [Meaningful Stone]::꿈에서 걸려온 전화 (A Call from My Dream)": {
-  "status": "ok",
-  "mbid": "88c80a35-d5a9-49d1-84dc-ac584c472f5a",
-  "genres": [],
-  "genre_source": "release",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/88c80a35-d5a9-49d1-84dc-ac584c472f5a.jpg",
-  "cover_from": "coverartarchive",
-  "mb_year": "2020",
-  "checked": "2026-11-29",
-  "cover_source_url": "https://coverartarchive.org/release-group/88c80a35-d5a9-49d1-84dc-ac584c472f5a/front-500",
-  "cover_cached": "2026-11-29"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "The Radio Dept.::Clinging To A Scheme": {
   "status": "ok",
@@ -6152,16 +6127,10 @@
   "apple_checked": "2026-09-21"
  },
  "Haru Nemuri::Lovetheism": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/fde4e606795395f1.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e4fdd9d30a5354a8a9a766b0263e7a08/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Laurie Anderson::Big Science": {
   "status": "ok",
@@ -7141,16 +7110,8 @@
   "apple_checked": "2026-09-21"
  },
  "김뜻돌 [Meaningful Stone]::천사 인터뷰 (Angel interview)": {
-  "status": "ok",
-  "mbid": "f2ddcaa6-ba30-4568-b66e-852b116d3454",
-  "genres": [],
-  "genre_source": "release",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f2ddcaa6-ba30-4568-b66e-852b116d3454.jpg",
-  "cover_from": "coverartarchive",
-  "mb_year": "2024",
-  "checked": "2026-11-29",
-  "cover_source_url": "https://coverartarchive.org/release-group/f2ddcaa6-ba30-4568-b66e-852b116d3454/front-500",
-  "cover_cached": "2026-11-29"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Elbow::Leaders Of The Free World": {
   "status": "ok",
@@ -7839,10 +7800,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "César y su Jardín::Corre y Suelta a los Perros": {
   "status": "ok",
@@ -7929,14 +7889,10 @@
   "apple_checked": "2026-09-21"
  },
  "Enola Gay::Asia Menor": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Dillóm::Por Cesarea": {
   "status": "ok",
@@ -8108,16 +8064,10 @@
   "apple_checked": "2026-09-21"
  },
  "矢野顕子 [Akiko Yano]::Tadaima": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06a67eeaced6b5dd.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/ca0b2e1570653fa42af6fe26c2d491cd/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-03"
+  "apple_checked": "2026-12-13"
  },
  "…And You Will Know Us by the Trail of Dead::Source Tags & Codes": {
   "status": "ok",
@@ -8264,14 +8214,10 @@
   "apple_checked": "2026-09-21"
  },
  "2 Many DJ's::BENELUX": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "2 Many DJ's::As Produced By Soulwax 2020-2022": {
   "status": "ok",
@@ -8297,10 +8243,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "2 Many DJ's::Blue": {
   "status": "nomatch",
@@ -8370,14 +8315,10 @@
   "apple_checked": "2026-09-21"
  },
  "2 Many DJ's::Jack In the Box": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "2 Many DJ's::D&SCO": {
   "status": "ok",
@@ -8399,24 +8340,16 @@
   "apple_checked": "2026-09-21"
  },
  "Pulcinella & La Perla::Tatekieto": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "2 Many DJ's::2ManyDJs Live at Kompass": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "2 Many DJ's::2ManyDJs Live at Primavera": {
   "status": "ok",
@@ -8466,10 +8399,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "2Pac::All Eyez on Me": {
   "status": "ok",
@@ -10179,10 +10111,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Amaarae::Fountain Baby": {
   "status": "ok",
@@ -10389,14 +10320,10 @@
   "apple_checked": "2026-09-21"
  },
  "AmyReal & Clumsy Duckling::The Adventures of Pad Chennington and the Androgynous Swagchild": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Ana Frango Eléctrico::Me Chama De Gato Que Eu Sou Soa": {
   "status": "ok",
@@ -11201,16 +11128,10 @@
   "apple_checked": "2026-09-21"
  },
  "Anri::Timely!!": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b758f1d7e0063c66.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Antônio Carlos Jobim::Wave": {
   "status": "ok",
@@ -14168,14 +14089,10 @@
   "apple_checked": "2026-09-21"
  },
  "Belle & Sebastian::3.. 6.. 9 Seconds of Light": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Belle and Sebastian::Girls in Peacetime Want to Dance": {
   "status": "ok",
@@ -14491,14 +14408,10 @@
   "apple_checked": "2026-09-21"
  },
  "Betcover!!::Yuki": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Beth Orton::Weather Alive": {
   "status": "ok",
@@ -14779,14 +14692,10 @@
   "apple_checked": "2026-09-21"
  },
  "Big Brother and The Holding Company::Cheap Thrills": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Big K.R.I.T.::4eva Is A Mighty Long Time": {
   "status": "ok",
@@ -16748,20 +16657,14 @@
   "apple_checked": "2026-09-21"
  },
  "Blur::The Best of Blur": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9774dc580f7c3d8f.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/the-best-of/867694889",
   "apple_title": "The Best Of",
   "apple_via": "search",
   "apple_why": "the title is longer or shorter than yours",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/1e6f6130ca0ccbdd0cde4dc2b05e6df9/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Blur::13": {
   "status": "ok",
@@ -20390,20 +20293,15 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Captain Beefheart and His Magic Band::Safe as Milk": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Captain Beyond::Captain Beyond": {
   "status": "ok",
@@ -23446,14 +23344,8 @@
   "apple_why": "MusicBrainz links it, but Apple's store here could not confirm it"
  },
  "IDK::e.t.d.s": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/21be7dd3922c7c0a.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/fee3aa1ca1d680385cc2b93ad9d7e4f4/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Converge::Love Is Not Enough": {
   "status": "ok",
@@ -26564,16 +26456,10 @@
   "apple_checked": "2026-09-21"
  },
  "Death Grips::Jenny Death": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b8e1c93c1cd8c84e.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/5161fcb913384cf32e52a253df53d0aa/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Death Grips::The Powers That B": {
   "status": "ok",
@@ -29152,14 +29038,10 @@
   "apple_checked": "2026-09-21"
  },
  "dltzk::Frailty": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "DMX::It's Dark and Hell Is Hot": {
   "status": "ok",
@@ -29802,10 +29684,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Drudkh::Кров у наших криницях (Blood in Our Wells)": {
   "status": "ok",
@@ -30518,14 +30399,15 @@
   "apple_checked": "2026-09-21"
  },
  "El Shirota::ESH002": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
+  "status": "partial",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/05bb330a17310451.jpg",
+  "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13",
+  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/d7e27db9ccb84afc455638339faba0b0/1000x1000-000000-80-0-0.jpg",
+  "cover_cached": "2026-12-13"
  },
  "El-p::Cancer for Cure": {
   "status": "ok",
@@ -33389,16 +33271,15 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/960260b0313ed071.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/98-12-28-otokotachino-wakare-live/1416934392",
   "apple_title": "98.12.28 Otokotachino Wakare (Live)",
   "apple_via": "search",
   "apple_why": "the title is longer or shorter than yours, and it is a live album",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/8e9aff8ee1ad2f731e0e58b922bff370/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "cover_cached": "2026-12-13"
  },
  "Fishmans::Long Season": {
   "status": "ok",
@@ -37225,12 +37106,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/764b41f500dd3c14.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/8b059917e2f6d500cffb7dce368c72b7/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "cover_cached": "2026-12-13"
  },
  "Gorillaz::Plastic beach": {
   "status": "ok",
@@ -39297,12 +39177,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/35094bb66ad4123f.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/753119529fba74573b70d6a840aec9ad/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "cover_cached": "2026-12-13"
  },
  "Hiroshi Yoshimura::Music For Nine Post Cards": {
   "status": "partial",
@@ -39438,14 +39317,11 @@
   "apple_checked": "2026-09-21"
  },
  "Hollow Comet::Hollow Comet": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/564c86654290cbd2.jpg",
-  "cover_from": "deezer",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/70591874b34916b49ff1906317f5546f/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "tried": "2026-12-13"
  },
  "Holy Fawn::Death Spells": {
   "status": "ok",
@@ -41528,12 +41404,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/cdf1058d14271525.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/3cc7a68ea7d74eb685395fbb2349fb18/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "cover_cached": "2026-12-13"
  },
  "Cluster::Zuckerseit": {
   "status": "ok",
@@ -46678,14 +46553,8 @@
   "apple_checked": "2026-09-21"
  },
  "Kinoko Teikoku::eureka": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/83e1c6f51c87a983.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/1c8352a9fde32e9e019969032a07a603/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Kirin J Calinan::Bravado": {
   "status": "ok",
@@ -47478,16 +47347,10 @@
   "apple_checked": "2026-09-21"
  },
  "Lamp::Lamp Genso": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dc22d53529f61e32.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/7072c41c8a9c6d6557d57f5670e9a154/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Lamp::恋人へ [For Lovers]": {
   "status": "ok",
@@ -48237,14 +48100,10 @@
   "apple_why": "the title is longer or shorter than yours"
  },
  "Leo Kottke::6 & 12 Strings": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Leon Vynehall::Nothing is Still": {
   "status": "ok",
@@ -50369,14 +50228,8 @@
   "apple_checked": "2026-09-21"
  },
  "Los Mundos::Las Montañas": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2ddf8c3a777efe5b.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/895d18c4c7a734dd69b6b411bb33bcdb/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Los Prisioneros::Corazones": {
   "status": "ok",
@@ -52745,24 +52598,14 @@
   "apple_checked": "2026-09-21"
  },
  "Masayoshi Takanaka::The Rainbow Goblins": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5a6eeba97af81ed8.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/c385b3062d4b0ee5c8c4e21d7089fa0d/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Masayoshi Takanaka::AN INSATIABLE HIGH": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Masayoshi Takanaka::TAKANAKA": {
   "status": "ok",
@@ -52797,26 +52640,14 @@
   "rename_checked": "2026-12-01"
  },
  "Masayoshi Takanaka::Seychelles": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e9d45a2a8f0c98af.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e7c6ff089705392c21f509aa3a3f0aee/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "MASS OF THE FERMENTING DREGS::World is yours": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/169baedc6a5cf401.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/c595214ee53a87d0bf1ead263c8a1b4c/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "MASS OF THE FERMENTING DREGS::MASS OF THE FERMENTING DREGS": {
   "status": "ok",
@@ -57778,12 +57609,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/179229bca6a2da81.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/33890a570347f588b0a5d31480fc1d6c/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "cover_cached": "2026-12-13"
  },
  "Natalia Lafourcade::Musas": {
   "status": "ok",
@@ -64129,14 +63959,8 @@
   "apple_checked": "2026-09-21"
  },
  "Policias y Ladrones::Flores": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b0ccbe088f0d938c.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/bf672dca888d6d495fcccb0457ed7e62/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Polvo::Today's Active Lifestyles": {
   "status": "ok",
@@ -69658,20 +69482,14 @@
   "apple_checked": "2026-09-21"
  },
  "Ryuichi Sakamoto::Thousand Knives Of": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1a7fa10bc9f76118.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/thousand-knives-ep/330744443",
   "apple_title": "Thousand Knives - EP",
   "apple_via": "search",
   "apple_why": "the title is longer or shorter than yours",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/38e5045e20c4ec888c601de4b5cdc17d/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Sad Saturno::Destinados a Fallar": {
   "status": "ok",
@@ -70623,12 +70441,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a35cde593aab70bd.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/cb8a9d4761890dbe2e906bc6d3eab414/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "cover_cached": "2026-12-13"
  },
  "Seatbelts::Cowboy Bebop": {
   "status": "ok",
@@ -71024,20 +70841,14 @@
   "apple_checked": "2026-09-21"
  },
  "Sheer Mag::Compilation": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d2360e1b82a13536.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/compilation-i-ii-iii/1854904194",
   "apple_title": "COMPILATION (I, II, & III)",
   "apple_via": "search",
   "apple_why": "the title is longer or shorter than yours",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/8f8b14f44a7d39b9294089c3ff8f5b38/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Sheer Mag::Need To Feel your Love": {
   "status": "ok",
@@ -71102,30 +70913,18 @@
   "apple_checked": "2026-09-21"
  },
  "Shinsei Kamattechan::つまんね [Tsumanne]": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5270995e6792d5fb.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/%E3%81%A4%E3%81%BE%E3%82%93%E3%81%AD/408331115",
   "apple_title": "つまんね",
   "apple_via": "search",
   "apple_why": "the title is longer or shorter than yours",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/a470cd48c042ba84b10a2f7b7a47a0eb/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Shiro Sagisu::The End of Evangelion": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1396a68fcd7233b8.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/8ab52be3b0cf5d82316f9496a3cd77a0/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "status": "error",
+  "error": "MusicBrainz 503"
  },
  "Shiro Sagisu::Neon Genesis Evangelion (Original Series Soundtrack)": {
   "status": "nomatch",
@@ -74265,16 +74064,10 @@
   "apple_checked": "2026-09-21"
  },
  "Squid::|": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7b1559025c4452ba.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/183ddcea7a2dcbf6631b5639e9c9bdb4/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Squid::Bright Green Field": {
   "status": "ok",
@@ -78746,12 +78539,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/da97ec1cafe88c86.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/ddfe7ab3d0a960099debb0bf56c70460/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "cover_cached": "2026-12-13"
  },
  "The Beach Boys::Endless Summer": {
   "status": "ok",
@@ -86705,14 +86497,10 @@
   "apple_checked": "2026-09-21"
  },
  "The World Is a Beautiful Place and I Am No Longer Afraid to Die::Harmlessness": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "The World Is a Beautiful Place and I Am No Longer Afraid to Die::Whenever, If Ever": {
   "status": "nomatch",
@@ -88706,20 +88494,14 @@
   "apple_status": "nomatch"
  },
  "Tomoko Aran::Fuyuu Kuukan": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0432acdce4876c64.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "review",
   "apple_url": "https://music.apple.com/mx/album/fuyu-kukan-1-2022-restored-version/1608365235",
   "apple_title": "Fuyu Kukan (+1) [2022 Restored Version]",
   "apple_via": "search",
   "apple_why": "the title is spelled differently",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e5c382370645b206da3c5c37c89fec5e/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Tony Allen::A Tribute to Art Blakey and the Messengers": {
   "status": "ok",
@@ -91801,16 +91583,10 @@
   "apple_checked": "2026-09-21"
  },
  "Viagra Boys::Jazz Welfare": {
-  "status": "partial",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8d78f79ed5a3fc36.jpg",
-  "cover_from": "deezer",
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/7f29c263cc3156ccc366d05af86564f3/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-03"
+  "apple_checked": "2026-12-13"
  },
  "Viagra Boys::Street Worms": {
   "status": "ok",
@@ -95151,10 +94927,9 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8f36e5bbd45223bf.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/7ff9a3fc0b5c9401d497edbd73c29878/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-03"
+  "cover_cached": "2026-12-13"
  },
  "Yusef Lateef::Eastern Sounds": {
   "status": "ok",
@@ -97486,24 +97261,16 @@
   "apple_checked": "2026-09-21"
  },
  "Fishmans::空中キャンプ (Kūchū Camp)": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "Frankie Knuckles::Boiler Room London DJ Set": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "John Tabalot::Fin": {
   "status": "nomatch",
@@ -97598,14 +97365,10 @@
   "apple_status": "nomatch"
  },
  "Omocat::OMORI [Original Soundtrack]": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Panchiko::Kicking Cars": {
   "status": "ok",
@@ -97625,14 +97388,10 @@
   "apple_status": "nomatch"
  },
  "schnozz::berdleycore Chapter Zero": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "schnozz::berdlycore chapter 1": {
   "status": "nomatch",
@@ -97655,44 +97414,34 @@
   "rename_checked": "2026-12-03"
  },
  "Secret Guest::Traumprinz B2B DJ Metatron Live at Planet Uterus": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Shibusashirazu Orchestra::Shibuboshi (渋星)": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Sluason Malone::A Quiet Farewell, Twenty Sixteen to Twent Eighteen": {
   "status": "nomatch",
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "SLUG BAIT::HALLUCINEAGENEOLOGY": {
   "status": "nomatch",
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "The Gerogerigegege::燃えない灰 [Moenai Hai]": {
   "status": "ok",
@@ -97720,14 +97469,10 @@
   "apple_status": "nomatch"
  },
  "Three Six Mafia::Underground Vol. 1: 1991-1994": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Universe Nekoko::Kimi No Youni Ikiretara": {
   "status": "nomatch",
@@ -97740,14 +97485,10 @@
   "rename_checked": "2026-12-03"
  },
  "Utada Hikaru::Deep River": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "apple_checked": "2026-12-13"
  },
  "Various Artists::African Connection, Vol. 1: Zaire Choc!": {
   "status": "ok",
@@ -97800,14 +97541,10 @@
   "rename_checked": "2026-12-03"
  },
  "惘闻 [Wang Wen]::冀西南林路行 (Inside The Cable Temple)": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-03"
+  "apple_checked": "2026-12-13"
  },
  "椎名林檎 [Sheena Ringo]::加爾基 精液 栗ノ花 (Kalk Samen Kuri no Hana)": {
   "status": "ok",
@@ -98474,14 +98211,10 @@
   "apple_checked": "2026-09-21"
  },
  "Hirokazu Tanaka & Keiichi Suzuki::Mother 2: ギーグの逆襲": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-11-30"
+  "apple_checked": "2026-12-13"
  },
  "James Chance & Contortions::Buy": {
   "status": "ok",
@@ -99012,12 +98745,11 @@
   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/598e87c97f440d9a.jpg",
   "cover_from": "deezer",
   "genres": [],
-  "tried": "2026-11-29",
+  "tried": "2026-12-13",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
+  "apple_checked": "2026-12-13",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/63d660d9ac51e163091f381435767a80/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-11-29",
-  "rename_checked": "2026-12-01"
+  "cover_cached": "2026-12-13"
  },
  "Westside Gunn & Conway the Machine::Griselda Ghost": {
   "status": "ok",
@@ -99049,14 +98781,10 @@
   "rename_checked": "2026-12-03"
  },
  "가장 보통의 존재::Sister's Barbershop 언니네이발관": {
-  "status": "nomatch",
-  "cover_url": null,
-  "cover_from": null,
-  "genres": [],
-  "tried": "2026-11-29",
+  "status": "error",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-11-29",
-  "rename_checked": "2026-12-03"
+  "apple_checked": "2026-12-13"
  },
  "Corea::Los peores 7 peores km de mi vida": {
   "status": "ok",
