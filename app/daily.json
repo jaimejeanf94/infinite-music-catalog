@@ -1,68 +1,78 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "picks": [
   {
-   "artist": "Jai Paul",
-   "title": "Leak 04-13 (Bait Ones)",
+   "artist": "Weed420",
+   "title": "Amor de Enclava",
+   "year": 2023,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f8089164-f464-47fe-b2fd-bfe67e4c07cd.jpg",
+   "genres": [
+    "hypnagogic pop",
+    "epic collage",
+    "sound collage"
+   ]
+  },
+  {
+   "artist": "Daughters",
+   "title": "You Won't Get What You Want",
+   "year": 2018,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f276a738-90bc-4602-b14d-69754994bbc6.jpg",
+   "genres": [
+    "noise rock",
+    "rock",
+    "industrial"
+   ]
+  },
+  {
+   "artist": "Ana Frango Eléctrico",
+   "title": "Little Electric Chicken Heart",
    "year": 2019,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7787bf5a0e962aae.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0a9b11a6-75b7-4826-adeb-504753c46bc4.jpg",
    "genres": [
-    "leftfield",
-    "contemporary r&b",
-    "electronic"
-   ]
-  },
-  {
-   "artist": "Roc Marciano/ The Alchemist",
-   "title": "The Elephant Man's Bones",
-   "year": 2022,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a89c1a1f-8787-42d2-ba69-dd3fcf810cf7.jpg",
-   "genres": [
-    "hip hop",
-    "gangsta rap",
-    "mafioso rap"
-   ]
-  },
-  {
-   "artist": "Belle and Sebastian",
-   "title": "Dear Catastrophe Waitress",
-   "year": 2003,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8ad0c295-a1f4-3bd2-8abb-3659320c062e.jpg",
-   "genres": [
-    "indie pop",
-    "indie rock",
-    "chamber pop"
-   ]
-  },
-  {
-   "artist": "Bright Eyes",
-   "title": "Letting Off The Happiness",
-   "year": 1998,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06633180-7578-37ed-9b23-ae68d75fcacd.jpg",
-   "genres": [
-    "indie rock",
+    "chamber pop",
     "rock",
-    "alternative country"
+    "pop"
    ]
   },
   {
-   "artist": "Parquet Courts",
-   "title": "Sunbathing Animal",
-   "year": 2013,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f0007c04-71dd-4e8a-824e-246c34da99b7.jpg",
+   "artist": "The Beatles",
+   "title": "1967-1970",
+   "year": 1973,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f2e0599e-222b-37a5-8544-2f68ce65fd66.jpg",
    "genres": [
     "rock",
-    "indie rock",
-    "punk"
+    "pop",
+    "pop rock"
+   ]
+  },
+  {
+   "artist": "Imogen Heap",
+   "title": "Speak for Yourself",
+   "year": 2005,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a100260d-0576-372f-a07b-4b22db1a77e2.jpg",
+   "genres": [
+    "electronic",
+    "downtempo",
+    "indie pop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-14",
+   "keys": [
+    "Weed420::Amor de Enclava",
+    "Daughters::You Won't Get What You Want",
+    "Ana Frango Eléctrico::Little Electric Chicken Heart",
+    "The Beatles::1967-1970",
+    "Imogen Heap::Speak for Yourself"
+   ]
+  },
   {
    "date": "2026-12-13",
    "keys": [
@@ -651,16 +661,6 @@
     "Silver Jews::American Water",
     "Flotation Toy Warning::Bluffer's guide to the flight deck",
     "Mount Eerie::Lost Wisdom"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "keys": [
-    "Olivia Rodrigo::GUTS",
-    "Sinnéad O'Connor::I Do Not Want What I Haven't Got",
-    "Civerous::Maze Envy",
-    "David Bowie::\"Heroes\"",
-    "U2::Achtung Baby"
    ]
   }
  ]
