@@ -1,48 +1,12 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "picks": [
   {
-   "artist": "Weed420",
-   "title": "Amor de Enclava",
-   "year": 2023,
+   "artist": "RBD",
+   "title": "Nuestro Amor",
+   "year": 2005,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f8089164-f464-47fe-b2fd-bfe67e4c07cd.jpg",
-   "genres": [
-    "hypnagogic pop",
-    "epic collage",
-    "sound collage"
-   ]
-  },
-  {
-   "artist": "Daughters",
-   "title": "You Won't Get What You Want",
-   "year": 2018,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f276a738-90bc-4602-b14d-69754994bbc6.jpg",
-   "genres": [
-    "noise rock",
-    "rock",
-    "industrial"
-   ]
-  },
-  {
-   "artist": "Ana Frango Eléctrico",
-   "title": "Little Electric Chicken Heart",
-   "year": 2019,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0a9b11a6-75b7-4826-adeb-504753c46bc4.jpg",
-   "genres": [
-    "chamber pop",
-    "rock",
-    "pop"
-   ]
-  },
-  {
-   "artist": "The Beatles",
-   "title": "1967-1970",
-   "year": 1973,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f2e0599e-222b-37a5-8544-2f68ce65fd66.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34a05824-3cb5-38f4-b2f3-f9d1a8ea5c0f.jpg",
    "genres": [
     "rock",
     "pop",
@@ -50,19 +14,65 @@
    ]
   },
   {
-   "artist": "Imogen Heap",
-   "title": "Speak for Yourself",
-   "year": 2005,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a100260d-0576-372f-a07b-4b22db1a77e2.jpg",
+   "artist": "Pearl Jam",
+   "title": "Yield",
+   "year": 1998,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e88ee520-a5d1-40bd-84d4-649974435492.jpg",
    "genres": [
-    "electronic",
-    "downtempo",
-    "indie pop"
+    "grunge",
+    "rock",
+    "alternative rock"
+   ]
+  },
+  {
+   "artist": "Clouddead",
+   "title": "Clouddead",
+   "year": 2001,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/05756130-3427-372e-95e9-6f80846e9430.jpg",
+   "genres": [
+    "ambient",
+    "experimental",
+    "alternative hip hop"
+   ]
+  },
+  {
+   "artist": "The Cure",
+   "title": "Disintegration",
+   "year": 1989,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/494bf606-d2f7-36d0-8340-eadad8601d2b.jpg",
+   "genres": [
+    "gothic rock",
+    "alternative rock",
+    "post-punk"
+   ]
+  },
+  {
+   "artist": "Deafheaven",
+   "title": "Lonely People With Power",
+   "year": 2025,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f88055a1-f78c-4344-8765-e4ec22eb8bf8.jpg",
+   "genres": [
+    "black metal",
+    "post-metal",
+    "blackgaze"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-16",
+   "keys": [
+    "RBD::Nuestro Amor",
+    "Pearl Jam::Yield",
+    "Clouddead::Clouddead",
+    "The Cure::Disintegration",
+    "Deafheaven::Lonely People With Power"
+   ]
+  },
   {
    "date": "2026-12-14",
    "keys": [
@@ -651,16 +661,6 @@
     "The Flaming Lips::The Soft Bulletin",
     "Father John Misty::Fear Fun",
     "Beck::Odelay"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "keys": [
-    "David Wise::Donkey Kong Country 2: Diddy's Kong Quest",
-    "U2::The Joshua Tree",
-    "Silver Jews::American Water",
-    "Flotation Toy Warning::Bluffer's guide to the flight deck",
-    "Mount Eerie::Lost Wisdom"
    ]
   }
  ]
