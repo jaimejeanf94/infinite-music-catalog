@@ -2,63 +2,63 @@
  "date": "2026-12-16",
  "picks": [
   {
-   "artist": "RBD",
-   "title": "Nuestro Amor",
-   "year": 2005,
+   "artist": "Super Furry Animals",
+   "title": "Dark Days/ Light Years",
+   "year": 2009,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34a05824-3cb5-38f4-b2f3-f9d1a8ea5c0f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/863e4e1f-cf35-386a-bb4b-092e3412a5cc.jpg",
    "genres": [
     "rock",
-    "pop",
-    "pop rock"
-   ]
-  },
-  {
-   "artist": "Pearl Jam",
-   "title": "Yield",
-   "year": 1998,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e88ee520-a5d1-40bd-84d4-649974435492.jpg",
-   "genres": [
-    "grunge",
-    "rock",
-    "alternative rock"
-   ]
-  },
-  {
-   "artist": "Clouddead",
-   "title": "Clouddead",
-   "year": 2001,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/05756130-3427-372e-95e9-6f80846e9430.jpg",
-   "genres": [
-    "ambient",
-    "experimental",
-    "alternative hip hop"
-   ]
-  },
-  {
-   "artist": "The Cure",
-   "title": "Disintegration",
-   "year": 1989,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/494bf606-d2f7-36d0-8340-eadad8601d2b.jpg",
-   "genres": [
-    "gothic rock",
     "alternative rock",
-    "post-punk"
+    "experimental rock"
    ]
   },
   {
-   "artist": "Deafheaven",
-   "title": "Lonely People With Power",
-   "year": 2025,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f88055a1-f78c-4344-8765-e4ec22eb8bf8.jpg",
+   "artist": "Leviathan",
+   "title": "Scar Sighted",
+   "year": 2015,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c12d27e3-42af-4b7b-b928-3d47de116096.jpg",
    "genres": [
     "black metal",
-    "post-metal",
-    "blackgaze"
+    "rock",
+    "death metal"
+   ]
+  },
+  {
+   "artist": "Sly & the Family Stone",
+   "title": "There’s a Riot Goin’ On",
+   "year": 1971,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d8b8448a-2634-3e92-ac86-cf55e018f825.jpg",
+   "genres": [
+    "funk",
+    "psychedelic soul",
+    "progressive soul"
+   ]
+  },
+  {
+   "artist": "Nails",
+   "title": "Every Bridge Burning",
+   "year": 2024,
+   "score": 85,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/201d598e-1d04-4dc4-a837-22ad3872510e.jpg",
+   "genres": [
+    "powerviolence",
+    "grindcore",
+    "crust punk"
+   ]
+  },
+  {
+   "artist": "Godspeed You Black Emperor",
+   "title": "F♯ A♯ ∞",
+   "year": 1997,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/01d06c6e-a4e6-3d8b-8a45-42a598fe87d7.jpg",
+   "genres": [
+    "post-rock",
+    "ambient",
+    "drone"
    ]
   }
  ],
@@ -66,11 +66,11 @@
   {
    "date": "2026-12-16",
    "keys": [
-    "RBD::Nuestro Amor",
-    "Pearl Jam::Yield",
-    "Clouddead::Clouddead",
-    "The Cure::Disintegration",
-    "Deafheaven::Lonely People With Power"
+    "Super Furry Animals::Dark Days/ Light Years",
+    "Leviathan::Scar Sighted",
+    "Sly & the Family Stone::There’s a Riot Goin’ On",
+    "Nails::Every Bridge Burning",
+    "Godspeed You Black Emperor::F♯ A♯ ∞"
    ]
   },
   {
