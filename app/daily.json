@@ -1,68 +1,78 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "picks": [
   {
-   "artist": "Arrested Development",
-   "title": "3 Years, 5 Months & 2 Days in the Life Of…",
-   "year": 1992,
+   "artist": "Various Artists",
+   "title": "Pulp Fiction",
+   "year": 1994,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ede793b4-4976-3b7a-ba3b-fde6801de64c.jpg",
-   "genres": [
-    "hip hop",
-    "boom bap",
-    "conscious hip hop"
-   ]
-  },
-  {
-   "artist": "Tom Waits",
-   "title": "Blue Valentine",
-   "year": 1978,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a138f035-a018-3d29-8b90-36b30956fccc.jpg",
-   "genres": [
-    "blues rock",
-    "rock",
-    "jazz"
-   ]
-  },
-  {
-   "artist": "Darkspace",
-   "title": "Dark Space III",
-   "year": 2008,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/71e4874c-7a9f-3f48-a8b0-3582b0516aec.jpg",
-   "genres": [
-    "atmospheric black metal",
-    "black metal",
-    "dark ambient"
-   ]
-  },
-  {
-   "artist": "Descendents",
-   "title": "Milo Goes to College",
-   "year": 1982,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6f180553-2c6a-3529-a380-636f1232313d.jpg",
-   "genres": [
-    "punk rock",
-    "punk",
-    "hardcore punk"
-   ]
-  },
-  {
-   "artist": "Franz Ferdinand",
-   "title": "Hits To The Head",
-   "year": 2023,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9ede8e88-d04d-4cf2-844e-b19d05a09851.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6ec24356-e2f9-402a-9e9c-2ee68ce5b509.jpg",
    "genres": [
     "rock",
+    "funk",
+    "soul"
+   ]
+  },
+  {
+   "artist": "The Red Krayola",
+   "title": "The Parable Of Arable Land",
+   "year": 1967,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2e325e3a-bbb5-39ed-982c-db484099bb2b.jpg",
+   "genres": [
+    "rock",
+    "pop",
+    "experimental"
+   ]
+  },
+  {
+   "artist": "Arctic Monkeys",
+   "title": "A.M",
+   "year": 2015,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a348ba2f-f8b3-4686-b928-e63d8d94d543.jpg",
+   "genres": [
     "alternative rock",
+    "indie rock",
+    "rock"
+   ]
+  },
+  {
+   "artist": "Basic Channel",
+   "title": "Quadrant Dub",
+   "year": 1994,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/08cd4c08-0233-3c3d-9acc-a4f7fb6beedd.jpg",
+   "genres": [
+    "dub techno",
+    "electronic",
+    "deep house"
+   ]
+  },
+  {
+   "artist": "Laura Marling",
+   "title": "A Creature I Don't Know",
+   "year": 2011,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0f5e0af1-0f44-4f52-8640-e337a3c866ca.jpg",
+   "genres": [
+    "folk",
+    "rock",
     "pop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-18",
+   "keys": [
+    "Various Artists::Pulp Fiction",
+    "The Red Krayola::The Parable Of Arable Land",
+    "Arctic Monkeys::A.M",
+    "Basic Channel::Quadrant Dub",
+    "Laura Marling::A Creature I Don't Know"
+   ]
+  },
   {
    "date": "2026-12-17",
    "keys": [
@@ -651,16 +661,6 @@
     "Chicano Batman::Freedom is Free",
     "Geordie Greep::The New Sound",
     "John Coltrane::Olé Coltrane"
-   ]
-  },
-  {
-   "date": "2026-10-17",
-   "keys": [
-    "아버지 [father]::흰색 죽음",
-    "Calexico::Feast of Wire",
-    "Daft Punk::Random Access Memories",
-    "Ethel Cain::Perverts",
-    "Simon & Garfunkel::Bridge over Troubled Water"
    ]
   }
  ]

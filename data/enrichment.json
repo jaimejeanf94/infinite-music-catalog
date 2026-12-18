@@ -2564,10 +2564,9 @@
   "cover_url": null,
   "cover_from": null,
   "genres": [],
-  "tried": "2026-12-04",
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-04",
-  "rename_checked": "2026-12-05"
+  "apple_checked": "2026-12-18"
  },
  "Triángulo de Amor Bizarro::Triángulo de Amor Bizarro": {
   "status": "ok",
@@ -6160,7 +6159,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e4fdd9d30a5354a8a9a766b0263e7a08/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Laurie Anderson::Big Science": {
   "status": "ok",
@@ -8580,7 +8580,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/b9a48cc0b2e2e7520c8a32cefb0e2f79/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "A Tribe Called Quest::We Got it From Here… Thank You 4 your Services": {
   "status": "ok",
@@ -10390,7 +10391,7 @@
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "Ana Frango Eléctrico::Me Chama De Gato Que Eu Sou Soa": {
   "status": "ok",
@@ -11610,7 +11611,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e69e9d3be642bb4ae67e645a5f9cfd3e/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Archers of Loaf::Icky Mettle": {
   "status": "ok",
@@ -27469,10 +27471,13 @@
   "apple_checked": "2026-09-21"
  },
  "Delaeny & Bonney::The Originial Delaney & Bonnie": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "Deltron 3030::Deltron 3030": {
   "status": "ok",
@@ -36755,7 +36760,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/37d2d702e8b11eb599ba364974353094/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Girls::Album": {
   "status": "ok",
@@ -39301,7 +39307,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/2c4b23512a00a9b5d6d40931c2ad0687/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Hiroshi Yoshimura::Green": {
   "status": "partial",
@@ -46671,7 +46678,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/1c8352a9fde32e9e019969032a07a603/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Kirin J Calinan::Bravado": {
   "status": "ok",
@@ -56404,7 +56412,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/cac30c43c6a5c79bfad41ee765a3f3e4/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Mon Laferte::Autopoiética": {
   "status": "ok",
@@ -59185,7 +59194,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Nicolas Jaar::Cenizas": {
   "status": "ok",
@@ -65651,7 +65661,8 @@
   "apple_status": "nomatch",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/aef6e9cac9e7d8da2032869ca2ed3d2b/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Bronski Beat::The Age of Consent": {
   "status": "ok",
@@ -69655,7 +69666,8 @@
   "apple_why": "the title is longer or shorter than yours",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/38e5045e20c4ec888c601de4b5cdc17d/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Sad Saturno::Destinados a Fallar": {
   "status": "ok",
@@ -83324,7 +83336,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "The Police::Every Breath You Take: The Singles": {
   "status": "ok",
@@ -84569,7 +84582,7 @@
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "The Smashing Pumpkins::Adore": {
   "status": "ok",
@@ -86684,7 +86697,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "The World Is a Beautiful Place and I Am No Longer Afraid to Die::Whenever, If Ever": {
   "status": "nomatch",
@@ -88690,7 +88704,8 @@
   "apple_why": "the title is spelled differently",
   "apple_checked": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/e5c382370645b206da3c5c37c89fec5e/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Tony Allen::A Tribute to Art Blakey and the Messengers": {
   "status": "ok",
@@ -95487,7 +95502,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "椎名林檎 [Sheena Ringo]::Muzai Moratorium": {
   "status": "partial",
@@ -97454,10 +97470,13 @@
   "apple_checked": "2026-09-21"
  },
  "Fishmans::空中キャンプ (Kūchū Camp)": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "Frankie Knuckles::Boiler Room London DJ Set": {
   "status": "nomatch",
@@ -97476,7 +97495,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Litourgiya::Batushka": {
   "status": "nomatch",
@@ -97485,7 +97505,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Louis Jordan::Five Guys Named Moe: Original Decca Recordings Vol. 2": {
   "status": "ok",
@@ -97603,7 +97624,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "schnozz::berdlycore chapter 2": {
   "status": "nomatch",
@@ -97761,10 +97783,13 @@
   "rename_checked": "2026-12-16"
  },
  "惘闻 [Wang Wen]::冀西南林路行 (Inside The Cable Temple)": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "椎名林檎 [Sheena Ringo]::加爾基 精液 栗ノ花 (Kalk Samen Kuri no Hana)": {
   "status": "ok",
@@ -98431,10 +98456,13 @@
   "apple_checked": "2026-09-21"
  },
  "Hirokazu Tanaka & Keiichi Suzuki::Mother 2: ギーグの逆襲": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "James Chance & Contortions::Buy": {
   "status": "ok",
@@ -98850,10 +98878,13 @@
   "apple_checked": "2026-09-21"
  },
  "Susumu Hirasawa 平沢進::剣風伝奇ベルセルク (Berserk)": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-18"
  },
  "Tabu Ley Rochereau::Tabu Ley Rochereau: The Voice of Lightness Vol 1 Album 1": {
   "status": "ok",
@@ -98994,7 +99025,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-17"
+  "apple_checked": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "가장 보통의 존재::Sister's Barbershop 언니네이발관": {
   "status": "nomatch",
@@ -100032,7 +100064,8 @@
   "genres": [],
   "tried": "2026-12-17",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/f14038ba6d4aa5b37d1afaa7be100a13/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-17"
+  "cover_cached": "2026-12-17",
+  "rename_checked": "2026-12-18"
  },
  "Iron Maiden::Edward The Great: The Greatest Hits": {
   "status": "ok",
