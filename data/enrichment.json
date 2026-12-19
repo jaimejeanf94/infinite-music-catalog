@@ -2566,7 +2566,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "Triángulo de Amor Bizarro::Triángulo de Amor Bizarro": {
   "status": "ok",
@@ -10391,7 +10392,7 @@
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-19"
  },
  "Ana Frango Eléctrico::Me Chama De Gato Que Eu Sou Soa": {
   "status": "ok",
@@ -27477,7 +27478,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "Deltron 3030::Deltron 3030": {
   "status": "ok",
@@ -84579,10 +84581,15 @@
   "apple_checked": "2026-09-21"
  },
  "The Smashing Pumpkins::Rotten Apples: The Smashing Pumpkins Greatest Hits": {
-  "status": "error",
-  "error": "MusicBrainz 503",
+  "status": "partial",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/55deb992e1e3a3c5.jpg",
+  "cover_from": "deezer",
+  "genres": [],
+  "tried": "2026-12-19",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-19",
+  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/a3ca7ccf760c1466f8e338c3ff5c952c/1000x1000-000000-80-0-0.jpg",
+  "cover_cached": "2026-12-19"
  },
  "The Smashing Pumpkins::Adore": {
   "status": "ok",
@@ -97476,7 +97483,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "Frankie Knuckles::Boiler Room London DJ Set": {
   "status": "nomatch",
@@ -97789,7 +97797,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "椎名林檎 [Sheena Ringo]::加爾基 精液 栗ノ花 (Kalk Samen Kuri no Hana)": {
   "status": "ok",
@@ -98462,7 +98471,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "James Chance & Contortions::Buy": {
   "status": "ok",
@@ -98884,7 +98894,8 @@
   "genres": [],
   "tried": "2026-12-18",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-18"
+  "apple_checked": "2026-12-18",
+  "rename_checked": "2026-12-19"
  },
  "Tabu Ley Rochereau::Tabu Ley Rochereau: The Voice of Lightness Vol 1 Album 1": {
   "status": "ok",

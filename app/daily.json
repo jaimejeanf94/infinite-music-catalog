@@ -1,68 +1,78 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "picks": [
   {
-   "artist": "Various Artists",
-   "title": "Pulp Fiction",
-   "year": 1994,
+   "artist": "Jack White",
+   "title": "Lazaretto",
+   "year": 2014,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6ec24356-e2f9-402a-9e9c-2ee68ce5b509.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/67e28d5b-f68e-4349-8e43-76189c90be65.jpg",
    "genres": [
     "rock",
-    "funk",
-    "soul"
+    "blues rock",
+    "country rock"
    ]
   },
   {
-   "artist": "The Red Krayola",
-   "title": "The Parable Of Arable Land",
-   "year": 1967,
+   "artist": "Alex Cameron",
+   "title": "Forced Witness",
+   "year": 2017,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2e325e3a-bbb5-39ed-982c-db484099bb2b.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/43f7ce86-9448-4914-a867-5220b4a7555d.jpg",
    "genres": [
-    "rock",
-    "pop",
-    "experimental"
+    "synth-pop",
+    "new wave",
+    "heartland rock"
    ]
   },
   {
-   "artist": "Arctic Monkeys",
-   "title": "A.M",
-   "year": 2015,
+   "artist": "Neurosis",
+   "title": "An Undying Love for a Burning World",
+   "year": 2025,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a348ba2f-f8b3-4686-b928-e63d8d94d543.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d311b0eb-11b0-4115-a989-c18189b60b2f.jpg",
    "genres": [
-    "alternative rock",
-    "indie rock",
-    "rock"
+    "metal",
+    "atmospheric sludge metal",
+    "sludge metal"
    ]
   },
   {
-   "artist": "Basic Channel",
-   "title": "Quadrant Dub",
-   "year": 1994,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/08cd4c08-0233-3c3d-9acc-a4f7fb6beedd.jpg",
-   "genres": [
-    "dub techno",
-    "electronic",
-    "deep house"
-   ]
-  },
-  {
-   "artist": "Laura Marling",
-   "title": "A Creature I Don't Know",
-   "year": 2011,
+   "artist": "Nick Cave & The Bad Seeds",
+   "title": "The Good Son",
+   "year": 1990,
    "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0f5e0af1-0f44-4f52-8640-e337a3c866ca.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2457f698-2866-3506-aca6-91262e463459.jpg",
    "genres": [
-    "folk",
+    "blues rock",
     "rock",
-    "pop"
+    "alternative rock"
+   ]
+  },
+  {
+   "artist": "Matt Elliott",
+   "title": "Drinking Songs",
+   "year": 2005,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9674ad1e-25de-3455-ad57-b95b59e9f084.jpg",
+   "genres": [
+    "singer-songwriter",
+    "contemporary folk",
+    "slowcore"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-19",
+   "keys": [
+    "Jack White::Lazaretto",
+    "Alex Cameron::Forced Witness",
+    "Neurosis::An Undying Love for a Burning World",
+    "Nick Cave & The Bad Seeds::The Good Son",
+    "Matt Elliott::Drinking Songs"
+   ]
+  },
   {
    "date": "2026-12-18",
    "keys": [
@@ -651,16 +661,6 @@
     "椎名林檎 × 斎藤ネコ::平成風俗 (Heisei fūzoku)",
     "Nick Cave & The Bad Seeds::The Good Son",
     "Floating Points::Elaenia"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "keys": [
-    "Twin Shadow::Twin Shadow",
-    "Warren G::Regulate... G Funk Era",
-    "Chicano Batman::Freedom is Free",
-    "Geordie Greep::The New Sound",
-    "John Coltrane::Olé Coltrane"
    ]
   }
  ]

@@ -10,7 +10,7 @@ Live at **<https://infinite-music-catalog.vercel.app>**.
 | | |
 |---|---|
 | Albums | 4,483 — 2,216 artists, 1953–2026 |
-| Rated | 518. The other 88% is the point of the app |
+| Rated | 519. The other 88% is the point of the app |
 | Covers | 4,482 — 4,481 of them cached and CDN-served |
 | Genres | 4,478 tagged, 26 of them browsable |
 | Matched to MusicBrainz | 4,365 |
