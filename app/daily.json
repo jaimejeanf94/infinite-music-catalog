@@ -1,66 +1,74 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "picks": [
   {
-   "artist": "The Jam",
-   "title": "All Mod Cons",
-   "year": 1978,
+   "artist": "Krallice",
+   "title": "Crystallice Exhaustion",
+   "year": 2022,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/68a97464-1449-331a-b32c-89e0b4658aa9.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1b312709-5ab3-4ae5-a38f-cf4b6df7cac7.jpg",
    "genres": [
+    "black metal"
+   ]
+  },
+  {
+   "artist": "The Arrogant Sons Of Bitches",
+   "title": "Three Cheers For Disappointment",
+   "year": 2006,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d95fefb5-028b-35cb-856f-617095b82919.jpg",
+   "genres": [
+    "ska punk",
     "rock",
-    "new wave",
-    "mod"
+    "punk"
    ]
   },
   {
-   "artist": "Suffocation",
-   "title": "Pierced From Within",
-   "year": 1995,
+   "artist": "Autopsy",
+   "title": "Morbidly Triumphant",
+   "year": 2022,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/01dd1fe4-ba61-38ee-afb1-96fcc7d4bee0.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2540e46e-8aba-4075-bdb2-d5f57e20da75.jpg",
    "genres": [
-    "death metal",
-    "rock",
-    "technical death metal"
+    "death metal"
    ]
   },
   {
-   "artist": "Little Brother",
-   "title": "The Minstrel Show",
-   "year": 2005,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/44c8f2cb-6082-3021-8da8-f12ace7c3c98.jpg",
+   "artist": "Beyoncé",
+   "title": "Lemonade",
+   "year": 2016,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6.jpg",
    "genres": [
-    "hip hop",
-    "alternative pop"
+    "alternative r&b",
+    "pop",
+    "contemporary r&b"
    ]
   },
   {
-   "artist": "Jon Hopkins",
-   "title": "Singularity",
-   "year": 2018,
+   "artist": "John Coltrane",
+   "title": "Olé Coltrane",
+   "year": 1961,
    "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7b49f37f-06a6-4c71-970f-c1905c19906f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9ba035a7-3f7c-3d96-9e07-0e0d45af41af.jpg",
    "genres": [
-    "electronic",
-    "tech house"
-   ]
-  },
-  {
-   "artist": "Ghost",
-   "title": "Prequelle",
-   "year": 2018,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1f25d940-89e2-4813-a86f-955b0e99c391.jpg",
-   "genres": [
-    "hard rock",
-    "heavy metal",
-    "gothic metal"
+    "jazz",
+    "avant-garde jazz",
+    "hard bop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-21",
+   "keys": [
+    "Krallice::Crystallice Exhaustion",
+    "The Arrogant Sons Of Bitches::Three Cheers For Disappointment",
+    "Autopsy::Morbidly Triumphant",
+    "Beyoncé::Lemonade",
+    "John Coltrane::Olé Coltrane"
+   ]
+  },
   {
    "date": "2026-12-20",
    "keys": [
@@ -649,16 +657,6 @@
     "Andrew Hill::Point of Departure",
     "Floating Points::King Bromeliad/ Montparnasse",
     "Tyler, The Creator::CALL ME IF YOU GET LOST"
-   ]
-  },
-  {
-   "date": "2026-10-20",
-   "keys": [
-    "Cocteau Twins::Victorialand",
-    "Hot Chip::One Life Stand",
-    "The Hold Steady::Boys and Girls in America",
-    "Franz Ferdinand::You Could Have It So Much Better",
-    "John Coltrane::Coltrane"
    ]
   }
  ]
