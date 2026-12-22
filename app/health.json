@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T11:25:05.375Z",
+ "generated": "2026-12-22T11:00:29.740Z",
  "totals": {
   "albums": 4483,
-  "rated": 519,
+  "rated": 520,
   "withCover": 4482,
   "withGenres": 4478,
   "matched": 4365,
-  "apple": 3736
+  "apple": 3740
  },
  "sections": [
   {
@@ -661,7 +661,7 @@
    "title": "Apple Music matches held back",
    "why": "Probably the right record, not certainly. Open it to check, then link it or reject it.",
    "action": "link",
-   "count": 299,
+   "count": 294,
    "items": [
     {
      "artist": "Against All Logic",
@@ -2904,22 +2904,6 @@
      "dismiss": "Reject"
     },
     {
-     "artist": "Main Source",
-     "title": "Breaking Atoms",
-     "note": "Apple Music has \"Breaking Atoms (Instrumentals)\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/breaking-atoms-instrumentals/6808702338",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/breaking-atoms-instrumentals/6808702338",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
      "artist": "Matana Roberts",
      "title": "Coin Coin Chapter One: Gens De Couleur Libre",
      "note": "Apple Music has \"Coin Coin Chapter One: Gens de Couleur Libres\" — the title is longer or shorter than yours",
@@ -3166,22 +3150,6 @@
      "preview": "https://music.apple.com/mx/album/1794340138",
      "suggest": {
       "apple_music_url": "https://music.apple.com/mx/album/1794340138",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
-     "artist": "Modest Mouse",
-     "title": "Interstate 8 ep",
-     "note": "Apple Music has \"Interstate 8\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/interstate-8/1566214199",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/interstate-8/1566214199",
       "apple_music_locked": true
      },
      "was": {
@@ -3480,22 +3448,6 @@
      "dismiss": "Reject"
     },
     {
-     "artist": "Nobuo Uematsu 植松伸夫",
-     "title": "Final Fantasy VII",
-     "note": "Apple Music has \"FINAL FANTASY VII (Original Soundtrack)\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/final-fantasy-vii-original-soundtrack/61018952",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/final-fantasy-vii-original-soundtrack/61018952",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
      "artist": "NOFX",
      "title": "Punk In Drublic",
      "note": "MusicBrainz links it, but Apple's store here could not confirm it",
@@ -3550,38 +3502,6 @@
      "preview": "https://music.apple.com/mx/album/a-special-episode-ep/1866866866",
      "suggest": {
       "apple_music_url": "https://music.apple.com/mx/album/a-special-episode-ep/1866866866",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
-     "artist": "Pet Shop Boys",
-     "title": "PopArt: The Hits (Art)",
-     "note": "Apple Music has \"PopArt: The Hits\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/popart-the-hits/696083863",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/popart-the-hits/696083863",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
-     "artist": "Pet Shop Boys",
-     "title": "PopArt: The Hits (Pop)",
-     "note": "Apple Music has \"PopArt: The Hits\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/popart-the-hits/696083863",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/popart-the-hits/696083863",
       "apple_music_locked": true
      },
      "was": {
@@ -3706,10 +3626,10 @@
     {
      "artist": "Prince",
      "title": "Dirty Mind",
-     "note": "MusicBrainz links it, but Apple's store here could not confirm it",
-     "preview": "https://music.apple.com/mx/album/1544296643",
+     "note": "Apple Music has \"The Radiance of the Dirty Mind\" — the title is longer or shorter than yours",
+     "preview": "https://music.apple.com/mx/album/the-radiance-of-the-dirty-mind/6835275216",
      "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/1544296643",
+      "apple_music_url": "https://music.apple.com/mx/album/the-radiance-of-the-dirty-mind/6835275216",
       "apple_music_locked": true
      },
      "was": {
@@ -4662,6 +4582,86 @@
      },
      "apply": "Link it",
      "dismiss": "Reject"
+    },
+    {
+     "artist": "The Mothers of Invention",
+     "title": "Over-nite Sensation",
+     "note": "MusicBrainz links it, but Apple's store here could not confirm it",
+     "preview": "https://music.apple.com/mx/album/550331804",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/550331804",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
+    },
+    {
+     "artist": "The Olivia Tremor Control",
+     "title": "Black Foliage: Animation Music Volume One",
+     "note": "Apple Music has \"Black Foliage: Animation Music (Remastered)\" — the title is longer or shorter than yours",
+     "preview": "https://music.apple.com/mx/album/black-foliage-animation-music-remastered/375347157",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/black-foliage-animation-music-remastered/375347157",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
+    },
+    {
+     "artist": "The Prodigy",
+     "title": "The Fat of the Land",
+     "note": "Apple Music has \"The Fat of the Land 25th Anniversary - Remixes - EP\" — the title is longer or shorter than yours",
+     "preview": "https://music.apple.com/mx/album/the-fat-of-the-land-25th-anniversary-remixes-ep/1672436595",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/the-fat-of-the-land-25th-anniversary-remixes-ep/1672436595",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
+    },
+    {
+     "artist": "The Rolling Stones",
+     "title": "Exile On Main St",
+     "note": "MusicBrainz links it, but Apple's store here could not confirm it",
+     "preview": "https://music.apple.com/mx/album/661951419",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/661951419",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
+    },
+    {
+     "artist": "The Rolling Stones",
+     "title": "Hot Rocks",
+     "note": "Apple Music has \"Hot Rocks 1964-1971\" — the title is longer or shorter than yours",
+     "preview": "https://music.apple.com/mx/album/hot-rocks-1964-1971/1440764786",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/hot-rocks-1964-1971/1440764786",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
     }
    ]
   },
@@ -4678,7 +4678,7 @@
    "title": "No Apple Music link",
    "why": "Apple Music has nothing under this name. Paste the link on the album's page if it is there, or say it is not.",
    "action": "link",
-   "count": 448,
+   "count": 449,
    "items": [
     {
      "artist": "$ilkmoney",
@@ -5931,7 +5931,7 @@
     {
      "artist": "leroy",
      "title": "status update music",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
@@ -5961,13 +5961,13 @@
     {
      "artist": "Lil Wayne & DJ Drama",
      "title": "Dedication 2",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Lingua Ignota",
      "title": "Caligula",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
@@ -5979,73 +5979,73 @@
     {
      "artist": "Los Cogelones",
      "title": "Hijos del Sol",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Los Jaivas",
      "title": "Los Jaivas (El Indio)",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Louis Armstrong",
      "title": "Portrait of the Artist as a Young Man (1923 - 1932)",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Louis Jordan",
      "title": "Five Guys Named Moe: Original Decca Recordings Vol. 2",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Lucy Dacus",
      "title": "Home Video",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "M.I.A",
      "title": "Matangi",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "M.I.A.",
      "title": "Vicki Leekx",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "M.I.A. / Diplo",
      "title": "Piracy Funds Terrorism, Vol. 1",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mac-Hommy",
      "title": "The G.A.T",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Madeon",
      "title": "Pop Culture",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Manitoba",
      "title": "Start Breaking My Heart",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mario Galaxy Orchestra",
      "title": "Super Mario Galaxy: Original Soundtrack",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
@@ -6063,55 +6063,55 @@
     {
      "artist": "Maurizio",
      "title": "MCD",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Meat Puppets",
      "title": "Up on the Sun",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Metallica",
      "title": "The Black Album",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Michael Hurley/The Unholy Modal Rounders/Jeffrey Frederick & The Clamtones",
      "title": "Have Moicy!",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mick Jenkins",
      "title": "The Water[s]",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Midori Takada",
      "title": "Through the Looking Glass",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mighty Sparrow",
      "title": "Volume One",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "MIKE",
      "title": "Burning Desire!",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Milo",
      "title": "Things That Happen At Night",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
@@ -6123,61 +6123,61 @@
     {
      "artist": "Minor Threat",
      "title": "Minor Threat",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Miranda!",
      "title": "El Templo del Pop",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Misfits",
      "title": "Beware",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Misfits",
      "title": "Earth A.D./Wolfs Blood",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Misfits",
      "title": "Walk Among Us",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
+     "dismiss": "Not there"
+    },
+    {
+     "artist": "Modest Mouse",
+     "title": "Interstate 8 ep",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Modest Mouse",
      "title": "The Moon And Antarctica",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Moonsorrow",
      "title": "V: Hävitetty",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mos Def",
      "title": "Black on Both Sides",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     },
     {
      "artist": "Mos Def",
      "title": "The Ecstatic",
-     "note": "looked for on 2026-11-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Motion City Soundtrack",
-     "title": "Commit This to Memory",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     }
    ]

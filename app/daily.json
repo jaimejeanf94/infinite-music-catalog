@@ -1,64 +1,78 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "picks": [
   {
-   "artist": "Krallice",
-   "title": "Crystallice Exhaustion",
-   "year": 2022,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1b312709-5ab3-4ae5-a38f-cf4b6df7cac7.jpg",
-   "genres": [
-    "black metal"
-   ]
-  },
-  {
-   "artist": "The Arrogant Sons Of Bitches",
-   "title": "Three Cheers For Disappointment",
-   "year": 2006,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d95fefb5-028b-35cb-856f-617095b82919.jpg",
-   "genres": [
-    "ska punk",
-    "rock",
-    "punk"
-   ]
-  },
-  {
-   "artist": "Autopsy",
-   "title": "Morbidly Triumphant",
-   "year": 2022,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2540e46e-8aba-4075-bdb2-d5f57e20da75.jpg",
-   "genres": [
-    "death metal"
-   ]
-  },
-  {
-   "artist": "Beyoncé",
-   "title": "Lemonade",
+   "artist": "Iglooghost",
+   "title": "Little Grids",
    "year": 2016,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c1f22e07-7bdf-4a4f-8b50-7747c1091ef6.jpg",
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5159995c-d28f-4904-a20a-d07a30994e4f.jpg",
+   "genres": [
+    "electronic",
+    "drill and bass",
+    "glitch hop"
+   ]
+  },
+  {
+   "artist": "Jorge Ben",
+   "title": "A Tabua De Esmeralda",
+   "year": 1974,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a29259f6-8623-34b8-b7d0-fa6461f31f6b.jpg",
+   "genres": [
+    "samba",
+    "funk",
+    "soul"
+   ]
+  },
+  {
+   "artist": "N.E.R.D",
+   "title": "In Search Of…",
+   "year": 2001,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bd47b812-3e40-3d5c-927e-4ef236a7ea27.jpg",
    "genres": [
     "alternative r&b",
-    "pop",
-    "contemporary r&b"
+    "electro",
+    "electronic"
    ]
   },
   {
-   "artist": "John Coltrane",
-   "title": "Olé Coltrane",
-   "year": 1961,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9ba035a7-3f7c-3d96-9e07-0e0d45af41af.jpg",
+   "artist": "Iron Maiden",
+   "title": "Edward The Great: The Greatest Hits",
+   "year": 2002,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/096a9c11-426b-3c6d-b092-537a3c6a7e91.jpg",
    "genres": [
-    "jazz",
-    "avant-garde jazz",
-    "hard bop"
+    "heavy metal",
+    "rock",
+    "metal"
+   ]
+  },
+  {
+   "artist": "Opeth",
+   "title": "Watershed",
+   "year": 2008,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4e94deb3-26df-3376-a55d-297e8275a518.jpg",
+   "genres": [
+    "progressive metal",
+    "death metal",
+    "metal"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-22",
+   "keys": [
+    "Iglooghost::Little Grids",
+    "Jorge Ben::A Tabua De Esmeralda",
+    "N.E.R.D::In Search Of…",
+    "Iron Maiden::Edward The Great: The Greatest Hits",
+    "Opeth::Watershed"
+   ]
+  },
   {
    "date": "2026-12-21",
    "keys": [
@@ -647,16 +661,6 @@
     "Primal Scream::Vanishing Point",
     "The Beatles::Abbey Road",
     "파란노을::To See the Next Part of the Dream"
-   ]
-  },
-  {
-   "date": "2026-10-21",
-   "keys": [
-    "Brockhampton::Iridescence",
-    "Spiritualized::Ladies and Gentlemen We Are Floating In Space",
-    "Andrew Hill::Point of Departure",
-    "Floating Points::King Bromeliad/ Montparnasse",
-    "Tyler, The Creator::CALL ME IF YOU GET LOST"
    ]
   }
  ]
