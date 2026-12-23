@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T11:00:29.740Z",
+ "generated": "2026-12-23T11:04:22.166Z",
  "totals": {
   "albums": 4483,
-  "rated": 520,
+  "rated": 523,
   "withCover": 4482,
   "withGenres": 4478,
   "matched": 4365,
-  "apple": 3740
+  "apple": 3742
  },
  "sections": [
   {
@@ -661,7 +661,7 @@
    "title": "Apple Music matches held back",
    "why": "Probably the right record, not certainly. Open it to check, then link it or reject it.",
    "action": "link",
-   "count": 294,
+   "count": 292,
    "items": [
     {
      "artist": "Against All Logic",
@@ -4376,22 +4376,6 @@
      "dismiss": "Reject"
     },
     {
-     "artist": "The Cars",
-     "title": "Greatest Hits",
-     "note": "Apple Music has \"Complete Greatest Hits\" — the title is longer or shorter than yours",
-     "preview": "https://music.apple.com/mx/album/complete-greatest-hits/1088530786",
-     "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/complete-greatest-hits/1088530786",
-      "apple_music_locked": true
-     },
-     "was": {
-      "apple_music_url": null,
-      "apple_music_locked": false
-     },
-     "apply": "Link it",
-     "dismiss": "Reject"
-    },
-    {
      "artist": "The Chemical Brothers",
      "title": "Born in the Echoes",
      "note": "MusicBrainz links it, but Apple's store here could not confirm it",
@@ -4570,10 +4554,10 @@
     {
      "artist": "The Jesus Lizard",
      "title": "Goat",
-     "note": "Apple Music has \"Head\" — the title is spelled differently",
-     "preview": "https://music.apple.com/mx/album/head/1120155300",
+     "note": "Apple Music has \"Liar\" — the title is spelled differently",
+     "preview": "https://music.apple.com/mx/album/liar/1120149482",
      "suggest": {
-      "apple_music_url": "https://music.apple.com/mx/album/head/1120155300",
+      "apple_music_url": "https://music.apple.com/mx/album/liar/1120149482",
       "apple_music_locked": true
      },
      "was": {
@@ -4654,6 +4638,22 @@
      "preview": "https://music.apple.com/mx/album/hot-rocks-1964-1971/1440764786",
      "suggest": {
       "apple_music_url": "https://music.apple.com/mx/album/hot-rocks-1964-1971/1440764786",
+      "apple_music_locked": true
+     },
+     "was": {
+      "apple_music_url": null,
+      "apple_music_locked": false
+     },
+     "apply": "Link it",
+     "dismiss": "Reject"
+    },
+    {
+     "artist": "The Rolling Stones",
+     "title": "Some Girls",
+     "note": "MusicBrainz links it, but Apple's store here could not confirm it",
+     "preview": "https://music.apple.com/mx/album/656988286",
+     "suggest": {
+      "apple_music_url": "https://music.apple.com/mx/album/656988286",
       "apple_music_locked": true
      },
      "was": {
@@ -5343,7 +5343,7 @@
     {
      "artist": "drug bug",
      "title": "Hell for a Basement",
-     "note": "looked for on 2026-11-22",
+     "note": "looked for on 2026-12-23",
      "dismiss": "Not there"
     },
     {

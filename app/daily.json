@@ -1,68 +1,78 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "picks": [
   {
-   "artist": "Iglooghost",
-   "title": "Little Grids",
-   "year": 2016,
+   "artist": "Ariel Pink's Haunted Graffiti",
+   "title": "Before Today",
+   "year": 2010,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5159995c-d28f-4904-a20a-d07a30994e4f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a7ba0972-7ab4-4e11-8d0d-edfc0caada77.jpg",
    "genres": [
-    "electronic",
-    "drill and bass",
-    "glitch hop"
-   ]
-  },
-  {
-   "artist": "Jorge Ben",
-   "title": "A Tabua De Esmeralda",
-   "year": 1974,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a29259f6-8623-34b8-b7d0-fa6461f31f6b.jpg",
-   "genres": [
-    "samba",
-    "funk",
-    "soul"
-   ]
-  },
-  {
-   "artist": "N.E.R.D",
-   "title": "In Search Of…",
-   "year": 2001,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bd47b812-3e40-3d5c-927e-4ef236a7ea27.jpg",
-   "genres": [
-    "alternative r&b",
-    "electro",
-    "electronic"
-   ]
-  },
-  {
-   "artist": "Iron Maiden",
-   "title": "Edward The Great: The Greatest Hits",
-   "year": 2002,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/096a9c11-426b-3c6d-b092-537a3c6a7e91.jpg",
-   "genres": [
-    "heavy metal",
+    "pop",
     "rock",
-    "metal"
+    "hypnagogic pop"
    ]
   },
   {
-   "artist": "Opeth",
-   "title": "Watershed",
-   "year": 2008,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4e94deb3-26df-3376-a55d-297e8275a518.jpg",
+   "artist": "Green Day",
+   "title": "Insomniac",
+   "year": 1995,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/061f572e-7660-3c6b-b4cd-cf66d46da93c.jpg",
    "genres": [
-    "progressive metal",
-    "death metal",
-    "metal"
+    "punk rock",
+    "alternative rock",
+    "pop punk"
+   ]
+  },
+  {
+   "artist": "파란노을",
+   "title": "After the Magic",
+   "year": 2024,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5d005c69-b6c5-41eb-ad1c-b22fa01ab707.jpg",
+   "genres": [
+    "indie rock",
+    "shoegaze",
+    "dream pop"
+   ]
+  },
+  {
+   "artist": "Skrillex",
+   "title": "F*CK U SKRILLEX YOU THINK UR ANDY WARHOL BUT UR NOT!! <3",
+   "year": 2025,
+   "score": 75,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e3aa06b9-824f-41b9-92d2-feca4d471717.jpg",
+   "genres": [
+    "dubstep",
+    "electronic",
+    "dance-pop"
+   ]
+  },
+  {
+   "artist": "Kylie Minogue",
+   "title": "Fever",
+   "year": 2002,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7471cf49-f3b8-4400-89de-e384a56e1d51.jpg",
+   "genres": [
+    "dance-pop",
+    "pop",
+    "europop"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-23",
+   "keys": [
+    "Ariel Pink's Haunted Graffiti::Before Today",
+    "Green Day::Insomniac",
+    "파란노을::After the Magic",
+    "Skrillex::F*CK U SKRILLEX YOU THINK UR ANDY WARHOL BUT UR NOT!! <3",
+    "Kylie Minogue::Fever"
+   ]
+  },
   {
    "date": "2026-12-22",
    "keys": [
@@ -651,16 +661,6 @@
     "The Dillinger Escape Plan::Calculating Infinity",
     "David Bowie::Low",
     "Godspeed You Black Emperor::Lift Your Skinny Fists Like Antennas to Heaven"
-   ]
-  },
-  {
-   "date": "2026-10-22",
-   "keys": [
-    "The Flaming Lips::Peace Swords EP",
-    "Code Orange::Forever",
-    "Primal Scream::Vanishing Point",
-    "The Beatles::Abbey Road",
-    "파란노을::To See the Next Part of the Dream"
    ]
   }
  ]
