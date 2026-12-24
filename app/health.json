@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T11:04:22.166Z",
+ "generated": "2026-12-24T11:05:27.061Z",
  "totals": {
-  "albums": 4483,
-  "rated": 523,
-  "withCover": 4482,
-  "withGenres": 4478,
-  "matched": 4365,
-  "apple": 3742
+  "albums": 4492,
+  "rated": 524,
+  "withCover": 4488,
+  "withGenres": 4483,
+  "matched": 4370,
+  "apple": 3746
  },
  "sections": [
   {
@@ -14,11 +14,23 @@
    "title": "No cover",
    "why": "Nothing to show on the shelf. Upload one from the album's own sheet.",
    "action": "upload",
-   "count": 1,
+   "count": 4,
    "items": [
+    {
+     "artist": "Cameron Winter",
+     "title": "Live at Carnegie Hall"
+    },
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes"
+    },
+    {
+     "artist": "Edward Skeletrix",
+     "title": "Body of Work"
+    },
+    {
+     "artist": "Yebba",
+     "title": "Jean"
     }
    ]
   },
@@ -27,15 +39,27 @@
    "title": "No genres",
    "why": "Invisible to every genre filter.",
    "action": "research",
-   "count": 5,
+   "count": 9,
    "items": [
+    {
+     "artist": "Cameron Winter",
+     "title": "Live at Carnegie Hall"
+    },
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes"
     },
     {
+     "artist": "Edward Skeletrix",
+     "title": "Body of Work"
+    },
+    {
      "artist": "Isaam Hajali",
      "title": "Mouasalat Ila Jacad El Ard (Habibi Funk 010)"
+    },
+    {
+     "artist": "Jill Scott",
+     "title": "Who Is Jill Scott? Words and Sounds Vol. 1"
     },
     {
      "artist": "okgutta",
@@ -44,6 +68,10 @@
     {
      "artist": "War Child Records",
      "title": "HELP(2)"
+    },
+    {
+     "artist": "Yebba",
+     "title": "Jean"
     },
     {
      "artist": "zayok",
@@ -4678,7 +4706,7 @@
    "title": "No Apple Music link",
    "why": "Apple Music has nothing under this name. Paste the link on the album's page if it is there, or say it is not.",
    "action": "link",
-   "count": 449,
+   "count": 451,
    "items": [
     {
      "artist": "$ilkmoney",
@@ -5011,6 +5039,12 @@
      "dismiss": "Not there"
     },
     {
+     "artist": "Cameron Winter",
+     "title": "Live at Carnegie Hall",
+     "note": "looked for on 2026-12-24",
+     "dismiss": "Not there"
+    },
+    {
      "artist": "Cannibal Ox",
      "title": "The Cold Vein",
      "note": "looked for on 2026-12-20",
@@ -5049,7 +5083,7 @@
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes",
-     "note": "looked for on 2026-12-10",
+     "note": "looked for on 2026-12-24",
      "dismiss": "Not there"
     },
     {
@@ -5368,6 +5402,12 @@
      "artist": "Earl Sweatshirt",
      "title": "Solace",
      "note": "looked for on 2026-12-20",
+     "dismiss": "Not there"
+    },
+    {
+     "artist": "Edward Skeletrix",
+     "title": "Body of Work",
+     "note": "looked for on 2026-12-24",
      "dismiss": "Not there"
     },
     {
@@ -6165,18 +6205,6 @@
     {
      "artist": "Moonsorrow",
      "title": "V: Hävitetty",
-     "note": "looked for on 2026-12-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Mos Def",
-     "title": "Black on Both Sides",
-     "note": "looked for on 2026-12-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Mos Def",
-     "title": "The Ecstatic",
      "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     }
