@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T11:05:27.061Z",
+ "generated": "2026-12-25T11:03:24.407Z",
  "totals": {
   "albums": 4492,
-  "rated": 524,
-  "withCover": 4488,
-  "withGenres": 4483,
-  "matched": 4370,
-  "apple": 3746
+  "rated": 527,
+  "withCover": 4489,
+  "withGenres": 4485,
+  "matched": 4372,
+  "apple": 3750
  },
  "sections": [
   {
@@ -14,7 +14,7 @@
    "title": "No cover",
    "why": "Nothing to show on the shelf. Upload one from the album's own sheet.",
    "action": "upload",
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "artist": "Cameron Winter",
@@ -27,10 +27,6 @@
     {
      "artist": "Edward Skeletrix",
      "title": "Body of Work"
-    },
-    {
-     "artist": "Yebba",
-     "title": "Jean"
     }
    ]
   },
@@ -39,7 +35,7 @@
    "title": "No genres",
    "why": "Invisible to every genre filter.",
    "action": "research",
-   "count": 9,
+   "count": 7,
    "items": [
     {
      "artist": "Cameron Winter",
@@ -58,20 +54,12 @@
      "title": "Mouasalat Ila Jacad El Ard (Habibi Funk 010)"
     },
     {
-     "artist": "Jill Scott",
-     "title": "Who Is Jill Scott? Words and Sounds Vol. 1"
-    },
-    {
      "artist": "okgutta",
      "title": "GOD (B)LESS AMERICA"
     },
     {
      "artist": "War Child Records",
      "title": "HELP(2)"
-    },
-    {
-     "artist": "Yebba",
-     "title": "Jean"
     },
     {
      "artist": "zayok",
@@ -4706,7 +4694,7 @@
    "title": "No Apple Music link",
    "why": "Apple Music has nothing under this name. Paste the link on the album's page if it is there, or say it is not.",
    "action": "link",
-   "count": 451,
+   "count": 450,
    "items": [
     {
      "artist": "$ilkmoney",
@@ -5041,7 +5029,7 @@
     {
      "artist": "Cameron Winter",
      "title": "Live at Carnegie Hall",
-     "note": "looked for on 2026-12-24",
+     "note": "looked for on 2026-12-25",
      "dismiss": "Not there"
     },
     {
@@ -5083,7 +5071,7 @@
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes",
-     "note": "looked for on 2026-12-24",
+     "note": "looked for on 2026-12-25",
      "dismiss": "Not there"
     },
     {
@@ -5407,7 +5395,7 @@
     {
      "artist": "Edward Skeletrix",
      "title": "Body of Work",
-     "note": "looked for on 2026-12-24",
+     "note": "looked for on 2026-12-25",
      "dismiss": "Not there"
     },
     {

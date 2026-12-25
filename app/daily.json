@@ -1,67 +1,75 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "picks": [
   {
-   "artist": "Tim Hecker",
-   "title": "Radio Amor",
-   "year": 2003,
+   "artist": "Brockhampton",
+   "title": "Saturation II",
+   "year": 2017,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9ae653f8-e791-3480-b442-08d7f6deacfe.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5417e003-d352-4a69-b4dc-6cc85e9edac2.jpg",
    "genres": [
-    "ambient",
-    "electronic",
-    "drone"
+    "west coast hip hop",
+    "pop",
+    "experimental"
    ]
   },
   {
-   "artist": "The Sound",
-   "title": "From the Lions Mouth",
-   "year": 1981,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/136274f0-7d87-34f4-9a99-871b70ebde47.jpg",
-   "genres": [
-    "post-punk",
-    "rock"
-   ]
-  },
-  {
-   "artist": "Third eye Blind",
-   "title": "Third eye Blind",
+   "artist": "Maurizio",
+   "title": "MCD",
    "year": 1997,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2ccf437c-9b4e-35f5-98d6-812b08c8ac43.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/manual/2512.jpg?v=1789927123778",
    "genres": [
-    "alternative rock",
-    "rock",
-    "pop rock"
+    "electronic",
+    "industrial"
    ]
   },
   {
-   "artist": "The Clash",
-   "title": "London Calling",
-   "year": 1979,
+   "artist": "Blu & Sirplus",
+   "title": "For Sale",
+   "year": 2021,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8e4e15a9-d94a-4d83-8533-8b946a064e5a.jpg",
+   "genres": [
+    "hip hop"
+   ]
+  },
+  {
+   "artist": "Ethel Cain",
+   "title": "Perverts",
+   "year": 2024,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/49ce4101-6d38-4718-9ecb-cc29a759b541.jpg",
+   "genres": [
+    "drone",
+    "dark ambient",
+    "slowcore"
+   ]
+  },
+  {
+   "artist": "Julee Cruise",
+   "title": "Floating into the Night",
+   "year": 1989,
    "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8d73e45e-7ca1-3cb4-ae28-6da76196c17c.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2eaf4eef-f6bb-3fff-a4e2-79d639bde1d0.jpg",
    "genres": [
-    "punk rock",
-    "punk",
-    "new wave"
-   ]
-  },
-  {
-   "artist": "The White Stripes",
-   "title": "Get Behind Me Satan",
-   "year": 2005,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e6960f09-7b61-370e-9f42-71bb4be41af1.jpg",
-   "genres": [
-    "rock",
-    "alternative rock",
-    "indie rock"
+    "dream pop",
+    "ethereal wave",
+    "lounge"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-25",
+   "keys": [
+    "Brockhampton::Saturation II",
+    "Maurizio::MCD",
+    "Blu & Sirplus::For Sale",
+    "Ethel Cain::Perverts",
+    "Julee Cruise::Floating into the Night"
+   ]
+  },
   {
    "date": "2026-12-24",
    "keys": [
@@ -650,16 +658,6 @@
     "Grace Ives::Janky Star",
     "Sigur Rós::Með suð í eyrum við spilum endalaust",
     "Horsegirl::Phonetics On and On"
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "keys": [
-    "Charles Mingus, Max Roach & Duke Ellington::Money Jungle",
-    "Death::Leprosy",
-    "Bob Dylan::The Freewheelin' Bob Dylan",
-    "The Beatles::Let It Be... Naked",
-    "Yeah Yeah Yeahs::Is Is"
    ]
   }
  ]

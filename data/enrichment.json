@@ -97775,7 +97775,8 @@
   "genres": [],
   "tried": "2026-12-24",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-24"
+  "apple_checked": "2026-12-24",
+  "rename_checked": "2026-12-25"
  },
  "ミドリ [Midori]::Hello Everyone. Nice to Meet you. We are Midori": {
   "status": "nomatch",
@@ -100457,10 +100458,13 @@
   "cover_cached": "2026-11-11"
  },
  "Carne::Todos Mis Amigos Están Tristes": {
-  "status": "error",
-  "error": "fetch failed",
+  "status": "nomatch",
+  "cover_url": null,
+  "cover_from": null,
+  "genres": [],
+  "tried": "2026-12-25",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-24"
+  "apple_checked": "2026-12-25"
  },
  "Ciśnienie::[angry noises]": {
   "status": "ok",
@@ -101059,7 +101063,8 @@
   "apple_why": "the title is longer or shorter than yours",
   "apple_checked": "2026-12-24",
   "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/ee987bc5ae84a3e3d6143db84e91c0de/1000x1000-000000-80-0-0.jpg",
-  "cover_cached": "2026-12-24"
+  "cover_cached": "2026-12-24",
+  "rename_checked": "2026-12-25"
  },
  "Westside Cowboy::It Goes On": {
   "status": "ok",
@@ -101260,28 +101265,38 @@
  },
  "Cameron Winter::Live at Carnegie Hall": {
   "status": "error",
-  "error": "fetch failed",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-24"
+  "apple_checked": "2026-12-25"
  },
  "Edward Skeletrix::Body of Work": {
   "status": "error",
-  "error": "fetch failed",
+  "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-24"
+  "apple_checked": "2026-12-25"
  },
  "Jill Scott::Who Is Jill Scott? Words and Sounds Vol. 1": {
-  "status": "error",
-  "error": "fetch failed",
-  "apple_status": "ok",
-  "apple_url": "https://music.apple.com/mx/album/who-is-jill-scott-words-and-sounds-vol-1/32332494",
-  "apple_title": "Who Is Jill Scott?: Words and Sounds, Vol. 1",
-  "apple_via": "search",
-  "apple_checked": "2026-12-24",
-  "cover_source_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/10/00/b21000e9-7ecf-0316-037e-1beb2b414025/00894096001788.rgb.jpg/600x600bb.jpg",
-  "cover_from": "app",
-  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/98c76fecab5ddfd0.jpg",
-  "cover_cached": "2026-12-24"
+  "status": "ok",
+  "mbid": "5324b9a9-18d1-3aec-a4ae-efeae11e3816",
+  "genres": [
+   "neo soul",
+   "rock",
+   "spoken word",
+   "vocal jazz",
+   "acid jazz",
+   "hip hop soul",
+   "jazz poetry",
+   "jazz",
+   "hip hop",
+   "soul"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5324b9a9-18d1-3aec-a4ae-efeae11e3816.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2000",
+  "checked": "2026-12-25",
+  "cover_source_url": "https://coverartarchive.org/release-group/5324b9a9-18d1-3aec-a4ae-efeae11e3816/front-500",
+  "cover_cached": "2026-12-25"
  },
  "Lizzy McAlpine::Angel": {
   "status": "ok",
@@ -101293,10 +101308,17 @@
    "singer-songwriter"
   ],
   "genre_source": "artist",
-  "cover_url": "https://coverartarchive.org/release-group/041c5443-298a-408a-a7bc-ae13ba5de28a/front-500",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/041c5443-298a-408a-a7bc-ae13ba5de28a.jpg",
   "cover_from": "coverartarchive",
   "mb_year": "2026",
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/angel/6791793736",
+  "apple_title": "Angel",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-25",
+  "cover_source_url": "https://coverartarchive.org/release-group/041c5443-298a-408a-a7bc-ae13ba5de28a/front-500",
+  "cover_cached": "2026-12-25"
  },
  "Lizzy McAlpine::five seconds flat": {
   "status": "ok",
@@ -101308,10 +101330,17 @@
    "singer-songwriter"
   ],
   "genre_source": "artist",
-  "cover_url": "https://coverartarchive.org/release-group/8e7295fc-a191-4317-9865-bbefbff330db/front-500",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8e7295fc-a191-4317-9865-bbefbff330db.jpg",
   "cover_from": "coverartarchive",
   "mb_year": "2022",
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/five-seconds-flat/1604657567",
+  "apple_title": "five seconds flat",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-25",
+  "cover_source_url": "https://coverartarchive.org/release-group/8e7295fc-a191-4317-9865-bbefbff330db/front-500",
+  "cover_cached": "2026-12-25"
  },
  "Naomi Scott::F.I.G": {
   "status": "ok",
@@ -101321,10 +101350,17 @@
    "pop"
   ],
   "genre_source": "artist",
-  "cover_url": "https://coverartarchive.org/release-group/20bd1b30-1154-4e9e-882b-df1892d59518/front-500",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/20bd1b30-1154-4e9e-882b-df1892d59518.jpg",
   "cover_from": "coverartarchive",
   "mb_year": "2026",
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/f-i-g/1863525485",
+  "apple_title": "F.I.G",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-25",
+  "cover_source_url": "https://coverartarchive.org/release-group/20bd1b30-1154-4e9e-882b-df1892d59518/front-500",
+  "cover_cached": "2026-12-25"
  },
  "Ratboys::Singin' To An Empty Chair": {
   "status": "ok",
@@ -101333,7 +101369,7 @@
    "rock"
   ],
   "genre_source": "release",
-  "cover_url": "https://coverartarchive.org/release-group/362e059b-f4d8-4031-87d6-9118fdb5867f/front-500",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/362e059b-f4d8-4031-87d6-9118fdb5867f.jpg",
   "cover_from": "coverartarchive",
   "mb_year": "2026",
   "checked": "2026-12-24",
@@ -101341,7 +101377,9 @@
   "apple_url": "https://music.apple.com/mx/album/singin-to-an-empty-chair-deluxe/6812856644",
   "apple_title": "Singin’ to an Empty Chair (Deluxe)",
   "apple_via": "musicbrainz",
-  "apple_checked": "2026-12-24"
+  "apple_checked": "2026-12-24",
+  "cover_source_url": "https://coverartarchive.org/release-group/362e059b-f4d8-4031-87d6-9118fdb5867f/front-500",
+  "cover_cached": "2026-12-25"
  },
  "The Lemon Twigs::Look for Your Mind!": {
   "status": "ok",
@@ -101366,9 +101404,24 @@
   "cover_cached": "2026-12-24"
  },
  "Yebba::Jean": {
-  "status": "error",
-  "error": "fetch failed",
-  "apple_status": "nomatch",
-  "apple_checked": "2026-12-24"
+  "status": "ok",
+  "mbid": "db0fb7d8-ca83-49fa-84fd-20041cf40486",
+  "genres": [
+   "electronic",
+   "pop",
+   "r&b"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/db0fb7d8-ca83-49fa-84fd-20041cf40486.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-25",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/jean/1877157664",
+  "apple_title": "Jean",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-25",
+  "cover_source_url": "https://coverartarchive.org/release-group/db0fb7d8-ca83-49fa-84fd-20041cf40486/front-500",
+  "cover_cached": "2026-12-25"
  }
 }

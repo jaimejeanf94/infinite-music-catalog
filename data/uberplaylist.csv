@@ -460,6 +460,7 @@ Silk,Wolf Alice,My Love Is Cool (Deluxe Edition),244,A32C2C66C4A3A0AD
 Dust,Parquet Courts,Human Performance,237,5594D5066528DE50
 Some Kind of Nature (feat. Lou Reed),Gorillaz,Plastic Beach (Deluxe Version),180,0461C6B34F1D91F1
 Ulysses,Franz Ferdinand,Hits to the Head,191,F096681757759EDA
+The Wire,HAIM,Days Are Gone,246,09643F57EB941B45
 Lost In the Supermarket,The Clash,London Calling (Expanded Edition),227,77382037E80F905D
 Clampdown,The Clash,London Calling (Expanded Edition),229,B1E0759B06A004B0
 The Guns of Brixton,The Clash,London Calling (Expanded Edition),190,FC6479FCCDFCBA28
@@ -1227,6 +1228,7 @@ Río Babel,Gustavo Cerati,Bocanada,299,864E21FDE41155AA
 Gimme All Your Love,Alabama Shakes,Sound & Color (Deluxe Edition),243,0B119847D8916B9B
 Trinidad,Geese,Getting Killed,225,CA4049700E560DE2
 Poor Moon,Canned Heat,The Very Best of Canned Heat,206,03335D1EA2CB1801
+Too Many People (Remastered 2012),Paul & Linda McCartney,RAM (Archive Collection),251,2C76A37279F0667F
 Rudie Can't Fail,The Clash,London Calling (Expanded Edition),209,C898D55B1E8A5B4A
 Pez,Café Tacvba,Re,139,F9AE8A8B97CFE52B
 Toro,El Columpio Asesino,Diamantes,277,6B5521C3A3709BC4
@@ -1272,6 +1274,7 @@ Babe,Evenings,Yore,172,3F5536E5654E8785
 Tiny Tortures,Flying Lotus,Until the Quiet Comes,184,2CA7D298E1D11092
 Paper Moon (2016 Remaster),Booka Shade,Movements 10,312,118317721D364DAB
 Knuddelmaus (2019 remaster),Ulrich Schnauss,Far Away Trains Passing By,423,76D0086CE2E029B3
+(They Call Me) Jimmy,Tim Hecker,Radio Amor,292,E908953FF4849AD7
 Closetowhy,Parcels,Parcels,331,2939AEAE324C0832
 Ame Furu Yoru No Mukou,Lamp,Lamp Genso,312,6FED90E8DBDE04D3
 When You Die,MGMT,Little Dark Age,264,C4455FD334723AEF
@@ -1289,6 +1292,9 @@ Inspector Norse,Todd Terje,It's Album Time,419,06CA26647DA89E41
 Underneath,TURQUOISEDEATH,Kaleidoscope,600,6947B77FE2A56F82
 The Harbinger,Julianna Barwick,Nepenthe,351,F5BE51C94B3CEC42
 Forever,Julianna Barwick,Nepenthe,330,4FFB5677603753D7
+Dark Parts,Perfume Genius,Put Your Back N 2 It,189,B654FB214E2EF633
+All Waters,Perfume Genius,Put Your Back N 2 It,130,11F3170156770D05
+Hood,Perfume Genius,Put Your Back N 2 It,120,425E8B80343A94D5
 Time Will,Hercules & Love Affair,Hercules & Love Affair,271,40FED6AE8824AAC3
 3D Glasses Not Included,The Avalanches,No Bad Memories,32,B47D8C25B135D252
 Vida (feat. Erick the Architect),The Avalanches,No Bad Memories,132,DE38C20445F0B73C
@@ -1600,13 +1606,19 @@ Bright Lit Blue Skies,Ariel Pink's Haunted Graffiti,Before Today,145,2C437C6B2B7
 Dakishimete Jitterbug - Careless Whisper,Hideki Saijoo,Hideki Singles Vol.2,266,31F4F18C7B09F475
 Fly-day Chinatown,Yasuha,Fly-day Chinatown - Single,208,53026C65E1BA269F
 Town,Minako Yoshida,MONSTERS IN TOWN,379,4EFB90316292D96A
+Falling,HAIM,Days Are Gone (10th Anniversary Edition),258,702DE47369FAD323
+Forever,HAIM,Days Are Gone (10th Anniversary Edition),246,5F14AB25DE587FEE
 Raise Me Up,Hercules & Love Affair,Hercules & Love Affair,229,020363F85177B9EF
 Oh! Tengo Suerte,Masayoshi Takanaka,Seychelles,253,E017255309C9BEC8
+Uncle Albert / Admiral Halsey (Remastered 2012),Paul & Linda McCartney,RAM (Archive Collection),295,A917A3CE189CE16C
 Pink Moon,Nick Drake,Pink Moon,124,E18B2220AD32626E
 Under the Moonlight,"Yu-Peng Chen, Daniel Hope, Philipp Schupelius, Shanghai Philharmonic Orchestra & Liang Zhang",The Poem of Life,346,5B9D9035DF7C9018
 Horn,Nick Drake,Pink Moon,82,8F785FE84C058C2B
 Things Behind The Sun,Nick Drake,Pink Moon,234,33BE1026A7E24D92
+AWOL Marine,Perfume Genius,Put Your Back N 2 It,168,64FA145B3CFA888C
+Normal Song,Perfume Genius,Put Your Back N 2 It,193,AB58AC2FBA9E1AA9
 I Don't Want Love,The Antlers,Burst Apart (Deluxe Version),200,E92F40061675E204
+Song of the Highwire Shrimper,Tim Hecker,Radio Amor,444,DA523206667E5167
 New Years' Snow,Satanicpornocultshop,Arkhaiomelisidonophunikheratos,321,46C5590971C99E3E
 (R.I.P) Tide,Satanicpornocultshop,Arkhaiomelisidonophunikheratos,177,C454FDBC9B567E0F
 Well-Alright,Spoon,Dark Was the Night,166,B1F04F2ADD5A7D65
@@ -1694,3 +1706,6 @@ Abandon Window (Remaster 2023),Jon Hopkins,Immunity,297,2593278B6E465786
 Form by Firelight (Remaster 2023),Jon Hopkins,Immunity,345,7A5D9AF1FF355450
 Sun Harmonics (Remaster 2023),Jon Hopkins,Immunity,714,64F6432A2D3468CC
 Immunity (Remaster 2023),Jon Hopkins,Immunity,597,873F131FE75B101A
+Dark Parts,Perfume Genius,Put Your Back N 2 It,189,B654FB214E2EF633
+All Waters,Perfume Genius,Put Your Back N 2 It,130,11F3170156770D05
+Hood,Perfume Genius,Put Your Back N 2 It,120,425E8B80343A94D5
