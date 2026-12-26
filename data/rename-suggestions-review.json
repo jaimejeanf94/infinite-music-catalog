@@ -88,5 +88,23 @@
   "_artistRatio": 0,
   "_mbid": "0e2c33ee-4b7e-44f9-b490-75ec01fdc2bf",
   "_why": "sequence number changed (Pt. 2 / Vol. 3 / Part One); looser than the confident band"
+ },
+ {
+  "from": "Aesop Rock & Blockhead::Trouble Mountain",
+  "to": "Aesop Rock::Trouble Mountain",
+  "_pass": "title",
+  "_titleRatio": 0,
+  "_artistRatio": 0.05,
+  "_mbid": "3a999c03-e959-4908-be9a-abfd1619a8de",
+  "_why": "drops a credited artist (2 names -> 1)"
+ },
+ {
+  "from": "Open Mike Eagle & Kenny Segal::Doomed!",
+  "to": "Open Mike Eagle::DOOMED!",
+  "_pass": "artist",
+  "_titleRatio": 0,
+  "_artistRatio": 0.05,
+  "_mbid": "06f3b976-77ca-4ed4-8c70-2403741a0ff2",
+  "_why": "drops a credited artist (2 names -> 1)"
  }
 ]

@@ -100464,7 +100464,8 @@
   "genres": [],
   "tried": "2026-12-25",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-25"
+  "apple_checked": "2026-12-25",
+  "rename_checked": "2026-12-26"
  },
  "Ciśnienie::[angry noises]": {
   "status": "ok",
@@ -101264,16 +101265,32 @@
   "cover_cached": "2026-12-08"
  },
  "Cameron Winter::Live at Carnegie Hall": {
-  "status": "error",
-  "error": "MusicBrainz 503",
-  "apple_status": "nomatch",
-  "apple_checked": "2026-12-25"
+  "status": "ok",
+  "mbid": "f50db738-adc3-4986-928c-a2af7b9a097d",
+  "genres": [
+   "chamber folk",
+   "contemporary folk",
+   "indie folk",
+   "singer-songwriter"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f50db738-adc3-4986-928c-a2af7b9a097d.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/live-at-carnegie-hall/6801645193",
+  "apple_title": "Live at Carnegie Hall",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/f50db738-adc3-4986-928c-a2af7b9a097d/front-500",
+  "cover_cached": "2026-12-26"
  },
  "Edward Skeletrix::Body of Work": {
   "status": "error",
   "error": "MusicBrainz 503",
   "apple_status": "nomatch",
-  "apple_checked": "2026-12-25"
+  "apple_checked": "2026-12-26"
  },
  "Jill Scott::Who Is Jill Scott? Words and Sounds Vol. 1": {
   "status": "ok",
@@ -101423,5 +101440,631 @@
   "apple_checked": "2026-12-25",
   "cover_source_url": "https://coverartarchive.org/release-group/db0fb7d8-ca83-49fa-84fd-20041cf40486/front-500",
   "cover_cached": "2026-12-25"
+ },
+ "Aesop Rock & Blockhead::Trouble Mountain": {
+  "status": "ok",
+  "mbid": "3a999c03-e959-4908-be9a-abfd1619a8de",
+  "genres": [
+   "abstract hip hop",
+   "boom bap",
+   "jazz rap",
+   "east coast hip hop",
+   "hip hop"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3a999c03-e959-4908-be9a-abfd1619a8de.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/trouble-mountain/6790569121",
+  "apple_title": "Trouble Mountain",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/3a999c03-e959-4908-be9a-abfd1619a8de/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Aldous Harding::Train on the Island": {
+  "status": "ok",
+  "mbid": "97cde110-549c-4236-a233-0d72b4f58d58",
+  "genres": [
+   "singer-songwriter",
+   "folk",
+   "alternative rock",
+   "indie folk",
+   "indie rock"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/97cde110-549c-4236-a233-0d72b4f58d58.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/train-on-the-island/1876846303",
+  "apple_title": "Train on the Island",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/97cde110-549c-4236-a233-0d72b4f58d58/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Antropoceno::No ritmo da Terra": {
+  "status": "ok",
+  "mbid": "1070bd71-260e-4d57-9d30-ae2e4b1e1d41",
+  "genres": [
+   "art rock",
+   "avant-garde metal",
+   "black metal",
+   "indie rock",
+   "metal"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1070bd71-260e-4d57-9d30-ae2e4b1e1d41.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/no-ritmo-da-terra/1880014897",
+  "apple_title": "No Ritmo da Terra",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/1070bd71-260e-4d57-9d30-ae2e4b1e1d41/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Charli xcx::Music, Fashion, Film": {
+  "status": "ok",
+  "mbid": "15010f36-5433-4a29-9b68-26c13fb4c7ec",
+  "genres": [
+   "indietronica",
+   "alternative dance",
+   "slacker rock",
+   "indie rock",
+   "alternative pop"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/15010f36-5433-4a29-9b68-26c13fb4c7ec.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/music-fashion-film-b-sides-edition/6794163232",
+  "apple_title": "Music, Fashion, Film (B-Sides Edition)",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/15010f36-5433-4a29-9b68-26c13fb4c7ec/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Crowquill::Slept With Cannula": {
+  "status": "ok",
+  "mbid": "0650dd04-d04d-48f4-929a-5b27540a3536",
+  "genres": [
+   "metalcore",
+   "mathcore"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0650dd04-d04d-48f4-929a-5b27540a3536.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/slept-with-cannula/6807927129",
+  "apple_title": "Slept With Cannula",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/0650dd04-d04d-48f4-929a-5b27540a3536/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Cult of Luna::In the Shadow of Your Shadow": {
+  "status": "ok",
+  "mbid": "90b78d14-efd2-4a34-8bb8-12f4854a7e0e",
+  "genres": [
+   "post-metal",
+   "sludge metal",
+   "atmospheric sludge metal",
+   "doom metal",
+   "post-rock"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/90b78d14-efd2-4a34-8bb8-12f4854a7e0e.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/in-the-shadow-of-your-shadow-single/6769785632",
+  "apple_title": "In the Shadow of Your Shadow - Single",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/90b78d14-efd2-4a34-8bb8-12f4854a7e0e/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Devourment::Pious Impiety": {
+  "status": "ok",
+  "mbid": "a4e43468-1e46-4df1-a16d-e11205973d67",
+  "genres": [
+   "brutal death metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a4e43468-1e46-4df1-a16d-e11205973d67.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/pious-impiety-ep/6772545756",
+  "apple_title": "Pious Impiety - EP",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/a4e43468-1e46-4df1-a16d-e11205973d67/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Ecco2k::Echo": {
+  "status": "ok",
+  "mbid": "d29904de-60d6-4961-bc16-d0c3bd118a3a",
+  "genres": [
+   "alternative r&b",
+   "art pop",
+   "cloud rap",
+   "glitch pop"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d29904de-60d6-4961-bc16-d0c3bd118a3a.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/echo/6830945395",
+  "apple_title": "Echo",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/d29904de-60d6-4961-bc16-d0c3bd118a3a/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Fake Dust::Decrepitizing Din of the Cerebral Psyopticon": {
+  "status": "ok",
+  "mbid": "8a8655fc-8986-4269-ac64-48e209480dfb",
+  "genres": [
+   "grindcore"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8a8655fc-8986-4269-ac64-48e209480dfb.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/8a8655fc-8986-4269-ac64-48e209480dfb/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Godflesh::Decay": {
+  "status": "ok",
+  "mbid": "a49761d0-cfc4-4a97-b769-9d22acba6fcd",
+  "genres": [
+   "industrial metal",
+   "metal",
+   "post-metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a49761d0-cfc4-4a97-b769-9d22acba6fcd.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/decay/6779721992",
+  "apple_title": "Decay",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/a49761d0-cfc4-4a97-b769-9d22acba6fcd/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "heavensouls::“discard” of the sower": {
+  "status": "ok",
+  "mbid": "b4a31469-74bc-48a7-8207-4636066f5395",
+  "genres": [
+   "idm",
+   "deconstructed club",
+   "epic collage"
+  ],
+  "genre_source": "release",
+  "cover_url": null,
+  "cover_from": null,
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26"
+ },
+ "Holidays in United States::How to Count to Five": {
+  "status": "ok",
+  "mbid": "3281d649-f172-4c96-8c44-7c71eb050f1d",
+  "genres": [
+   "emo"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3281d649-f172-4c96-8c44-7c71eb050f1d.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/how-to-count-to-five/6801399482",
+  "apple_title": "How to Count to Five",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/3281d649-f172-4c96-8c44-7c71eb050f1d/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Immolation::Descent": {
+  "status": "ok",
+  "mbid": "83c18486-cd12-4be3-a55b-4c19ee008c1a",
+  "genres": [
+   "death metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/83c18486-cd12-4be3-a55b-4c19ee008c1a.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/descent/1861901597",
+  "apple_title": "Descent",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/83c18486-cd12-4be3-a55b-4c19ee008c1a/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "isobel::scarlet": {
+  "status": "ok",
+  "mbid": "1872eb13-ec1b-4aed-ab57-943719d41227",
+  "genres": [
+   "chamber pop",
+   "indie pop",
+   "indie rock"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/1872eb13-ec1b-4aed-ab57-943719d41227.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/scarlet/6823722856",
+  "apple_title": "scarlet",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/1872eb13-ec1b-4aed-ab57-943719d41227/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "J. Cole::The Fall Off": {
+  "status": "ok",
+  "mbid": "e3f03ef0-79a1-4636-8266-5d19f214fc37",
+  "genres": [
+   "hip hop",
+   "pop rap",
+   "boom bap",
+   "contemporary r&b",
+   "jazz rap",
+   "conscious hip hop",
+   "trap"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/e3f03ef0-79a1-4636-8266-5d19f214fc37.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/the-fall-off/1875080726",
+  "apple_title": "The Fall-Off",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/e3f03ef0-79a1-4636-8266-5d19f214fc37/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Kaátaìra::Caminhos de água": {
+  "status": "error",
+  "error": "MusicBrainz 503",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/caminhos-de-%C3%A1gua/6768540877",
+  "apple_title": "Caminhos de Água",
+  "apple_via": "search",
+  "apple_checked": "2026-12-26"
+ },
+ "Kelela::new avatar": {
+  "status": "ok",
+  "mbid": "001c0c77-95ee-4b9a-8292-63f237ae383a",
+  "genres": [
+   "neo-psychedelia",
+   "r&b",
+   "alternative r&b",
+   "rock",
+   "electronic",
+   "pop",
+   "shoegaze",
+   "indie rock",
+   "neo soul"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/001c0c77-95ee-4b9a-8292-63f237ae383a.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/new-avatar/1888561538",
+  "apple_title": "new avatar",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/001c0c77-95ee-4b9a-8292-63f237ae383a/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "La Estrategia del Caracol / Cámara Chilena de la Destrucción::El hambre y las ganas de comer": {
+  "status": "ok",
+  "mbid": "5ec4374b-adf6-4d53-8691-6ea86fa781f2",
+  "genres": [],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5ec4374b-adf6-4d53-8691-6ea86fa781f2.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/el-hambre-y-las-ganas-de-comer/1893436434",
+  "apple_title": "El Hambre Y Las Ganas De Comer",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/5ec4374b-adf6-4d53-8691-6ea86fa781f2/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Los Thuthanaka::Wak'a": {
+  "status": "ok",
+  "mbid": "6760a45c-0012-42f2-9868-950eac9b01dc",
+  "genres": [],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6760a45c-0012-42f2-9868-950eac9b01dc.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/6760a45c-0012-42f2-9868-950eac9b01dc/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Magdalena Bay::Nice Day: A Collection of Singles": {
+  "status": "ok",
+  "mbid": "94693eda-0d16-46ce-8436-525305e89e27",
+  "genres": [
+   "synth-pop",
+   "alternative pop",
+   "neo-psychedelia",
+   "atmospheric drum and bass",
+   "bubblegum bass"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/94693eda-0d16-46ce-8436-525305e89e27.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/94693eda-0d16-46ce-8436-525305e89e27/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Mastodon::Marrow Deep": {
+  "status": "ok",
+  "mbid": "2c35c7fd-6447-4225-938c-051b4fbb728d",
+  "genres": [
+   "progressive metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2c35c7fd-6447-4225-938c-051b4fbb728d.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/marrow-deep/6781040477",
+  "apple_title": "Marrow Deep",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/2c35c7fd-6447-4225-938c-051b4fbb728d/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Mgła::Traitors to the Human Cause": {
+  "status": "ok",
+  "mbid": "55b767bb-177c-4248-9b69-f6cd0eee0bcd",
+  "genres": [
+   "black metal",
+   "metal",
+   "depressive black metal"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/55b767bb-177c-4248-9b69-f6cd0eee0bcd.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/traitors-to-the-human-cause/6838635402",
+  "apple_title": "Traitors to the Human Cause",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/55b767bb-177c-4248-9b69-f6cd0eee0bcd/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Nia Archives::emotional junglist": {
+  "status": "ok",
+  "mbid": "02d21f9c-8cbe-4f7d-8194-b4b903ba23a9",
+  "genres": [
+   "electronic",
+   "drum and bass"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/02d21f9c-8cbe-4f7d-8194-b4b903ba23a9.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/emotional-junglist/1892436329",
+  "apple_title": "Emotional Junglist",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/02d21f9c-8cbe-4f7d-8194-b4b903ba23a9/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Ninajirachi & Porter Robinson::20260617_PORTER_ROBINSON_B2B_NINAJIRACHI_FULLSET_AUDIO_CLEAN": {
+  "status": "partial",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/36d02ac3e3166e15.jpg",
+  "cover_from": "deezer",
+  "genres": [],
+  "tried": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://cdn-images.dzcdn.net/images/cover/68856fffc6c7568e72d87de5bb48af21/1000x1000-000000-80-0-0.jpg",
+  "cover_cached": "2026-12-26"
+ },
+ "Open Mike Eagle & Kenny Segal::Doomed!": {
+  "status": "ok",
+  "mbid": "06f3b976-77ca-4ed4-8c70-2403741a0ff2",
+  "genres": [
+   "hip hop",
+   "alternative hip hop",
+   "abstract hip hop",
+   "conscious hip hop"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/06f3b976-77ca-4ed4-8c70-2403741a0ff2.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/doomed/6777189951",
+  "apple_title": "DOOMED!",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/06f3b976-77ca-4ed4-8c70-2403741a0ff2/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "RAYE::THIS MUSIC MAY CONTAIN HOPE.": {
+  "status": "ok",
+  "mbid": "ae1ff272-3682-4e39-8f9b-2a9eb30eddc3",
+  "genres": [
+   "r&b",
+   "pop",
+   "jazz",
+   "soul",
+   "blues",
+   "orchestral",
+   "funk",
+   "big band"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ae1ff272-3682-4e39-8f9b-2a9eb30eddc3.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/this-music-may-contain-hope/1871085677",
+  "apple_title": "THIS MUSIC MAY CONTAIN HOPE.",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/ae1ff272-3682-4e39-8f9b-2a9eb30eddc3/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Simeon ten Holt::Canto Ostinato": {
+  "status": "ok",
+  "mbid": "5e7414a9-9312-39b1-9ba4-b6f432f61e94",
+  "genres": [],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5e7414a9-9312-39b1-9ba4-b6f432f61e94.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "1996",
+  "checked": "2026-12-26",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/5e7414a9-9312-39b1-9ba4-b6f432f61e94/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Steven Hall::MY SKYSCRAPER": {
+  "status": "error",
+  "error": "MusicBrainz 503",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26"
+ },
+ "Subserviency::Observing the Ancestral Twilight": {
+  "status": "ok",
+  "mbid": "f430e90f-9d1b-4683-8163-bb65de725201",
+  "genres": [
+   "death metal",
+   "brutal death metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f430e90f-9d1b-4683-8163-bb65de725201.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/observing-the-ancestral-twilight-ep/6815247893",
+  "apple_title": "Observing the Ancestral Twilight - EP",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/f430e90f-9d1b-4683-8163-bb65de725201/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "sueter7::Todo salió bien en la sencilla Villa Quién": {
+  "status": "ok",
+  "mbid": "d944d40f-fa6b-450c-a781-8b9da8e72fd6",
+  "genres": [
+   "indietronica"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d944d40f-fa6b-450c-a781-8b9da8e72fd6.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/todo-sali%C3%B3-bien-en-la-sencilla-villa-qui%C3%A9n/1896046700",
+  "apple_title": "Todo Salió Bien en la Sencilla Villa Quién",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/d944d40f-fa6b-450c-a781-8b9da8e72fd6/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "The Olivia Tremor Control::The Same Place": {
+  "status": "ok",
+  "mbid": "9ffcd7b5-b39d-4fd8-bd3e-485bea088a71",
+  "genres": [
+   "neo-psychedelia",
+   "psychedelic rock",
+   "indie pop",
+   "psychedelic pop",
+   "slacker rock"
+  ],
+  "genre_source": "artist",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9ffcd7b5-b39d-4fd8-bd3e-485bea088a71.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2024",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/the-same-place/6799141482",
+  "apple_title": "The Same Place",
+  "apple_via": "search",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/9ffcd7b5-b39d-4fd8-bd3e-485bea088a71/front-500",
+  "cover_cached": "2026-12-26"
+ },
+ "Unidos X La Cumbia::Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026 Unidos X La Cumbia - Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026": {
+  "status": "error",
+  "error": "MusicBrainz 503",
+  "apple_status": "nomatch",
+  "apple_checked": "2026-12-26"
+ },
+ "Warning::Rituals of Shame": {
+  "status": "ok",
+  "mbid": "159272bc-ee65-4510-ae2d-ba79936b13e5",
+  "genres": [
+   "doom metal"
+  ],
+  "genre_source": "release",
+  "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/159272bc-ee65-4510-ae2d-ba79936b13e5.jpg",
+  "cover_from": "coverartarchive",
+  "mb_year": "2026",
+  "checked": "2026-12-26",
+  "apple_status": "ok",
+  "apple_url": "https://music.apple.com/mx/album/rituals-of-shame/1884088755",
+  "apple_title": "Rituals of Shame",
+  "apple_via": "musicbrainz",
+  "apple_checked": "2026-12-26",
+  "cover_source_url": "https://coverartarchive.org/release-group/159272bc-ee65-4510-ae2d-ba79936b13e5/front-500",
+  "cover_cached": "2026-12-26"
  }
 }

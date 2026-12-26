@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T11:03:24.407Z",
+ "generated": "2026-12-26T10:48:16.653Z",
  "totals": {
-  "albums": 4492,
-  "rated": 527,
-  "withCover": 4489,
-  "withGenres": 4485,
-  "matched": 4372,
-  "apple": 3750
+  "albums": 4525,
+  "rated": 532,
+  "withCover": 4519,
+  "withGenres": 4512,
+  "matched": 4402,
+  "apple": 3776
  },
  "sections": [
   {
@@ -14,12 +14,8 @@
    "title": "No cover",
    "why": "Nothing to show on the shelf. Upload one from the album's own sheet.",
    "action": "upload",
-   "count": 3,
+   "count": 6,
    "items": [
-    {
-     "artist": "Cameron Winter",
-     "title": "Live at Carnegie Hall"
-    },
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes"
@@ -27,6 +23,22 @@
     {
      "artist": "Edward Skeletrix",
      "title": "Body of Work"
+    },
+    {
+     "artist": "heavensouls",
+     "title": "“discard” of the sower"
+    },
+    {
+     "artist": "Kaátaìra",
+     "title": "Caminhos de água"
+    },
+    {
+     "artist": "Steven Hall",
+     "title": "MY SKYSCRAPER"
+    },
+    {
+     "artist": "Unidos X La Cumbia",
+     "title": "Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026 Unidos X La Cumbia - Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026"
     }
    ]
   },
@@ -35,12 +47,8 @@
    "title": "No genres",
    "why": "Invisible to every genre filter.",
    "action": "research",
-   "count": 7,
+   "count": 13,
    "items": [
-    {
-     "artist": "Cameron Winter",
-     "title": "Live at Carnegie Hall"
-    },
     {
      "artist": "Carne",
      "title": "Todos Mis Amigos Están Tristes"
@@ -54,8 +62,36 @@
      "title": "Mouasalat Ila Jacad El Ard (Habibi Funk 010)"
     },
     {
+     "artist": "Kaátaìra",
+     "title": "Caminhos de água"
+    },
+    {
+     "artist": "La Estrategia del Caracol / Cámara Chilena de la Destrucción",
+     "title": "El hambre y las ganas de comer"
+    },
+    {
+     "artist": "Los Thuthanaka",
+     "title": "Wak'a"
+    },
+    {
+     "artist": "Ninajirachi & Porter Robinson",
+     "title": "20260617_PORTER_ROBINSON_B2B_NINAJIRACHI_FULLSET_AUDIO_CLEAN"
+    },
+    {
      "artist": "okgutta",
      "title": "GOD (B)LESS AMERICA"
+    },
+    {
+     "artist": "Simeon ten Holt",
+     "title": "Canto Ostinato"
+    },
+    {
+     "artist": "Steven Hall",
+     "title": "MY SKYSCRAPER"
+    },
+    {
+     "artist": "Unidos X La Cumbia",
+     "title": "Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026 Unidos X La Cumbia - Unidos X La Cumbia Presenta: Adelantos Y Clásicos... Megamix De Enganchados Del Ayer (Y Hoy) 2025-2026"
     },
     {
      "artist": "War Child Records",
@@ -518,7 +554,7 @@
    "title": "Name corrections held back",
    "why": "The nightly scan found these but would not apply them: a changed sequence number, a gained or lost word, or a dropped collaborator.",
    "action": "rename",
-   "count": 10,
+   "count": 12,
    "items": [
     {
      "artist": "Asian Glow & Parannoul",
@@ -667,6 +703,36 @@
      "was": {
       "artist": "Psychedelic Porn Crumpets",
       "title": "High Visceral pt. 2"
+     },
+     "apply": "Rename"
+    },
+    {
+     "artist": "Aesop Rock & Blockhead",
+     "title": "Trouble Mountain",
+     "note": "Aesop Rock — Trouble Mountain   (drops a credited artist (2 names -> 1))",
+     "suggest": {
+      "artist": "Aesop Rock",
+      "title": "Trouble Mountain"
+     },
+     "subject": "rename:Aesop Rock & Blockhead::Trouble Mountain",
+     "was": {
+      "artist": "Aesop Rock & Blockhead",
+      "title": "Trouble Mountain"
+     },
+     "apply": "Rename"
+    },
+    {
+     "artist": "Open Mike Eagle & Kenny Segal",
+     "title": "Doomed!",
+     "note": "Open Mike Eagle — DOOMED!   (drops a credited artist (2 names -> 1))",
+     "suggest": {
+      "artist": "Open Mike Eagle",
+      "title": "DOOMED!"
+     },
+     "subject": "rename:Open Mike Eagle & Kenny Segal::Doomed!",
+     "was": {
+      "artist": "Open Mike Eagle & Kenny Segal",
+      "title": "Doomed!"
      },
      "apply": "Rename"
     }
@@ -4694,7 +4760,7 @@
    "title": "No Apple Music link",
    "why": "Apple Music has nothing under this name. Paste the link on the album's page if it is there, or say it is not.",
    "action": "link",
-   "count": 450,
+   "count": 457,
    "items": [
     {
      "artist": "$ilkmoney",
@@ -5024,12 +5090,6 @@
      "artist": "Café Tacvba",
      "title": "Yo Soy",
      "note": "looked for on 2026-12-20",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Cameron Winter",
-     "title": "Live at Carnegie Hall",
-     "note": "looked for on 2026-12-25",
      "dismiss": "Not there"
     },
     {
@@ -5395,7 +5455,7 @@
     {
      "artist": "Edward Skeletrix",
      "title": "Body of Work",
-     "note": "looked for on 2026-12-25",
+     "note": "looked for on 2026-12-26",
      "dismiss": "Not there"
     },
     {
@@ -5450,6 +5510,12 @@
      "artist": "Failure",
      "title": "Fantastic Planet",
      "note": "looked for on 2026-12-21",
+     "dismiss": "Not there"
+    },
+    {
+     "artist": "Fake Dust",
+     "title": "Decrepitizing Din of the Cerebral Psyopticon",
+     "note": "looked for on 2026-12-26",
      "dismiss": "Not there"
     },
     {
@@ -5660,6 +5726,12 @@
      "artist": "Have a Nice Life",
      "title": "The Unnatural World",
      "note": "looked for on 2026-12-21",
+     "dismiss": "Not there"
+    },
+    {
+     "artist": "heavensouls",
+     "title": "“discard” of the sower",
+     "note": "looked for on 2026-12-26",
      "dismiss": "Not there"
     },
     {
@@ -6017,6 +6089,12 @@
      "dismiss": "Not there"
     },
     {
+     "artist": "Los Thuthanaka",
+     "title": "Wak'a",
+     "note": "looked for on 2026-12-26",
+     "dismiss": "Not there"
+    },
+    {
      "artist": "Louis Armstrong",
      "title": "Portrait of the Artist as a Young Man (1923 - 1932)",
      "note": "looked for on 2026-12-22",
@@ -6062,6 +6140,12 @@
      "artist": "Madeon",
      "title": "Pop Culture",
      "note": "looked for on 2026-12-22",
+     "dismiss": "Not there"
+    },
+    {
+     "artist": "Magdalena Bay",
+     "title": "Nice Day: A Collection of Singles",
+     "note": "looked for on 2026-12-26",
      "dismiss": "Not there"
     },
     {
@@ -6175,24 +6259,6 @@
     {
      "artist": "Misfits",
      "title": "Walk Among Us",
-     "note": "looked for on 2026-12-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Modest Mouse",
-     "title": "Interstate 8 ep",
-     "note": "looked for on 2026-12-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Modest Mouse",
-     "title": "The Moon And Antarctica",
-     "note": "looked for on 2026-12-22",
-     "dismiss": "Not there"
-    },
-    {
-     "artist": "Moonsorrow",
-     "title": "V: Hävitetty",
      "note": "looked for on 2026-12-22",
      "dismiss": "Not there"
     }

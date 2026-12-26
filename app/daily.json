@@ -1,65 +1,78 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "picks": [
   {
-   "artist": "Brockhampton",
-   "title": "Saturation II",
-   "year": 2017,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/5417e003-d352-4a69-b4dc-6cc85e9edac2.jpg",
-   "genres": [
-    "west coast hip hop",
-    "pop",
-    "experimental"
-   ]
-  },
-  {
-   "artist": "Maurizio",
-   "title": "MCD",
+   "artist": "Belle & Sebastian",
+   "title": "3.. 6.. 9 Seconds of Light",
    "year": 1997,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/manual/2512.jpg?v=1789927123778",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/manual/761.jpg?v=1789921479583",
    "genres": [
-    "electronic",
-    "industrial"
+    "indie rock",
+    "indie pop",
+    "rock"
    ]
   },
   {
-   "artist": "Blu & Sirplus",
-   "title": "For Sale",
-   "year": 2021,
+   "artist": "Modest Mouse",
+   "title": "Good News For People Who Love Bad News",
+   "year": 2004,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8e4e15a9-d94a-4d83-8533-8b946a064e5a.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/65b47520-2e58-3bc2-a755-34ff35f23ad5.jpg",
    "genres": [
-    "hip hop"
+    "indie rock",
+    "rock",
+    "alternative rock"
    ]
   },
   {
-   "artist": "Ethel Cain",
-   "title": "Perverts",
-   "year": 2024,
+   "artist": "Sleater-Kinney",
+   "title": "The Hot Rock",
+   "year": 1999,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/eaefa29b-e02a-3b28-836f-2641670d455b.jpg",
+   "genres": [
+    "indie rock",
+    "punk rock",
+    "post-punk revival"
+   ]
+  },
+  {
+   "artist": "Ghost",
+   "title": "Popestar",
+   "year": 2014,
    "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/49ce4101-6d38-4718-9ecb-cc29a759b541.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/a555d6b8-1086-458e-a638-c84eb25b262d.jpg",
    "genres": [
-    "drone",
-    "dark ambient",
-    "slowcore"
+    "heavy metal",
+    "hard rock",
+    "rock"
    ]
   },
   {
-   "artist": "Julee Cruise",
-   "title": "Floating into the Night",
-   "year": 1989,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2eaf4eef-f6bb-3fff-a4e2-79d639bde1d0.jpg",
+   "artist": "Black Flag",
+   "title": "Damaged",
+   "year": 1981,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/2cf40300-0f67-3136-9b84-57104f1f7a50.jpg",
    "genres": [
-    "dream pop",
-    "ethereal wave",
-    "lounge"
+    "hardcore punk",
+    "punk",
+    "noise rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-26",
+   "keys": [
+    "Belle & Sebastian::3.. 6.. 9 Seconds of Light",
+    "Modest Mouse::Good News For People Who Love Bad News",
+    "Sleater-Kinney::The Hot Rock",
+    "Ghost::Popestar",
+    "Black Flag::Damaged"
+   ]
+  },
   {
    "date": "2026-12-25",
    "keys": [
@@ -648,16 +661,6 @@
     "Kali Uchis::Red Moon in Venus",
     "Jon Hopkins::Late Night Tales (Jon Hopkins)",
     "The Microphones::Mount Eerie"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "keys": [
-    "Nine Inch Nails::Broken",
-    "Big K.R.I.T.::K.R.I.T. Wuz Here",
-    "Grace Ives::Janky Star",
-    "Sigur Rós::Með suð í eyrum við spilum endalaust",
-    "Horsegirl::Phonetics On and On"
    ]
   }
  ]
