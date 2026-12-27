@@ -9,12 +9,12 @@ Live at **<https://infinite-music-catalog.vercel.app>**.
 <!-- stats:start -->
 | | |
 |---|---|
-| Albums | 4,525 — 2,243 artists, 1953–2026 |
-| Rated | 532. The other 88% is the point of the app |
-| Covers | 4,519 — 4,518 of them cached and CDN-served |
+| Albums | 4,524 — 2,242 artists, 1953–2026 |
+| Rated | 535. The other 88% is the point of the app |
+| Covers | 4,520 — 4,519 of them cached and CDN-served |
 | Genres | 4,512 tagged, 26 of them browsable |
-| Matched to MusicBrainz | 4,402 |
-| Apple Music | 3,776 open straight to the album |
+| Matched to MusicBrainz | 4,404 |
+| Apple Music | 3,777 open straight to the album |
 | Cost to run | nothing — every service is on a free tier |
 <!-- stats:end -->
 
