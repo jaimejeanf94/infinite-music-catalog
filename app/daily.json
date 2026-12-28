@@ -1,68 +1,75 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "picks": [
   {
-   "artist": "The Rolling Stones",
-   "title": "Between The Buttons",
-   "year": 1967,
+   "artist": "Ratboys",
+   "title": "Singin' To An Empty Chair",
+   "year": null,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/72a77b05-0006-3838-a378-c56b65abc733.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/362e059b-f4d8-4031-87d6-9118fdb5867f.jpg",
    "genres": [
-    "rock",
-    "psychedelic rock",
-    "blues rock"
-   ]
-  },
-  {
-   "artist": "Lightning Bolt",
-   "title": "Wonderful Rainbow",
-   "year": 2003,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/8eecdf24-c5a4-3d74-8a81-80b59cd8e7aa.jpg",
-   "genres": [
-    "noise rock",
-    "experimental",
-    "math rock"
-   ]
-  },
-  {
-   "artist": "Soundgarden",
-   "title": "Badmotorfinger",
-   "year": 1991,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/85766188-9484-333e-b8ae-a5cab5e5167b.jpg",
-   "genres": [
-    "grunge",
-    "alternative metal",
     "rock"
    ]
   },
   {
-   "artist": "King Krule",
-   "title": "6 Feet Beneath the Moon",
-   "year": 2013,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6b07822f-3308-430d-97d1-736ce3b0575f.jpg",
+   "artist": "Morbid Saint",
+   "title": "Spectrum of Death",
+   "year": 1990,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/30a8907b-cafc-3a9a-8b0b-4406ecb5f4fc.jpg",
    "genres": [
     "rock",
-    "alternative rock",
-    "indie rock"
+    "heavy metal",
+    "thrash metal"
    ]
   },
   {
-   "artist": "Ghost",
-   "title": "Seven Inches of Satanic Panic",
-   "year": 2019,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/58720e08-c2f3-4285-b3b3-855ca15758db.jpg",
+   "artist": "MGMT",
+   "title": "Little Dark Ages",
+   "year": 2018,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ff9b0645-2327-46f4-b2b4-a7f41946d39e.jpg",
    "genres": [
-    "pop rock",
-    "rock",
-    "gothic metal"
+    "synth-pop",
+    "neo-psychedelia",
+    "new wave"
+   ]
+  },
+  {
+   "artist": "John Coltrane & Milt Jackson",
+   "title": "Bags & Trane",
+   "year": 1961,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f307972b-f870-428f-bd7d-0130c913f593.jpg",
+   "genres": [
+    "jazz",
+    "hard bop"
+   ]
+  },
+  {
+   "artist": "Portishead",
+   "title": "Third (Portishead)",
+   "year": 2008,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/163339ab-813b-3d29-bba8-e1d5acf63cab.jpg",
+   "genres": [
+    "trip hop",
+    "electronic",
+    "downtempo"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-28",
+   "keys": [
+    "Ratboys::Singin' To An Empty Chair",
+    "Morbid Saint::Spectrum of Death",
+    "MGMT::Little Dark Ages",
+    "John Coltrane & Milt Jackson::Bags & Trane",
+    "Portishead::Third (Portishead)"
+   ]
+  },
   {
    "date": "2026-12-27",
    "keys": [
@@ -651,16 +658,6 @@
     "Nicolas Jaar::Nymphs I & II",
     "The Smile::Wall Of Eyes",
     "Ghost::If you have Ghost"
-   ]
-  },
-  {
-   "date": "2026-10-27",
-   "keys": [
-    "The Human League::Dare!",
-    "R.E.M::Out of Time",
-    "Alex Cameron::Forced Witness",
-    "Sophie::Oil Of Every Pearl's Un-Insides",
-    "Leonard Cohen::New Skin for the Old Ceremony"
    ]
   }
  ]
