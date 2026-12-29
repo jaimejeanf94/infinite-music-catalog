@@ -1,65 +1,77 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "picks": [
   {
-   "artist": "Ratboys",
-   "title": "Singin' To An Empty Chair",
-   "year": null,
+   "artist": "Frightened Rabbit",
+   "title": "The Midnight Organ Fight",
+   "year": 2008,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/362e059b-f4d8-4031-87d6-9118fdb5867f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4bf978f8-0408-37f0-961f-a492bad0159c.jpg",
    "genres": [
+    "indie rock",
+    "rock",
+    "folk rock"
+   ]
+  },
+  {
+   "artist": "Lana del Rey",
+   "title": "Blue Banisters",
+   "year": 2021,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34162ed6-93e7-4eeb-ab15-454836b5732e.jpg",
+   "genres": [
+    "folk",
+    "singer-songwriter",
+    "ballad"
+   ]
+  },
+  {
+   "artist": "Röyksopp",
+   "title": "Melody A.M.",
+   "year": 2001,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/95d72e72-55b2-3408-8d76-cce7abad3836.jpg",
+   "genres": [
+    "downtempo",
+    "electronic",
+    "trance"
+   ]
+  },
+  {
+   "artist": "Beth Gibbons & Rustin Man",
+   "title": "Out of Season",
+   "year": 2002,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/20c64f88-7893-3ff1-8ec2-ff53ac7fcf33.jpg",
+   "genres": [
+    "downtempo",
+    "electronic",
     "rock"
    ]
   },
   {
-   "artist": "Morbid Saint",
-   "title": "Spectrum of Death",
-   "year": 1990,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/30a8907b-cafc-3a9a-8b0b-4406ecb5f4fc.jpg",
+   "artist": "Interpol",
+   "title": "El Pintor",
+   "year": 2014,
+   "score": 75,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dc8af9bd-9e9a-4a01-a73e-c19ae6af46e9.jpg",
    "genres": [
-    "rock",
-    "heavy metal",
-    "thrash metal"
-   ]
-  },
-  {
-   "artist": "MGMT",
-   "title": "Little Dark Ages",
-   "year": 2018,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ff9b0645-2327-46f4-b2b4-a7f41946d39e.jpg",
-   "genres": [
-    "synth-pop",
-    "neo-psychedelia",
-    "new wave"
-   ]
-  },
-  {
-   "artist": "John Coltrane & Milt Jackson",
-   "title": "Bags & Trane",
-   "year": 1961,
-   "score": 70,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f307972b-f870-428f-bd7d-0130c913f593.jpg",
-   "genres": [
-    "jazz",
-    "hard bop"
-   ]
-  },
-  {
-   "artist": "Portishead",
-   "title": "Third (Portishead)",
-   "year": 2008,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/163339ab-813b-3d29-bba8-e1d5acf63cab.jpg",
-   "genres": [
-    "trip hop",
-    "electronic",
-    "downtempo"
+    "indie rock",
+    "rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-29",
+   "keys": [
+    "Frightened Rabbit::The Midnight Organ Fight",
+    "Lana del Rey::Blue Banisters",
+    "Röyksopp::Melody A.M.",
+    "Beth Gibbons & Rustin Man::Out of Season",
+    "Interpol::El Pintor"
+   ]
+  },
   {
    "date": "2026-12-28",
    "keys": [
@@ -648,16 +660,6 @@
     "Cut Copy::In Ghost Colours",
     "Saya Gray::SAYA",
     "Muse::Black Holes and Revelations"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "keys": [
-    "Rick James::Street Songs",
-    "Yung Schmoobin::YouTube Money: Resurrection",
-    "Nicolas Jaar::Nymphs I & II",
-    "The Smile::Wall Of Eyes",
-    "Ghost::If you have Ghost"
    ]
   }
  ]
