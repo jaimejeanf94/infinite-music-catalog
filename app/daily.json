@@ -1,67 +1,78 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "picks": [
   {
-   "artist": "Frightened Rabbit",
-   "title": "The Midnight Organ Fight",
-   "year": 2008,
+   "artist": "Sonic Youth",
+   "title": "Experimental Jet Set, Trash and No Star",
+   "year": 1994,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/4bf978f8-0408-37f0-961f-a492bad0159c.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/98800fc1-53a8-3084-aeb9-91b7674cf5d0.jpg",
+   "genres": [
+    "noise rock",
+    "rock",
+    "alternative rock"
+   ]
+  },
+  {
+   "artist": "Wolf Alice",
+   "title": "Visions of Life",
+   "year": 2017,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7f231c61-20b2-49d6-ac66-1cacc4cc775f.jpg",
    "genres": [
     "indie rock",
     "rock",
-    "folk rock"
+    "alternative rock"
    ]
   },
   {
-   "artist": "Lana del Rey",
-   "title": "Blue Banisters",
-   "year": 2021,
+   "artist": "High on Fire",
+   "title": "Electric Messiah",
+   "year": 2019,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/34162ed6-93e7-4eeb-ab15-454836b5732e.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9f5c88e6-3831-4575-a410-531d93eee386.jpg",
    "genres": [
-    "folk",
-    "singer-songwriter",
-    "ballad"
+    "rock",
+    "metal",
+    "stoner rock"
    ]
   },
   {
-   "artist": "Röyksopp",
-   "title": "Melody A.M.",
-   "year": 2001,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/95d72e72-55b2-3408-8d76-cce7abad3836.jpg",
-   "genres": [
-    "downtempo",
-    "electronic",
-    "trance"
-   ]
-  },
-  {
-   "artist": "Beth Gibbons & Rustin Man",
-   "title": "Out of Season",
-   "year": 2002,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/20c64f88-7893-3ff1-8ec2-ff53ac7fcf33.jpg",
-   "genres": [
-    "downtempo",
-    "electronic",
-    "rock"
-   ]
-  },
-  {
-   "artist": "Interpol",
-   "title": "El Pintor",
-   "year": 2014,
-   "score": 75,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dc8af9bd-9e9a-4a01-a73e-c19ae6af46e9.jpg",
+   "artist": "Parquet Courts",
+   "title": "Human Performance",
+   "year": 2016,
+   "score": 90,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3353a8a0-a5ab-4970-b34e-090afcc2bba7.jpg",
    "genres": [
     "indie rock",
-    "rock"
+    "rock",
+    "post-punk"
+   ]
+  },
+  {
+   "artist": "Franz Ferdinand",
+   "title": "Right Thoughts, Right Words, Right Action",
+   "year": 2013,
+   "score": 85,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d6294f6e-6ec3-4e17-9381-9377598f2eb7.jpg",
+   "genres": [
+    "indie rock",
+    "dance-punk",
+    "post-punk revival"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-30",
+   "keys": [
+    "Sonic Youth::Experimental Jet Set, Trash and No Star",
+    "Wolf Alice::Visions of Life",
+    "High on Fire::Electric Messiah",
+    "Parquet Courts::Human Performance",
+    "Franz Ferdinand::Right Thoughts, Right Words, Right Action"
+   ]
+  },
   {
    "date": "2026-12-29",
    "keys": [
@@ -650,16 +661,6 @@
     "Lily Allen::It's Not Me, It's You",
     "Ghost::Seven Inches of Satanic Panic",
     "Frank Zappa::Apostrophe"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "keys": [
-    "Cookin Soul::DOOM XMAS",
-    "Gustavo Cerati::Amor Amarillo",
-    "Cut Copy::In Ghost Colours",
-    "Saya Gray::SAYA",
-    "Muse::Black Holes and Revelations"
    ]
   }
  ]
