@@ -1,68 +1,78 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "picks": [
   {
-   "artist": "Sonic Youth",
-   "title": "Experimental Jet Set, Trash and No Star",
-   "year": 1994,
+   "artist": "Little Simz",
+   "title": "NO THANK YOU",
+   "year": 2022,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/98800fc1-53a8-3084-aeb9-91b7674cf5d0.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f8ab53bd-395c-4763-98ca-0c19ab059e64.jpg",
    "genres": [
-    "noise rock",
-    "rock",
-    "alternative rock"
+    "hip hop",
+    "jazz rap",
+    "gospel"
    ]
   },
   {
-   "artist": "Wolf Alice",
-   "title": "Visions of Life",
-   "year": 2017,
+   "artist": "Baroness",
+   "title": "Red Album",
+   "year": 2007,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/7f231c61-20b2-49d6-ac66-1cacc4cc775f.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0f72f6e7-e59d-3501-94a5-97ff3061176c.jpg",
    "genres": [
-    "indie rock",
+    "sludge metal",
     "rock",
-    "alternative rock"
+    "heavy metal"
    ]
   },
   {
-   "artist": "High on Fire",
-   "title": "Electric Messiah",
-   "year": 2019,
+   "artist": "Gojira",
+   "title": "From Mars to Sirius",
+   "year": 2005,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9f5c88e6-3831-4575-a410-531d93eee386.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c64e38e7-ea8d-3cda-ba62-1f4b9f899419.jpg",
    "genres": [
-    "rock",
-    "metal",
-    "stoner rock"
+    "death metal",
+    "progressive metal",
+    "rock"
    ]
   },
   {
-   "artist": "Parquet Courts",
-   "title": "Human Performance",
-   "year": 2016,
-   "score": 90,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/3353a8a0-a5ab-4970-b34e-090afcc2bba7.jpg",
+   "artist": "Liars",
+   "title": "Drum's Not Dead",
+   "year": 2006,
+   "score": 80,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/003bca6c-ca70-3c20-81d2-3f615b583fbf.jpg",
    "genres": [
-    "indie rock",
     "rock",
-    "post-punk"
+    "electronic",
+    "noise"
    ]
   },
   {
-   "artist": "Franz Ferdinand",
-   "title": "Right Thoughts, Right Words, Right Action",
-   "year": 2013,
+   "artist": "Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band",
+   "title": "Horses in the Sky",
+   "year": 2005,
    "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/d6294f6e-6ec3-4e17-9381-9377598f2eb7.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ffc54820-0fbf-3454-8bd1-3fe9dc6f754c.jpg",
    "genres": [
-    "indie rock",
-    "dance-punk",
-    "post-punk revival"
+    "post-rock",
+    "experimental",
+    "rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-31",
+   "keys": [
+    "Little Simz::NO THANK YOU",
+    "Baroness::Red Album",
+    "Gojira::From Mars to Sirius",
+    "Liars::Drum's Not Dead",
+    "Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band::Horses in the Sky"
+   ]
+  },
   {
    "date": "2026-12-30",
    "keys": [
@@ -651,16 +661,6 @@
     "Queen::Sheer Heart Attack",
     "The White Stripes::White Blood Cells",
     "Bon Iver::22, A Million"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "keys": [
-    "Baroness::Yellow & Green",
-    "Exuma::Exuma",
-    "Lily Allen::It's Not Me, It's You",
-    "Ghost::Seven Inches of Satanic Panic",
-    "Frank Zappa::Apostrophe"
    ]
   }
  ]
