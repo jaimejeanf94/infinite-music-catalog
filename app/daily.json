@@ -1,68 +1,76 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "picks": [
   {
-   "artist": "Little Simz",
-   "title": "NO THANK YOU",
-   "year": 2022,
+   "artist": "Roger Waters",
+   "title": "Amused To Death",
+   "year": 1992,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f8ab53bd-395c-4763-98ca-0c19ab059e64.jpg",
-   "genres": [
-    "hip hop",
-    "jazz rap",
-    "gospel"
-   ]
-  },
-  {
-   "artist": "Baroness",
-   "title": "Red Album",
-   "year": 2007,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/0f72f6e7-e59d-3501-94a5-97ff3061176c.jpg",
-   "genres": [
-    "sludge metal",
-    "rock",
-    "heavy metal"
-   ]
-  },
-  {
-   "artist": "Gojira",
-   "title": "From Mars to Sirius",
-   "year": 2005,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/c64e38e7-ea8d-3cda-ba62-1f4b9f899419.jpg",
-   "genres": [
-    "death metal",
-    "progressive metal",
-    "rock"
-   ]
-  },
-  {
-   "artist": "Liars",
-   "title": "Drum's Not Dead",
-   "year": 2006,
-   "score": 80,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/003bca6c-ca70-3c20-81d2-3f615b583fbf.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6139bff5-9a9a-3038-99ca-c7fa8bb754f3.jpg",
    "genres": [
     "rock",
+    "progressive rock",
+    "art rock"
+   ]
+  },
+  {
+   "artist": "Sufjan Stevens",
+   "title": "Seven Swans",
+   "year": 2004,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9c034a12-db0e-3bc1-b3ed-e74e7ffa92b1.jpg",
+   "genres": [
+    "rock",
+    "folk rock",
+    "indie folk"
+   ]
+  },
+  {
+   "artist": "Forest Swords",
+   "title": "Compassion",
+   "year": 2017,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bb6fed96-95a7-46b3-aca7-9e1c748dbd43.jpg",
+   "genres": [
     "electronic",
-    "noise"
+    "downtempo",
+    "ambient"
    ]
   },
   {
-   "artist": "Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band",
-   "title": "Horses in the Sky",
-   "year": 2005,
-   "score": 85,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/ffc54820-0fbf-3454-8bd1-3fe9dc6f754c.jpg",
+   "artist": "The Avalanches",
+   "title": "Since I Left You",
+   "year": 2000,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/28438e4f-3710-459f-a332-a1eba9dd1f26.jpg",
    "genres": [
-    "post-rock",
-    "experimental",
-    "rock"
+    "electronic",
+    "plunderphonics",
+    "alternative dance"
+   ]
+  },
+  {
+   "artist": "Vince Guaraldi Trio",
+   "title": "A Charlie Brown Christmas",
+   "year": 1965,
+   "score": 100,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/51279c71-5098-4af7-ae75-ea682d91bae9.jpg",
+   "genres": [
+    "jazz"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2027-01-01",
+   "keys": [
+    "Roger Waters::Amused To Death",
+    "Sufjan Stevens::Seven Swans",
+    "Forest Swords::Compassion",
+    "The Avalanches::Since I Left You",
+    "Vince Guaraldi Trio::A Charlie Brown Christmas"
+   ]
+  },
   {
    "date": "2026-12-31",
    "keys": [
@@ -651,16 +659,6 @@
     "Low::I Could Live in Hope",
     "The Beatles::1967-1970",
     "The Caretaker::Everywhere at The End of Time - Stage 2"
-   ]
-  },
-  {
-   "date": "2026-10-31",
-   "keys": [
-    "Death Cab for Cuties::Transatlanticism",
-    "The Monks::Black Monk Time",
-    "Queen::Sheer Heart Attack",
-    "The White Stripes::White Blood Cells",
-    "Bon Iver::22, A Million"
    ]
   }
  ]

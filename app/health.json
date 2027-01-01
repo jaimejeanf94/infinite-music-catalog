@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:55:09.172Z",
+ "generated": "2027-01-01T12:06:13.708Z",
  "totals": {
   "albums": 4524,
   "rated": 540,
@@ -542,7 +542,7 @@
    "title": "Name corrections held back",
    "why": "The nightly scan found these but would not apply them: a changed sequence number, a gained or lost word, or a dropped collaborator.",
    "action": "rename",
-   "count": 11,
+   "count": 12,
    "items": [
     {
      "artist": "Asian Glow & Parannoul",
@@ -650,21 +650,6 @@
      "apply": "Rename"
     },
     {
-     "artist": "Psychedelic Porn Crumpets",
-     "title": "High Visceral pt. 2",
-     "note": "Psychedelic Porn Crumpets — High Visceral {Part One}   (sequence number changed (Pt. 2 / Vol. 3 / Part One); looser than the confident band)",
-     "suggest": {
-      "artist": "Psychedelic Porn Crumpets",
-      "title": "High Visceral {Part One}"
-     },
-     "subject": "rename:Psychedelic Porn Crumpets::High Visceral pt. 2",
-     "was": {
-      "artist": "Psychedelic Porn Crumpets",
-      "title": "High Visceral pt. 2"
-     },
-     "apply": "Rename"
-    },
-    {
      "artist": "Aesop Rock & Blockhead",
      "title": "Trouble Mountain",
      "note": "Aesop Rock — Trouble Mountain   (drops a credited artist (2 names -> 1))",
@@ -706,6 +691,36 @@
      "was": {
       "artist": "Kyle Dixon & Michael Stein",
       "title": "Stranger Things, Vol 1"
+     },
+     "apply": "Rename"
+    },
+    {
+     "artist": "Psychedelic Porn Crumpets",
+     "title": "High Visceral pt. 1",
+     "note": "Psychedelic Porn Crumpets — High Visceral {Part One}   (looser than the confident band)",
+     "suggest": {
+      "artist": "Psychedelic Porn Crumpets",
+      "title": "High Visceral {Part One}"
+     },
+     "subject": "rename:Psychedelic Porn Crumpets::High Visceral pt. 1",
+     "was": {
+      "artist": "Psychedelic Porn Crumpets",
+      "title": "High Visceral pt. 1"
+     },
+     "apply": "Rename"
+    },
+    {
+     "artist": "Psychedelic Porn Crumpets",
+     "title": "High Visceral pt. 2",
+     "note": "Psychedelic Porn Crumpets — High Visceral {Part Two}   (looser than the confident band)",
+     "suggest": {
+      "artist": "Psychedelic Porn Crumpets",
+      "title": "High Visceral {Part Two}"
+     },
+     "subject": "rename:Psychedelic Porn Crumpets::High Visceral pt. 2",
+     "was": {
+      "artist": "Psychedelic Porn Crumpets",
+      "title": "High Visceral pt. 2"
      },
      "apply": "Rename"
     }
@@ -4864,7 +4879,7 @@
     {
      "artist": "Arcade Fire and Owen Pallett",
      "title": "Her Original Motion Picture Score",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -4912,7 +4927,7 @@
     {
      "artist": "Betcover!!",
      "title": "Yuki",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5278,7 +5293,7 @@
     {
      "artist": "Delaeny & Bonney",
      "title": "The Originial Delaney & Bonnie",
-     "note": "looked for on 2026-12-18",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5494,7 +5509,7 @@
     {
      "artist": "Fishmans",
      "title": "空中キャンプ (Kūchū Camp)",
-     "note": "looked for on 2026-12-18",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5680,7 +5695,7 @@
     {
      "artist": "Haru Nemuri",
      "title": "Lovetheism",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5716,7 +5731,7 @@
     {
      "artist": "Hirokazu Tanaka & Keiichi Suzuki",
      "title": "Mother 2: ギーグの逆襲",
-     "note": "looked for on 2026-12-18",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5764,7 +5779,7 @@
     {
      "artist": "Jai Paul",
      "title": "Leak 04-13 (Bait Ones)",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5818,7 +5833,7 @@
     {
      "artist": "Joe Satriani",
      "title": "Essential Joe Satrini 1",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5848,7 +5863,7 @@
     {
      "artist": "John Tabalot",
      "title": "Fin",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -5944,7 +5959,7 @@
     {
      "artist": "Lamp",
      "title": "Lamp Genso",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
@@ -6034,7 +6049,7 @@
     {
      "artist": "Litourgiya",
      "title": "Batushka",
-     "note": "looked for on 2026-12-31",
+     "note": "looked for on 2027-01-01",
      "dismiss": "Not there"
     },
     {
