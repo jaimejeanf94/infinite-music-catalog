@@ -1,66 +1,78 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "picks": [
   {
-   "artist": "Roger Waters",
-   "title": "Amused To Death",
-   "year": 1992,
+   "artist": "Aphex Twin",
+   "title": "… I Care Because You Do",
+   "year": 1995,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/6139bff5-9a9a-3038-99ca-c7fa8bb754f3.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/79c6d3be-251c-3644-b07e-09d738e15a84.jpg",
    "genres": [
-    "rock",
-    "progressive rock",
-    "art rock"
+    "idm",
+    "electronic",
+    "downtempo"
    ]
   },
   {
-   "artist": "Sufjan Stevens",
-   "title": "Seven Swans",
-   "year": 2004,
+   "artist": "Rhye",
+   "title": "Woman",
+   "year": 2013,
    "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/9c034a12-db0e-3bc1-b3ed-e74e7ffa92b1.jpg",
-   "genres": [
-    "rock",
-    "folk rock",
-    "indie folk"
-   ]
-  },
-  {
-   "artist": "Forest Swords",
-   "title": "Compassion",
-   "year": 2017,
-   "score": null,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/bb6fed96-95a7-46b3-aca7-9e1c748dbd43.jpg",
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/192ce1c3-c790-4019-a1f9-4006d296ea53.jpg",
    "genres": [
     "electronic",
     "downtempo",
+    "pop"
+   ]
+  },
+  {
+   "artist": "Daft Punk",
+   "title": "Human After All",
+   "year": 2006,
+   "score": null,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/f9e8042a-674e-3f01-80ec-7f0ab1c537df.jpg",
+   "genres": [
+    "electronic",
+    "house",
+    "electro"
+   ]
+  },
+  {
+   "artist": "Air",
+   "title": "Moon Safari",
+   "year": 1998,
+   "score": 95,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/b0bf2b77-b8cf-32f6-8893-9741d757b400.jpg",
+   "genres": [
+    "downtempo",
+    "electronic",
     "ambient"
    ]
   },
   {
-   "artist": "The Avalanches",
-   "title": "Since I Left You",
-   "year": 2000,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/28438e4f-3710-459f-a332-a1eba9dd1f26.jpg",
+   "artist": "King Gizzard & The Lizard Wizard",
+   "title": "Float Along - Fill Your Lungs",
+   "year": 2013,
+   "score": 70,
+   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/dedee050-41d7-4193-b0e6-d3aa1334bfbb.jpg",
    "genres": [
-    "electronic",
-    "plunderphonics",
-    "alternative dance"
-   ]
-  },
-  {
-   "artist": "Vince Guaraldi Trio",
-   "title": "A Charlie Brown Christmas",
-   "year": 1965,
-   "score": 100,
-   "cover_url": "https://hlgslntaqfzkqrxylrof.supabase.co/storage/v1/object/public/covers/51279c71-5098-4af7-ae75-ea682d91bae9.jpg",
-   "genres": [
-    "jazz"
+    "psychedelic rock",
+    "garage rock",
+    "acid rock"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2027-01-02",
+   "keys": [
+    "Aphex Twin::… I Care Because You Do",
+    "Rhye::Woman",
+    "Daft Punk::Human After All",
+    "Air::Moon Safari",
+    "King Gizzard & The Lizard Wizard::Float Along - Fill Your Lungs"
+   ]
+  },
   {
    "date": "2027-01-01",
    "keys": [
@@ -649,16 +661,6 @@
     "Horace Andy::Dance Hall Style",
     "Honningbarna::Soft Spot",
     "Descendents::Everything Sucks"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "keys": [
-    "The Mothers of Invention::Uncle Meat",
-    "Warpaint::Exquisite Corpse",
-    "Low::I Could Live in Hope",
-    "The Beatles::1967-1970",
-    "The Caretaker::Everywhere at The End of Time - Stage 2"
    ]
   }
  ]
